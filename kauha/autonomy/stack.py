@@ -114,7 +114,8 @@ class AutonomyComputer:
         slipping = bool(signals.get("stalled", False)) or signals.get("force_ratio", 0.0) > 0.6
         ekf.predict(odo_v, gyro, DT, slipping)
         if gnss is not None:
-            ekf.update_gnss(gnss.x, gnss.y, gnss.heading, gnss.sigma_xy, gnss.sigma_h, gnss.rtk)
+            ekf.update_gnss(gnss.x, gnss.y, gnss.heading, gnss.sigma_xy, gnss.sigma_h, gnss.rtk,
+                            age_s=getattr(gnss, "age_s", 0.0))
         if lidar is not None:
             for lid, r, b in lidar.landmarks:
                 ekf.update_landmark(lid, r, b)
