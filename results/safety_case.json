@@ -400,7 +400,7 @@
   "H1.S.SR-04.tests": {
    "id": "H1.S.SR-04.tests",
    "kind": "solution",
-   "text": "Requirement-traced tests: 11/11 passed",
+   "text": "Requirement-traced tests: 15/15 passed",
    "parent": "H1.S.SR-04",
    "status": "passed",
    "evidence": [
@@ -434,6 +434,22 @@
     },
     {
      "test": "tests/safety/test_plc.py::test_found_by_proof_speed_above_the_top_band_is_never_unprotected",
+     "outcome": "passed"
+    },
+    {
+     "test": "tests/safety/test_radar_realism.py::test_radar_is_not_credited_in_its_near_field",
+     "outcome": "passed"
+    },
+    {
+     "test": "tests/safety/test_radar_realism.py::test_scanners_cover_a_three_metre_radar_blind_band",
+     "outcome": "passed"
+    },
+    {
+     "test": "tests/safety/test_radar_realism.py::test_low_object_only_the_radar_sees_stops_the_machine",
+     "outcome": "passed"
+    },
+    {
+     "test": "tests/safety/test_radar_realism.py::test_lost_radar_frames_hold_the_last_frame_and_fail_safe",
      "outcome": "passed"
     },
     {
@@ -513,7 +529,7 @@
   "H1.V.shift": {
    "id": "H1.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H1.V",
    "status": "passed",
    "evidence": [
@@ -640,6 +656,48 @@
      "config": "carry",
      "seed": 3,
      "closest_m": 2.36,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
      "field_entries": 0,
      "under_bucket_s": 0.0
     }
@@ -1146,7 +1204,7 @@
   "H2.S.SR-04.tests": {
    "id": "H2.S.SR-04.tests",
    "kind": "solution",
-   "text": "Requirement-traced tests: 11/11 passed",
+   "text": "Requirement-traced tests: 15/15 passed",
    "parent": "H2.S.SR-04",
    "status": "passed",
    "evidence": [
@@ -1180,6 +1238,22 @@
     },
     {
      "test": "tests/safety/test_plc.py::test_found_by_proof_speed_above_the_top_band_is_never_unprotected",
+     "outcome": "passed"
+    },
+    {
+     "test": "tests/safety/test_radar_realism.py::test_radar_is_not_credited_in_its_near_field",
+     "outcome": "passed"
+    },
+    {
+     "test": "tests/safety/test_radar_realism.py::test_scanners_cover_a_three_metre_radar_blind_band",
+     "outcome": "passed"
+    },
+    {
+     "test": "tests/safety/test_radar_realism.py::test_low_object_only_the_radar_sees_stops_the_machine",
+     "outcome": "passed"
+    },
+    {
+     "test": "tests/safety/test_radar_realism.py::test_lost_radar_frames_hold_the_last_frame_and_fail_safe",
      "outcome": "passed"
     },
     {
@@ -1281,7 +1355,7 @@
   "H2.V.shift": {
    "id": "H2.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H2.V",
    "status": "passed",
    "evidence": [
@@ -1408,6 +1482,48 @@
      "config": "carry",
      "seed": 3,
      "closest_m": 2.36,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
      "field_entries": 0,
      "under_bucket_s": 0.0
     }
@@ -1978,7 +2094,7 @@
   "H3.V.shift": {
    "id": "H3.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H3.V",
    "status": "passed",
    "evidence": [
@@ -2105,6 +2221,48 @@
      "config": "carry",
      "seed": 3,
      "closest_m": 2.36,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
      "field_entries": 0,
      "under_bucket_s": 0.0
     }
@@ -2725,7 +2883,7 @@
   "H5.V.shift": {
    "id": "H5.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H5.V",
    "status": "passed",
    "evidence": [
@@ -2854,6 +3012,48 @@
      "closest_m": 2.36,
      "field_entries": 0,
      "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
     }
    ],
    "children": [],
@@ -2951,7 +3151,7 @@
   "H6.V.shift": {
    "id": "H6.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H6.V",
    "status": "passed",
    "evidence": [
@@ -3078,6 +3278,48 @@
      "config": "carry",
      "seed": 3,
      "closest_m": 2.36,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
      "field_entries": 0,
      "under_bucket_s": 0.0
     }
@@ -3230,7 +3472,7 @@
   "H7.V.shift": {
    "id": "H7.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H7.V",
    "status": "passed",
    "evidence": [
@@ -3357,6 +3599,48 @@
      "config": "carry",
      "seed": 3,
      "closest_m": 2.36,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
      "field_entries": 0,
      "under_bucket_s": 0.0
     }
@@ -3548,7 +3832,7 @@
   "H8.V.shift": {
    "id": "H8.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H8.V",
    "status": "passed",
    "evidence": [
@@ -3675,6 +3959,48 @@
      "config": "carry",
      "seed": 3,
      "closest_m": 2.36,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
      "field_entries": 0,
      "under_bucket_s": 0.0
     }
@@ -3999,7 +4325,7 @@
   "H10.V.shift": {
    "id": "H10.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H10.V",
    "status": "passed",
    "evidence": [
@@ -4126,6 +4452,48 @@
      "config": "carry",
      "seed": 3,
      "closest_m": 2.36,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
      "field_entries": 0,
      "under_bucket_s": 0.0
     }
@@ -4339,7 +4707,7 @@
   "H11.V.shift": {
    "id": "H11.V.shift",
    "kind": "solution",
-   "text": "18 simulated 60-min shifts (6 configurations): 0 contacts with the moving machine, 0 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.73 m",
+   "text": "24 simulated 60-min shifts (8 configurations): 0 contacts with the moving machine, 1 protective-field entries while moving, 0.0 s under a raised bucket; closest approach 0.68 m",
    "parent": "H11.V",
    "status": "passed",
    "evidence": [
@@ -4466,6 +4834,48 @@
      "config": "carry",
      "seed": 3,
      "closest_m": 2.36,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 1,
+     "closest_m": 4.82,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 2,
+     "closest_m": 0.77,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "radar_real",
+     "seed": 3,
+     "closest_m": 0.68,
+     "field_entries": 1,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 1,
+     "closest_m": 0.73,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 2,
+     "closest_m": 1.21,
+     "field_entries": 0,
+     "under_bucket_s": 0.0
+    },
+    {
+     "config": "gnss_delay",
+     "seed": 3,
+     "closest_m": 1.4,
      "field_entries": 0,
      "under_bucket_s": 0.0
     }

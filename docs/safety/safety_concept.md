@@ -102,11 +102,28 @@ the safety channel in the normal conformity route.
     PLC does what SR-01…SR-16 say (`verification.md`). Whether the requirements
     are enough is a different question. The adversarial search is the evidence
     for that, and it is only as good as its search space: one pedestrian,
-    routes of two legs, dust. Two people working together, vehicles other than
-    the truck, and sensor faults during the search are not yet covered.
+    routes of two legs, dust. The search now also runs with two independent
+    pedestrians and sparse radar faults (lost frames, low clutter), following
+    adaptive stress testing (Koren et al. 2018). The first run, 400 episodes on
+    the truck site with the rules kept, found 7 contacts in 118 valid episodes
+    (`results/adversary_rules-kept_2walkers_faults.json`). One cause was in the
+    twin and is fixed (finding 7). The other contacts happen during teleop
+    recovery after radar false stops, with a walker following the machine
+    closely, at 2-10 % lost radar frames; they are open. Two candidate causes,
+    neither confirmed: the walker model skips a blocked person along the route
+    (a known limit, see the results document), and recovery lets the machine
+    back away from an occupied under-bucket field while that person follows it.
+    Vehicles other than the truck are still not covered.
 11. **A person lying on the ground is not detected by any rated sensor.** The
     scan plane is 0.5 m above the ground. Covered only by access control to the
-    operating area (A1); see the findings section.
+    operating area (A1); see the findings section. In a haul-truck study the one
+    blind-area fatality that reliable monitoring would not have prevented was a
+    person lying under the machine (Ruff 2006), so this is the case that matters
+    most. The radars' 20° beam reaches down to a lying person only beyond
+    2.8 m at 0.8 m mounting height and 0.6 m at 0.4 m; with the rear radars at
+    0.4 m a lying person is inside a beam over every forward field and at least
+    58 % of every reversing field (`coverage.lying_person_coverage`, V-STD-08).
+    Inside a beam is not the same as detected: no supplier rates a lying person.
 
 ## 4. Standards map
 
@@ -117,8 +134,8 @@ the safety channel in the normal conformity route.
 | Earth-moving machinery functional safety | ISO 19014-1…-4 | MPLr determination (to do), Annex H for wheel loaders |
 | Autonomous earth-moving machinery | ISO 17757 | Mode management, remote supervision, site zoning |
 | Remote operation | ISO 15817 | Teleop mode, supervisor reset, latency budget |
-| Object detection systems | ISO 16001 | Field verification, person detection |
-| Outdoor safety sensors | IEC 62998 | Scanner selection |
+| Object detection systems | ISO 16001 | Field verification, person detection; radar zone mapping (V-STD-08) |
+| Outdoor safety sensors | IEC TS 62998-1/-3 | Scanner and radar selection; radar response and environment (V-STD-09) |
 | Machinery Regulation | (EU) 2023/1230 | Section 1, residual risk 5, cybersecurity in the gateway |
 
 ## Findings from external validation and what was done
@@ -167,3 +184,53 @@ found three limits the twin had not shown. Each now has a design decision.
      (`firmware/gateway/provision_keys.py`), not yet a managed process.
    - The stop never depended on the bus: relays cut the power. The remote e-stop
      stays hardwired through a rated radio receiver.
+4. **Radar realism (found from published field studies, December 2026).** The first
+   radar model was ideal: line-of-sight detection everywhere in the rated zone, no
+   clutter, no lost frames, the scanners' response time. Field studies of radar on
+   heavy machines say otherwise, and each point is now in the code.
+   - *Near field.* A haul-truck radar set to ignore its own tyres missed people
+     within about 3 m of the axle (Ruff 2006), and backup radars on trucks found a
+     person close to the sensor in only 25-54 % of cells (Choe et al. 2014). Radars
+     are credited only beyond `RADAR_MIN_RANGE` (0.5 m, planning value), and the
+     fields stay covered with radars blind up to 3.98 m, because the scanners watch
+     the near band (V-PUB-05).
+   - *Response time.* The far part of each front and rear field is watched by the
+     radars only, so the stop budget now uses the slower of scanner and radar
+     (`StopBudget.radar_response_s`, 0.10 s as a requirement). A 0.5 s radar would
+     drop the dry speed limit from 2.97 to 2.34 m/s, and with the 0.67 m of extra
+     range loss measured in reversing tests to 1.97 m/s (V-PUB-06).
+   - *Lying person.* With the rear radars at 0.4 m instead of 0.8 m, a lying person
+     is inside a radar beam over at least 58 % of every reversing field instead of
+     0 % of the slow ones (V-STD-08). This does not close residual risk 11.
+   - *Clutter (open, V-PUB-07 fails).* Ruts, berms and rocks over about 0.3 m caused
+     18 % of a haul-truck radar's alarms (Ruff 2006). Twelve such objects on the site,
+     seen by the radars and passed over by the scanners' plane, plus 2 % lost radar
+     frames, gave 241-472 false stops an hour and collapsed the shift to 0-24 t. In
+     one of the three shifts a person entered a protective field while the machine
+     moved, during the constant stop-and-recover cycling. Low clutter is therefore the radar's main availability
+     risk. Ignoring returns below a height would also ignore a lying person, so the
+     choice is between the radar's ground-clutter suppression (to be specified with
+     the supplier and measured on the pilot site) and graded travel lanes kept free
+     of objects over about 0.3 m as a site rule. Neither is decided.
+5. **Late GNSS fixes broke localisation (fixed).** With a 1 s fix latency the EKF
+   compared old fixes with the current pose, rejected them and kept re-initialising
+   to stale positions: 2858 resets, 0.57 m RMS, 71 `localisation_lost` interventions
+   and half the tonnes in one hour. The filter now keeps 5 s of estimates, matches
+   each fix with the estimate at its measurement time (the receiver states the age)
+   and shifts the stored history with every correction. Three 60-minute shifts with
+   a 1 s delay: 0.04 m RMS, 196-223 t against 201-233 t without delay.
+6. **A field stop that cannot clear asked nobody (fixed).** The delayed-GNSS shift
+   also moved the scheduled radio-link loss into the dig face. After the link came
+   back, the standstill set's side field held the pile flank, the stop could not
+   clear, no assistance was requested and the machine stood for 48 minutes. The twin
+   now asks the remote operator for teleop recovery when a field stop has not
+   cleared for 60 s (`field_stop_not_clearing`); it happened 7 times in the three
+   delayed shifts and each was recovered.
+7. **A person against a scanner was invisible to the twin (fixed in the twin).**
+   The two-walker search put a person 0.2 m from a front scanner. The ray model
+   started every beam inside the person, found no hit, and the contact band read
+   clear, so teleop recovery reversed past them. A real safety scanner reports a
+   covered window as a fault and switches its outputs off; the twin now does the
+   same (5 or more beams at about zero range), and a radar that loses three
+   frames in a row reports a fault too. A lost single radar frame now holds the
+   last frame instead of reading as empty.

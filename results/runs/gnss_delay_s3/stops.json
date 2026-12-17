@@ -1,0 +1,83 @@
+[
+ {
+  "t": 392.65,
+  "cause": "FIELD_SIDE",
+  "v": -0.07,
+  "objects": [
+   "truck"
+  ],
+  "field": "standstill",
+  "false": false
+ },
+ {
+  "t": 720.48,
+  "cause": "REMOTE_LINK",
+  "v": -0.18,
+  "objects": [],
+  "field": "rev_0.5_S"
+ },
+ {
+  "t": 1122.15,
+  "cause": "FIELD_SIDE",
+  "v": -2.32,
+  "objects": [
+   "fallen_block"
+  ],
+  "field": "rev_2.5_R2",
+  "false": false
+ },
+ {
+  "t": 1127.65,
+  "cause": "FIELD_SIDE",
+  "v": -2.17,
+  "objects": [
+   "fallen_block"
+  ],
+  "field": "rev_2.5_R2",
+  "false": false
+ },
+ {
+  "t": 1146.25,
+  "cause": "FIELD_FRONT",
+  "v": 1.0,
+  "objects": [
+   "fallen_block"
+  ],
+  "field": "fwd_1.5_R1",
+  "false": false
+ },
+ {
+  "t": 1245.25,
+  "cause": "FIELD_SIDE",
+  "v": 0.3,
+  "objects": [
+   "pile_A"
+  ],
+  "field": "fwd_0.5_S",
+  "false": false
+ },
+ {
+  "t": 1587.2,
+  "cause": "FIELD_REAR",
+  "v": -1.98,
+  "objects": [
+   "pile_A"
+  ],
+  "field": "rev_2.5_L1",
+  "false": false
+ },
+ {
+  "t": 2880.2,
+  "cause": "WATCHDOG",
+  "v": 2.27,
+  "objects": [],
+  "field": "fwd_2.5_R1"
+ },
+ {
+  "t": 3240.0,
+  "cause": "ESTOP_REMOTE",
+  "v": 0.55,
+  "objects": [],
+  "field": "dock"
+ }
+]

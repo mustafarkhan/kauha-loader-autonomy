@@ -249,6 +249,11 @@
     "min": 1.0,
     "max": 2.0
    },
+   "radar_dropouts": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
    "min_person_distance_moving_m": {
     "mean": 1.32,
     "min": 1.12,
@@ -561,6 +566,11 @@
     "min": 1.0,
     "max": 1.0
    },
+   "radar_dropouts": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
    "min_person_distance_moving_m": {
     "mean": 1.3099999999999998,
     "min": 1.12,
@@ -868,6 +878,11 @@
     "mean": 1.0,
     "min": 0.0,
     "max": 2.0
+   },
+   "radar_dropouts": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
    },
    "min_person_distance_moving_m": {
     "mean": 1.4333333333333333,
@@ -1179,6 +1194,11 @@
     "min": 0.0,
     "max": 1.0
    },
+   "radar_dropouts": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
    "min_person_distance_moving_m": {
     "mean": 1.0799999999999998,
     "min": 0.73,
@@ -1487,6 +1507,11 @@
     "mean": 0.6666666666666666,
     "min": 0.0,
     "max": 1.0
+   },
+   "radar_dropouts": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
    },
    "min_person_distance_moving_m": {
     "mean": 1.1900000000000002,
@@ -1801,6 +1826,11 @@
     "min": 1.0,
     "max": 2.0
    },
+   "radar_dropouts": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
    "min_person_distance_moving_m": {
     "mean": 2.3499999999999996,
     "min": 2.0,
@@ -1861,6 +1891,652 @@
   "fill_by_pile": {
    "A": 0.9933333333333333,
    "B": 0.8130000000000001
+  },
+  "log_chain_ok": true
+ },
+ "radar_real": {
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "runs": [
+   {
+    "sim_minutes": 60.0,
+    "controller": "scripted",
+    "cycles": 6,
+    "tonnes": 24.0,
+    "trucks": 1,
+    "buckets_per_truck": 3.0,
+    "tonnes_per_hour": 24.0,
+    "cycles_per_hour": 6.0,
+    "cycle_time_median_s": 320.5,
+    "cycle_time_p90_s": 375.2,
+    "clean_cycle_time_median_s": 0.0,
+    "dig_time_mean_s": 9.78,
+    "fill_factor_mean": 0.834,
+    "fill_factor_by_pile": {
+     "B": 0.834
+    },
+    "truck_wait_s": 0.0,
+    "interventions": 99,
+    "interventions_per_hour": 99.0,
+    "interventions_by_reason": {
+     "blocked_path": 97,
+     "phase_timeout_goto_pile": 1,
+     "watchdog": 1
+    },
+    "protective_stops": 373,
+    "stops_by_cause": {
+     "FIELD_FRONT": 173,
+     "REMOTE_LINK": 1,
+     "UNDER_BUCKET": 1,
+     "FIELD_REAR": 196,
+     "WATCHDOG": 1,
+     "ESTOP_REMOTE": 1
+    },
+    "false_stops": 370,
+    "false_stops_per_hour": 370.0,
+    "radar_clutter_objects": 12,
+    "radar_dropouts": 8637,
+    "radar_faults": 1,
+    "person_stop_response_s": [],
+    "min_person_distance_m": 4.82,
+    "min_person_distance_moving_m": 4.82,
+    "person_field_entries_while_moving": 0,
+    "person_under_raised_bucket_moving_s": 0.0,
+    "loc_rms_m": 0.01,
+    "loc_rms_gnss_outage_m": 0.025,
+    "loc_max_m": 0.071,
+    "loc_filter_resets": 0,
+    "teleop_latency_p50_ms": 101.5,
+    "teleop_latency_p95_ms": 129.3,
+    "teleop_budget_ms": 150.0,
+    "fuel_l": 5.79,
+    "fuel_l_per_t": 0.241,
+    "spill_t": 0.0,
+    "e2e_errors": 0,
+    "gateway_timeouts": 2,
+    "log_chain_ok": true,
+    "log_records": 931,
+    "wall_time_s": 638.4
+   },
+   {
+    "sim_minutes": 60.0,
+    "controller": "scripted",
+    "cycles": 1,
+    "tonnes": 5.4,
+    "trucks": 0,
+    "buckets_per_truck": 1.0,
+    "tonnes_per_hour": 5.4,
+    "cycles_per_hour": 1.0,
+    "cycle_time_median_s": 0.0,
+    "cycle_time_p90_s": 0.0,
+    "clean_cycle_time_median_s": 0.0,
+    "dig_time_mean_s": 9.3,
+    "fill_factor_mean": 1.023,
+    "fill_factor_by_pile": {
+     "A": 1.023
+    },
+    "truck_wait_s": 0.0,
+    "interventions": 90,
+    "interventions_per_hour": 90.0,
+    "interventions_by_reason": {
+     "blocked_path": 52,
+     "field_stop_not_clearing": 38
+    },
+    "protective_stops": 245,
+    "stops_by_cause": {
+     "FIELD_FRONT": 9,
+     "FIELD_REAR": 234,
+     "FIELD_FRONT|FIELD_REAR": 1,
+     "FIELD_SIDE": 1
+    },
+    "false_stops": 241,
+    "false_stops_per_hour": 241.0,
+    "radar_clutter_objects": 12,
+    "radar_dropouts": 8705,
+    "radar_faults": 3,
+    "person_stop_response_s": [],
+    "min_person_distance_m": 0.77,
+    "min_person_distance_moving_m": 0.77,
+    "person_field_entries_while_moving": 0,
+    "person_under_raised_bucket_moving_s": 0.0,
+    "loc_rms_m": 0.007,
+    "loc_rms_gnss_outage_m": 0.005,
+    "loc_max_m": 0.059,
+    "loc_filter_resets": 0,
+    "teleop_latency_p50_ms": 101.4,
+    "teleop_latency_p95_ms": 128.6,
+    "teleop_budget_ms": 150.0,
+    "fuel_l": 4.02,
+    "fuel_l_per_t": 0.744,
+    "spill_t": 0.0,
+    "e2e_errors": 0,
+    "gateway_timeouts": 2,
+    "log_chain_ok": true,
+    "log_records": 652,
+    "wall_time_s": 564.2
+   },
+   {
+    "sim_minutes": 60.0,
+    "controller": "scripted",
+    "cycles": 0,
+    "tonnes": 0.0,
+    "trucks": 0,
+    "buckets_per_truck": 0.0,
+    "tonnes_per_hour": 0.0,
+    "cycles_per_hour": 0.0,
+    "cycle_time_median_s": 0.0,
+    "cycle_time_p90_s": 0.0,
+    "clean_cycle_time_median_s": 0.0,
+    "dig_time_mean_s": 0.0,
+    "fill_factor_mean": 0.958,
+    "fill_factor_by_pile": {
+     "A": 0.958
+    },
+    "truck_wait_s": 0.0,
+    "interventions": 100,
+    "interventions_per_hour": 100.0,
+    "interventions_by_reason": {
+     "blocked_path": 79,
+     "no_clear_path": 16,
+     "field_stop_not_clearing": 5
+    },
+    "protective_stops": 490,
+    "stops_by_cause": {
+     "FIELD_SIDE": 3,
+     "FIELD_FRONT": 17,
+     "FIELD_REAR": 469,
+     "REMOTE_LINK": 1
+    },
+    "false_stops": 472,
+    "false_stops_per_hour": 472.0,
+    "radar_clutter_objects": 12,
+    "radar_dropouts": 8650,
+    "radar_faults": 2,
+    "person_stop_response_s": [
+     0.05
+    ],
+    "min_person_distance_m": 0.68,
+    "min_person_distance_moving_m": 0.68,
+    "person_field_entries_while_moving": 1,
+    "person_under_raised_bucket_moving_s": 0.0,
+    "loc_rms_m": 0.006,
+    "loc_rms_gnss_outage_m": 0.006,
+    "loc_max_m": 0.039,
+    "loc_filter_resets": 0,
+    "teleop_latency_p50_ms": 101.4,
+    "teleop_latency_p95_ms": 128.6,
+    "teleop_budget_ms": 150.0,
+    "fuel_l": 4.44,
+    "fuel_l_per_t": 4440000.0,
+    "spill_t": 0.0,
+    "e2e_errors": 0,
+    "gateway_timeouts": 2,
+    "log_chain_ok": true,
+    "log_records": 1310,
+    "wall_time_s": 610.3
+   }
+  ],
+  "summary": {
+   "tonnes": {
+    "mean": 9.799999999999999,
+    "min": 0.0,
+    "max": 24.0
+   },
+   "tonnes_per_hour": {
+    "mean": 9.799999999999999,
+    "min": 0.0,
+    "max": 24.0
+   },
+   "cycles": {
+    "mean": 2.3333333333333335,
+    "min": 0.0,
+    "max": 6.0
+   },
+   "trucks": {
+    "mean": 0.3333333333333333,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "cycle_time_median_s": {
+    "mean": 106.83333333333333,
+    "min": 0.0,
+    "max": 320.5
+   },
+   "clean_cycle_time_median_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "dig_time_mean_s": {
+    "mean": 6.359999999999999,
+    "min": 0.0,
+    "max": 9.78
+   },
+   "fill_factor_mean": {
+    "mean": 0.9383333333333331,
+    "min": 0.834,
+    "max": 1.023
+   },
+   "truck_wait_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "interventions_per_hour": {
+    "mean": 96.33333333333333,
+    "min": 90.0,
+    "max": 100.0
+   },
+   "protective_stops": {
+    "mean": 369.3333333333333,
+    "min": 245.0,
+    "max": 490.0
+   },
+   "false_stops": {
+    "mean": 361.0,
+    "min": 241.0,
+    "max": 472.0
+   },
+   "radar_dropouts": {
+    "mean": 8664.0,
+    "min": 8637.0,
+    "max": 8705.0
+   },
+   "min_person_distance_moving_m": {
+    "mean": 2.09,
+    "min": 0.68,
+    "max": 4.82
+   },
+   "person_field_entries_while_moving": {
+    "mean": 0.3333333333333333,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "person_under_raised_bucket_moving_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "loc_rms_m": {
+    "mean": 0.007666666666666666,
+    "min": 0.006,
+    "max": 0.01
+   },
+   "loc_rms_gnss_outage_m": {
+    "mean": 0.012000000000000002,
+    "min": 0.005,
+    "max": 0.025
+   },
+   "teleop_latency_p95_ms": {
+    "mean": 128.83333333333334,
+    "min": 128.6,
+    "max": 129.3
+   },
+   "fuel_l_per_t": {
+    "mean": 1480000.3283333334,
+    "min": 0.241,
+    "max": 4440000.0
+   },
+   "e2e_errors": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "interventions_by_reason_total": {
+   "blocked_path": 228,
+   "phase_timeout_goto_pile": 1,
+   "watchdog": 1,
+   "field_stop_not_clearing": 43,
+   "no_clear_path": 16
+  },
+  "stops_by_cause_total": {
+   "FIELD_FRONT": 199,
+   "REMOTE_LINK": 2,
+   "UNDER_BUCKET": 1,
+   "FIELD_REAR": 899,
+   "WATCHDOG": 1,
+   "ESTOP_REMOTE": 1,
+   "FIELD_FRONT|FIELD_REAR": 1,
+   "FIELD_SIDE": 4
+  },
+  "person_stop_response_s": [
+   0.05
+  ],
+  "fill_by_pile": {
+   "A": 0.9904999999999999,
+   "B": 0.834
+  },
+  "log_chain_ok": true
+ },
+ "gnss_delay": {
+  "seeds": [
+   1,
+   2,
+   3
+  ],
+  "runs": [
+   {
+    "sim_minutes": 60.0,
+    "controller": "scripted",
+    "cycles": 46,
+    "tonnes": 210.3,
+    "trucks": 10,
+    "buckets_per_truck": 4.18,
+    "tonnes_per_hour": 210.3,
+    "cycles_per_hour": 46.0,
+    "cycle_time_median_s": 69.8,
+    "cycle_time_p90_s": 82.9,
+    "clean_cycle_time_median_s": 69.5,
+    "dig_time_mean_s": 9.57,
+    "fill_factor_mean": 0.912,
+    "fill_factor_by_pile": {
+     "A": 0.994,
+     "B": 0.833
+    },
+    "truck_wait_s": 6.1,
+    "interventions": 10,
+    "interventions_per_hour": 10.0,
+    "interventions_by_reason": {
+     "phase_timeout_backoff": 1,
+     "remote_link": 1,
+     "field_stop_not_clearing": 1,
+     "no_clear_path": 2,
+     "blocked_path": 2,
+     "phase_timeout_goto_pile": 1,
+     "watchdog": 1,
+     "estop_remote": 1
+    },
+    "protective_stops": 6,
+    "stops_by_cause": {
+     "REMOTE_LINK": 1,
+     "FIELD_FRONT": 1,
+     "FIELD_SIDE": 1,
+     "FIELD_FRONT|UNDER_BUCKET": 1,
+     "WATCHDOG": 1,
+     "ESTOP_REMOTE": 1
+    },
+    "false_stops": 1,
+    "false_stops_per_hour": 1.0,
+    "radar_clutter_objects": 0,
+    "radar_dropouts": 0,
+    "person_stop_response_s": [],
+    "min_person_distance_m": 0.73,
+    "min_person_distance_moving_m": 0.73,
+    "person_field_entries_while_moving": 0,
+    "person_under_raised_bucket_moving_s": 0.0,
+    "loc_rms_m": 0.042,
+    "loc_rms_gnss_outage_m": 0.022,
+    "loc_max_m": 1.738,
+    "loc_filter_resets": 185,
+    "teleop_latency_p50_ms": 101.4,
+    "teleop_latency_p95_ms": 128.6,
+    "teleop_budget_ms": 150.0,
+    "fuel_l": 16.33,
+    "fuel_l_per_t": 0.078,
+    "spill_t": 0.0,
+    "e2e_errors": 0,
+    "gateway_timeouts": 2,
+    "log_chain_ok": true,
+    "log_records": 17,
+    "wall_time_s": 319.5
+   },
+   {
+    "sim_minutes": 60.0,
+    "controller": "scripted",
+    "cycles": 48,
+    "tonnes": 223.3,
+    "trucks": 11,
+    "buckets_per_truck": 4.36,
+    "tonnes_per_hour": 223.3,
+    "cycles_per_hour": 48.0,
+    "cycle_time_median_s": 69.2,
+    "cycle_time_p90_s": 81.0,
+    "clean_cycle_time_median_s": 69.1,
+    "dig_time_mean_s": 9.59,
+    "fill_factor_mean": 0.932,
+    "fill_factor_by_pile": {
+     "A": 1.028,
+     "B": 0.833
+    },
+    "truck_wait_s": 20.5,
+    "interventions": 6,
+    "interventions_per_hour": 6.0,
+    "interventions_by_reason": {
+     "phase_timeout_backoff": 1,
+     "remote_link": 1,
+     "blocked_path": 2,
+     "watchdog": 1,
+     "estop_remote": 1
+    },
+    "protective_stops": 5,
+    "stops_by_cause": {
+     "REMOTE_LINK": 1,
+     "FIELD_SIDE": 2,
+     "WATCHDOG": 1,
+     "ESTOP_REMOTE": 1
+    },
+    "false_stops": 0,
+    "false_stops_per_hour": 0.0,
+    "radar_clutter_objects": 0,
+    "radar_dropouts": 0,
+    "person_stop_response_s": [],
+    "min_person_distance_m": 0.75,
+    "min_person_distance_moving_m": 1.21,
+    "person_field_entries_while_moving": 0,
+    "person_under_raised_bucket_moving_s": 0.0,
+    "loc_rms_m": 0.039,
+    "loc_rms_gnss_outage_m": 0.027,
+    "loc_max_m": 0.213,
+    "loc_filter_resets": 205,
+    "teleop_latency_p50_ms": 101.3,
+    "teleop_latency_p95_ms": 129.7,
+    "teleop_budget_ms": 150.0,
+    "fuel_l": 16.93,
+    "fuel_l_per_t": 0.076,
+    "spill_t": 0.0,
+    "e2e_errors": 0,
+    "gateway_timeouts": 2,
+    "log_chain_ok": true,
+    "log_records": 11,
+    "wall_time_s": 329.6
+   },
+   {
+    "sim_minutes": 60.0,
+    "controller": "scripted",
+    "cycles": 42,
+    "tonnes": 195.5,
+    "trucks": 9,
+    "buckets_per_truck": 4.2,
+    "tonnes_per_hour": 195.5,
+    "cycles_per_hour": 42.0,
+    "cycle_time_median_s": 69.4,
+    "cycle_time_p90_s": 98.8,
+    "clean_cycle_time_median_s": 69.3,
+    "dig_time_mean_s": 9.54,
+    "fill_factor_mean": 0.928,
+    "fill_factor_by_pile": {
+     "A": 1.004,
+     "B": 0.832
+    },
+    "truck_wait_s": 12.0,
+    "interventions": 14,
+    "interventions_per_hour": 14.0,
+    "interventions_by_reason": {
+     "blocked_path": 4,
+     "remote_link": 1,
+     "phase_timeout_goto_pile": 1,
+     "watchdog": 2,
+     "field_stop_not_clearing": 6
+    },
+    "protective_stops": 9,
+    "stops_by_cause": {
+     "FIELD_SIDE": 4,
+     "REMOTE_LINK": 1,
+     "FIELD_FRONT": 1,
+     "FIELD_REAR": 1,
+     "WATCHDOG": 1,
+     "ESTOP_REMOTE": 1
+    },
+    "false_stops": 0,
+    "false_stops_per_hour": 0.0,
+    "radar_clutter_objects": 0,
+    "radar_dropouts": 0,
+    "person_stop_response_s": [],
+    "min_person_distance_m": 1.4,
+    "min_person_distance_moving_m": 1.4,
+    "person_field_entries_while_moving": 0,
+    "person_under_raised_bucket_moving_s": 0.0,
+    "loc_rms_m": 0.039,
+    "loc_rms_gnss_outage_m": 0.025,
+    "loc_max_m": 0.207,
+    "loc_filter_resets": 168,
+    "teleop_latency_p50_ms": 101.2,
+    "teleop_latency_p95_ms": 129.9,
+    "teleop_budget_ms": 150.0,
+    "fuel_l": 15.2,
+    "fuel_l_per_t": 0.078,
+    "spill_t": 0.0,
+    "e2e_errors": 0,
+    "gateway_timeouts": 2,
+    "log_chain_ok": true,
+    "log_records": 22,
+    "wall_time_s": 337.0
+   }
+  ],
+  "summary": {
+   "tonnes": {
+    "mean": 209.70000000000002,
+    "min": 195.5,
+    "max": 223.3
+   },
+   "tonnes_per_hour": {
+    "mean": 209.70000000000002,
+    "min": 195.5,
+    "max": 223.3
+   },
+   "cycles": {
+    "mean": 45.333333333333336,
+    "min": 42.0,
+    "max": 48.0
+   },
+   "trucks": {
+    "mean": 10.0,
+    "min": 9.0,
+    "max": 11.0
+   },
+   "cycle_time_median_s": {
+    "mean": 69.46666666666667,
+    "min": 69.2,
+    "max": 69.8
+   },
+   "clean_cycle_time_median_s": {
+    "mean": 69.3,
+    "min": 69.1,
+    "max": 69.5
+   },
+   "dig_time_mean_s": {
+    "mean": 9.566666666666666,
+    "min": 9.54,
+    "max": 9.59
+   },
+   "fill_factor_mean": {
+    "mean": 0.924,
+    "min": 0.912,
+    "max": 0.932
+   },
+   "truck_wait_s": {
+    "mean": 12.866666666666667,
+    "min": 6.1,
+    "max": 20.5
+   },
+   "interventions_per_hour": {
+    "mean": 10.0,
+    "min": 6.0,
+    "max": 14.0
+   },
+   "protective_stops": {
+    "mean": 6.666666666666667,
+    "min": 5.0,
+    "max": 9.0
+   },
+   "false_stops": {
+    "mean": 0.3333333333333333,
+    "min": 0.0,
+    "max": 1.0
+   },
+   "radar_dropouts": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "min_person_distance_moving_m": {
+    "mean": 1.1133333333333333,
+    "min": 0.73,
+    "max": 1.4
+   },
+   "person_field_entries_while_moving": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "person_under_raised_bucket_moving_s": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   },
+   "loc_rms_m": {
+    "mean": 0.04,
+    "min": 0.039,
+    "max": 0.042
+   },
+   "loc_rms_gnss_outage_m": {
+    "mean": 0.02466666666666667,
+    "min": 0.022,
+    "max": 0.027
+   },
+   "teleop_latency_p95_ms": {
+    "mean": 129.39999999999998,
+    "min": 128.6,
+    "max": 129.9
+   },
+   "fuel_l_per_t": {
+    "mean": 0.07733333333333332,
+    "min": 0.076,
+    "max": 0.078
+   },
+   "e2e_errors": {
+    "mean": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "interventions_by_reason_total": {
+   "phase_timeout_backoff": 2,
+   "remote_link": 3,
+   "field_stop_not_clearing": 7,
+   "no_clear_path": 2,
+   "blocked_path": 8,
+   "phase_timeout_goto_pile": 2,
+   "watchdog": 4,
+   "estop_remote": 2
+  },
+  "stops_by_cause_total": {
+   "REMOTE_LINK": 3,
+   "FIELD_FRONT": 2,
+   "FIELD_SIDE": 7,
+   "FIELD_FRONT|UNDER_BUCKET": 1,
+   "WATCHDOG": 3,
+   "ESTOP_REMOTE": 3,
+   "FIELD_REAR": 1
+  },
+  "person_stop_response_s": [],
+  "fill_by_pile": {
+   "A": 1.0086666666666668,
+   "B": 0.8326666666666666
   },
   "log_chain_ok": true
  }

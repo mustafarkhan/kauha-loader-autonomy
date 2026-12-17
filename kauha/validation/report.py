@@ -16,7 +16,11 @@ from kauha.validation.criteria import CRITERIA
 JSON = REPO_ROOT / "results" / "validation.json"
 MD = REPO_ROOT / "docs" / "results" / "validation.md"
 # Failures that are understood and recorded as open design issues. A new failure breaks CI.
-KNOWN_FAILURES: set[str] = set()
+# Failures that are open findings with a stated plan (docs/safety/safety_concept.md, findings):
+#   V-PUB-07  low clutter only the radars see stops the machine hundreds of times an hour. Safety holds
+#             (no field entries); availability does not. Needs the radar's ground-clutter suppression
+#             or graded travel lanes (site rule), measured on the pilot site.
+KNOWN_FAILURES: set[str] = {"V-PUB-07"}
 
 
 def run() -> list[dict]:

@@ -40,9 +40,13 @@ from `results/campaign.json` and the model files.
   the policy was 3 % ahead. With the measured 60 s, a full bucket matters more
   than a quick one. The tuned rule set then ties overall and wins clearly on
   crushed rock.
-- The default shift controller is still the learned policy, so the
-  learned-vs-rule comparison stays visible in every campaign. The difference in
-  tonnes is within the seed spread (section 3).
+- The default shift controller is now the tuned rule set
+  (`python -m kauha.demo.shift` without `--controller`). The campaign still runs
+  both, so the learned-vs-rule comparison stays visible. A +0.8 % difference is
+  far inside the roughly 10 % gap measured between wheel-loader digging
+  simulators and a real WA320-7 (Aoshima & Servin 2024,
+  doi:10.1007/s11044-024-10005-5), so the twin cannot rank the two; the
+  difference in tonnes is also within the seed spread (section 3).
 - PPO training was unstable: validation score fell after the first checkpoints.
   The selected checkpoint is the best on validation. `models/bucket_training.json`
   has the full log.
@@ -163,6 +167,35 @@ is the like-for-like comparison: 0.76 m at worst, against 0.24 m in v1.
   off by default.
 - **Winter braking barely changed throughput.** The machine rarely travels
   above the winter limit of 2.41 m/s on this short site.
+
+### Radar realism and GNSS latency (December 2026)
+
+Two configurations were added after a literature check of the twin's
+assumptions (`docs/safety/safety_concept.md`, findings 4-6). Both run the
+rule-based bucket controller; 60 minutes, seeds 1-3, mean (min-max).
+
+| | Rule-based (reference) | Radar clutter + lost frames | GNSS fixes 1 s late |
+|---|---|---|---|
+| Tonnes loaded | 216 (201-233) | 10 (0-24) | 210 (196-223) |
+| False stops | 1.0 | 361 (241-472) | 0.3 |
+| Remote interventions per hour | 6.0 | 96 | 10 |
+| Localisation RMS | 0.02 m | 0.01 m | 0.04 m |
+| Person entered a protective field while moving | 0 | 0.3 (0-1) | 0 |
+
+- **Radar clutter.** Twelve low objects (ruts, berms, rocks over about 0.3 m)
+  that only the radars see, and 2 % lost radar frames. Ruff (2006) found such
+  objects behind 18 % of a haul-truck radar's alarms. The machine stops at the
+  same objects every cycle, and in one shift a person entered a field while it
+  moved during that cycling. This is an open finding
+  (V-PUB-07 fails): the radar's ground-clutter suppression or graded travel
+  lanes have to be specified before the radar is bought.
+- **GNSS latency.** Before the EKF matched late fixes with the estimate at
+  their measurement time, the same 1 s delay gave 0.57 m RMS, 2858 filter
+  resets and 104 t in seed 1. The remaining gap to the reference comes from
+  `field_stop_not_clearing` recoveries (7 in three shifts), a stall the delay
+  exposed (finding 6).
+- The other configurations in `results/campaign.json` were not re-run on
+  this change.
 
 ### Process-level SIL
 
@@ -336,9 +369,13 @@ budget ran alongside it. Each episode is 150 s of the full stack.
 - **CMA-ES compared with random testing.** Most random routes were invalid,
   because they crossed a forbidden zone. With the rules broken, CMA-ES put 7
   episodes under 0.5 m against random's 3, and found the only contact.
-- **The search space is small.** It covers one person, two-leg routes and dust.
-  Two people together, other vehicles and sensor faults during the search are
-  not covered (`safety_concept.md`, item 10).
+- **The search space is small.** It covered one person, two-leg routes and dust.
+  A wider search now adds a second person and sparse radar faults
+  (`--walkers 2 --faults`). Its first run (rules kept, 400 episodes, 118 with
+  valid routes, rule-based bucket) found **7 contacts**, all during teleop
+  recovery after radar false stops. One cause was the twin's scanner model (a
+  person against a scanner was invisible) and is fixed; the rest are open and
+  listed in `safety_concept.md`, item 10. Other vehicles are still not covered.
 
 ### Safety case
 
@@ -387,11 +424,12 @@ only hardware and certification can close them. The rendered argument is
 python -m kauha.train.tune_baseline
 python -m kauha.train.train_bucket --steps 2000000
 python -m kauha.train.train_ppe --epochs 12
-python -m kauha.demo.campaign --seeds 1 2 3            # includes the load-and-carry configuration
+python -m kauha.demo.campaign --seeds 1 2 3            # includes load-and-carry, radar clutter, GNSS delay
 python -m kauha.verify.prove
 python -m kauha.adversary.search --mode rules-kept --budget 160
 python -m kauha.adversary.search --mode rules-kept --budget 160 --task carry
 python -m kauha.adversary.search --mode rules-broken --budget 160
+python -m kauha.adversary.search --mode rules-kept --budget 96 --walkers 2 --faults --controller scripted
 python -m kauha.demo.report && python -m kauha.demo.replay3d
 python -m kauha.demo.replay3d --run results/runs/carry_s1 --out docs/results/kauha_3d_carry.html
 python -m kauha.assurance.case --check
