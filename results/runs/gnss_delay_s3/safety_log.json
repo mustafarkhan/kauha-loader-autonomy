@@ -1,0 +1,259 @@
+[
+ {
+  "seq": 0,
+  "t": 392.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_SIDE",
+   "field": "standstill",
+   "v": -0.059
+  },
+  "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+  "hash": "10dddb3c867afaa0d4b918105d6b16d88e81013306844fd071de3358af6ee45e"
+ },
+ {
+  "seq": 1,
+  "t": 423.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_SIDE"
+  },
+  "prev": "10dddb3c867afaa0d4b918105d6b16d88e81013306844fd071de3358af6ee45e",
+  "hash": "379a3367a312ad676fc7c8abedd3ab70c10b1f217d577bfad5b79b3a61103642"
+ },
+ {
+  "seq": 2,
+  "t": 423.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_SIDE"
+  },
+  "prev": "379a3367a312ad676fc7c8abedd3ab70c10b1f217d577bfad5b79b3a61103642",
+  "hash": "19cdd9a30dab33e6fd0e5d977e7fb90056cc788ebb09aaa3cd9b5747a2863ab5"
+ },
+ {
+  "seq": 3,
+  "t": 720.475,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "REMOTE_LINK",
+   "age": 0.525
+  },
+  "prev": "19cdd9a30dab33e6fd0e5d977e7fb90056cc788ebb09aaa3cd9b5747a2863ab5",
+  "hash": "18a653b8c9f413a0eb954f49bf4c142a03819f2af87bd91a6f99af305e564510"
+ },
+ {
+  "seq": 4,
+  "t": 737.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "REMOTE_LINK"
+  },
+  "prev": "18a653b8c9f413a0eb954f49bf4c142a03819f2af87bd91a6f99af305e564510",
+  "hash": "bd4dadde1ce8d1e1d822b65f5da195a91c562b87a538893e6a25f77985e49ade"
+ },
+ {
+  "seq": 5,
+  "t": 1122.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_SIDE",
+   "field": "rev_2.5_R2",
+   "v": -2.288
+  },
+  "prev": "bd4dadde1ce8d1e1d822b65f5da195a91c562b87a538893e6a25f77985e49ade",
+  "hash": "dd1b490e2986d768c413651d979c15132fba5e1a5fdb87cbaf849bdf4896c078"
+ },
+ {
+  "seq": 6,
+  "t": 1125.65,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_SIDE"
+  },
+  "prev": "dd1b490e2986d768c413651d979c15132fba5e1a5fdb87cbaf849bdf4896c078",
+  "hash": "61f78d442ef0dbc792c6fdb2e15094ec833e5fc55334d27e495e6bc5d1a575ab"
+ },
+ {
+  "seq": 7,
+  "t": 1127.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_SIDE",
+   "field": "front_side_reversing",
+   "v": -2.144
+  },
+  "prev": "61f78d442ef0dbc792c6fdb2e15094ec833e5fc55334d27e495e6bc5d1a575ab",
+  "hash": "f9f48f57a545c682774d0d048afa10bdc5dcec7e956a2e69d2ea1eade05e05e6"
+ },
+ {
+  "seq": 8,
+  "t": 1132.5,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_SIDE"
+  },
+  "prev": "f9f48f57a545c682774d0d048afa10bdc5dcec7e956a2e69d2ea1eade05e05e6",
+  "hash": "1866ea7c1afd0a99ed186234f7fd090616ce952f7fa212b5e4b8ca0114e882c7"
+ },
+ {
+  "seq": 9,
+  "t": 1146.25,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "fwd_1.5_R1",
+   "v": 0.996
+  },
+  "prev": "1866ea7c1afd0a99ed186234f7fd090616ce952f7fa212b5e4b8ca0114e882c7",
+  "hash": "cf2d0764071ecf9039aea0bc9415e3b1759be95278631577931900c9ab32f86f"
+ },
+ {
+  "seq": 10,
+  "t": 1180.95,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "cf2d0764071ecf9039aea0bc9415e3b1759be95278631577931900c9ab32f86f",
+  "hash": "d858d1d1936829c406f09f03e5c7bc83b6a6b3c28497c712bde2115559519356"
+ },
+ {
+  "seq": 11,
+  "t": 1245.25,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_SIDE",
+   "field": "fwd_0.5_S",
+   "v": 0.292
+  },
+  "prev": "d858d1d1936829c406f09f03e5c7bc83b6a6b3c28497c712bde2115559519356",
+  "hash": "f458c49a17fd7f8dc9fd31278fc9ba14d1968b00e1800d9a84a252b99a6f12de"
+ },
+ {
+  "seq": 12,
+  "t": 1248.2,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_SIDE"
+  },
+  "prev": "f458c49a17fd7f8dc9fd31278fc9ba14d1968b00e1800d9a84a252b99a6f12de",
+  "hash": "020b4fc995a7d079c8658ea0653d3c92ad0093b5cbc5324b13d06066bcff52d6"
+ },
+ {
+  "seq": 13,
+  "t": 1248.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_SIDE"
+  },
+  "prev": "020b4fc995a7d079c8658ea0653d3c92ad0093b5cbc5324b13d06066bcff52d6",
+  "hash": "14b1c43e9e659c284c2d4dd5e5d316447ca667cbf6c93d81853387426c753533"
+ },
+ {
+  "seq": 14,
+  "t": 1587.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_L1",
+   "v": -1.97
+  },
+  "prev": "14b1c43e9e659c284c2d4dd5e5d316447ca667cbf6c93d81853387426c753533",
+  "hash": "91a893d4274862ae4036ebdef74bb5581b774ead3af8baa110bfab8353723fbf"
+ },
+ {
+  "seq": 15,
+  "t": 1588.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "standstill",
+   "v": 0.026
+  },
+  "prev": "91a893d4274862ae4036ebdef74bb5581b774ead3af8baa110bfab8353723fbf",
+  "hash": "2d981a0b4c8f640e1f3b32e4db2b7e00648b21a67ce038632937bfe0239a4f76"
+ },
+ {
+  "seq": 16,
+  "t": 1619.1,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_FRONT"
+  },
+  "prev": "2d981a0b4c8f640e1f3b32e4db2b7e00648b21a67ce038632937bfe0239a4f76",
+  "hash": "5cbb70325651ad3a2ad3fb59f1cf03d69315e25f5febfc2e156ca8c1f6c8a2ae"
+ },
+ {
+  "seq": 17,
+  "t": 1619.1,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT|FIELD_REAR"
+  },
+  "prev": "5cbb70325651ad3a2ad3fb59f1cf03d69315e25f5febfc2e156ca8c1f6c8a2ae",
+  "hash": "6e7a63394b1e89c26e92d88e0bdf3d389df765708bf1850a3133e54ece95cc9d"
+ },
+ {
+  "seq": 18,
+  "t": 2880.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "WATCHDOG",
+   "age": 0.2
+  },
+  "prev": "6e7a63394b1e89c26e92d88e0bdf3d389df765708bf1850a3133e54ece95cc9d",
+  "hash": "efd3b37ac8f93a218a3ae2224b94f9f27291ef02498204dfc639d9e9eb357a74"
+ },
+ {
+  "seq": 19,
+  "t": 2910.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "WATCHDOG"
+  },
+  "prev": "efd3b37ac8f93a218a3ae2224b94f9f27291ef02498204dfc639d9e9eb357a74",
+  "hash": "f545cd570fc925dc95dfc3b849c9c71e18d9925ce72606b350ca1c7814ef67df"
+ },
+ {
+  "seq": 20,
+  "t": 3240.0,
+  "kind": "stop",
+  "data": {
+   "state": "EMERGENCY_STOP",
+   "cause": "ESTOP_REMOTE"
+  },
+  "prev": "f545cd570fc925dc95dfc3b849c9c71e18d9925ce72606b350ca1c7814ef67df",
+  "hash": "69d8aa383ee777d82f82a6fc14345540bee0236ceef0f53bf0db22e2bb3abdf3"
+ },
+ {
+  "seq": 21,
+  "t": 3240.15,
+  "kind": "stop",
+  "data": {
+   "state": "EMERGENCY_STOP",
+   "cause": "FIELD_SIDE",
+   "field": "fwd_0.5_S",
+   "v": 0.42
+  },
+  "prev": "69d8aa383ee777d82f82a6fc14345540bee0236ceef0f53bf0db22e2bb3abdf3",
+  "hash": "5c001549a4d3e3a27e620fb3d43b45885664ea5a8fc54f9807ea023b73394fb1"
+ }
+]

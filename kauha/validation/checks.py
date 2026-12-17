@@ -669,6 +669,77 @@ def v_dat_06(max_frames: int = 400) -> Result:
                   "shows whether people stay visible to radar in fog and snow, not that the rated device detects them.")
 
 
+def v_std_08() -> Result:
+    from kauha.safety.coverage import RADAR_HEIGHT, lying_person_coverage, radar_lying_range
+    from kauha.safety.fields import build_field_sets
+    from kauha.safety.stopping import StopBudget
+    cov = lying_person_coverage(build_field_sets(StopBudget()))
+    d_front, d_rear = radar_lying_range(RADAR_HEIGHT["front"]), radar_lying_range(RADAR_HEIGHT["rear"])
+    fwd = min(v for k, v in cov.items() if k.startswith("fwd_"))
+    rev = min(v for k, v in cov.items() if k.startswith("rev_"))
+    return Result("open", f"twin geometry: a lying person is inside a radar beam over {100 * fwd:.0f} % of every "
+                  f"forward field and at least {100 * rev:.0f} % of every reversing field (radars at "
+                  f"{RADAR_HEIGHT['front']} m front, {RADAR_HEIGHT['rear']} m rear; beam reaches 0.3 m from "
+                  f"{d_front:.1f} m / {d_rear:.1f} m)",
+                  "The zone has to be mapped on the machine with test persons as ISO 16001 describes; the 1:8 "
+                  "testbed's test T4 is the first place. Inside a beam is not detected: a lying person's radar "
+                  "return is not rated by any supplier, so residual risk 11 stands.")
+
+
+def v_std_09() -> Result:
+    return Result("open", "radar not selected",
+                  "Needs the supplier's statement of detection capability for a moving outdoor machine, the "
+                  "response time (the stop budget assumes 0.10 s, StopBudget.radar_response_s) and the "
+                  "environmental tests. V-PUB-06 shows what a slower radar costs in speed.")
+
+
+def v_pub_05() -> Result:
+    import kauha.safety.coverage as c
+    from kauha.safety.fields import build_field_sets
+    from kauha.safety.stopping import StopBudget
+    worst = None
+    for b in (StopBudget(), StopBudget().winter()):
+        sets = build_field_sets(b)
+        lo, hi = 0.0, 9.0
+        for _ in range(20):
+            m = (lo + hi) / 2
+            lay = tuple(type(s)(**{**s.__dict__, "min_range": m}) if s.kind == "radar" else s for s in c.LAYOUT)
+            lo, hi = (lo, m) if c.uncovered(sets, lay) else (m, hi)
+        worst = lo if worst is None else min(worst, lo)
+    return Result("pass" if worst >= 3.0 else "fail",
+                  f"every stopping field stays covered with radars blind up to {worst:.2f} m from the antenna",
+                  f"The design credits radars only beyond {c.RADAR_MIN_RANGE} m (RADAR_MIN_RANGE); the scanners "
+                  "watch the near band. The supplier's real near-field limit replaces the planning value.")
+
+
+def v_pub_06() -> Result:
+    from kauha.safety.stopping import StopBudget, radar_speed_cap
+    b = StopBudget()
+    now, slow, worse = radar_speed_cap(b, b.radar_response_s), radar_speed_cap(b, 0.5), \
+        radar_speed_cap(b, 0.5, extra_margin_m=0.67)
+    return Result("finding", f"dry speed limit {now:.2f} m/s with a 0.10 s radar; {slow:.2f} m/s with 0.5 s; "
+                  f"{worse:.2f} m/s with 0.5 s and 0.67 m extra range loss",
+                  "The radar's response sets the autonomous speed as much as the scanners' range does. "
+                  "Requirement: radar response <= 0.10 s, measured on the moving machine (1:8 testbed T3), or "
+                  "the speed bands are rebuilt from StopBudget(radar_response_s=measured).")
+
+
+def v_pub_07() -> Result:
+    runs = sorted((REPO_ROOT / "results" / "runs").glob("radar_real_s*/kpis.json"))
+    if not runs:
+        return Result("open", "not run", "python -m kauha.demo.campaign --only radar_real")
+    ks = [json.loads(r.read_text()) for r in runs]
+    hours = [k["sim_minutes"] / 60 for k in ks]
+    fph = [k["false_stops"] / h for k, h in zip(ks, hours)]
+    entries = sum(k["person_field_entries_while_moving"] for k in ks)
+    ok = max(fph) < 1.0 and entries == 0
+    return Result("pass" if ok else "fail",
+                  f"false stops {min(fph):.1f}-{max(fph):.1f} per hour over {len(ks)} seeds; "
+                  f"{entries} person field entries while moving",
+                  "12 low objects per site that only the radars see and 2 % lost radar frames; the clutter count "
+                  "is a planning value, to be replaced by a survey of the pilot site.")
+
+
 def _not_built(what: str):
     return lambda: Result("open", "not built", what)
 
@@ -677,7 +748,8 @@ CHECKS = {
     "V-STD-01": v_std_01, "V-STD-02": v_std_02, "V-STD-03": v_std_03, "V-STD-04": v_std_04, "V-STD-05": v_std_05,
     "V-STD-06": v_std_06, "V-STD-07": v_std_07, "V-PUB-01": v_pub_01, "V-PUB-02": v_pub_02, "V-PUB-03": v_pub_03,
     "V-PUB-04": v_pub_04, "V-DAT-01": v_dat_01, "V-DAT-02": v_dat_02, "V-DAT-03": v_dat_03, "V-DAT-04": v_dat_04,
-    "V-DAT-05": v_dat_05, "V-DAT-06": v_dat_06,
+    "V-DAT-05": v_dat_05, "V-DAT-06": v_dat_06, "V-STD-08": v_std_08, "V-STD-09": v_std_09,
+    "V-PUB-05": v_pub_05, "V-PUB-06": v_pub_06, "V-PUB-07": v_pub_07,
     "V-DAT-07": _not_built("The benchmark's download page and file format could not be read from the build "
                            "environment. Needs the format description, then the EKF run on its logged GNSS and "
                            "IMU instead of the twin's."),

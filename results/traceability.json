@@ -315,6 +315,22 @@
     "outcome": "passed"
    },
    {
+    "test": "tests/safety/test_radar_realism.py::test_radar_is_not_credited_in_its_near_field",
+    "outcome": "passed"
+   },
+   {
+    "test": "tests/safety/test_radar_realism.py::test_scanners_cover_a_three_metre_radar_blind_band",
+    "outcome": "passed"
+   },
+   {
+    "test": "tests/safety/test_radar_realism.py::test_low_object_only_the_radar_sees_stops_the_machine",
+    "outcome": "passed"
+   },
+   {
+    "test": "tests/safety/test_radar_realism.py::test_lost_radar_frames_hold_the_last_frame_and_fail_safe",
+    "outcome": "passed"
+   },
+   {
     "test": "tests/scenario/test_person_intrusion.py::test_stops_before_person_winter[1.0]",
     "outcome": "passed"
    },

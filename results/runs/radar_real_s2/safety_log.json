@@ -1,0 +1,7521 @@
+[
+ {
+  "seq": 0,
+  "t": 5.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "fwd_3.0_S",
+   "v": 2.992
+  },
+  "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+  "hash": "4a558447997d700f6defa496252ca202ca52b461038cc597cc717a9674475a27"
+ },
+ {
+  "seq": 1,
+  "t": 10.1,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "4a558447997d700f6defa496252ca202ca52b461038cc597cc717a9674475a27",
+  "hash": "0b32e3a4cb409eda774c1bbd5f4587dcfbc43f9d833a94d8dacafb98010e5184"
+ },
+ {
+  "seq": 2,
+  "t": 10.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "fwd_1.5_L1",
+   "v": 0.675
+  },
+  "prev": "0b32e3a4cb409eda774c1bbd5f4587dcfbc43f9d833a94d8dacafb98010e5184",
+  "hash": "107b00f84680690389ca1277a97ea698ddc9625e9c6c80652395a56e4b725c98"
+ },
+ {
+  "seq": 3,
+  "t": 14.05,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "107b00f84680690389ca1277a97ea698ddc9625e9c6c80652395a56e4b725c98",
+  "hash": "15b0dcccb96b2b718a4338f573671571e7ea728516434203755aa35549ddeb36"
+ },
+ {
+  "seq": 4,
+  "t": 14.75,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "fwd_1.5_L1",
+   "v": 0.655
+  },
+  "prev": "15b0dcccb96b2b718a4338f573671571e7ea728516434203755aa35549ddeb36",
+  "hash": "2ac82da6390dc36f44500dddb2a2a7bc780e55ae0c2252798c54054f91007587"
+ },
+ {
+  "seq": 5,
+  "t": 18.0,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "2ac82da6390dc36f44500dddb2a2a7bc780e55ae0c2252798c54054f91007587",
+  "hash": "afe8f6045e93c77b59cd170ce400b684e2c40a14f201281c1842701133c56195"
+ },
+ {
+  "seq": 6,
+  "t": 18.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "fwd_0.5_L1",
+   "v": 0.163
+  },
+  "prev": "afe8f6045e93c77b59cd170ce400b684e2c40a14f201281c1842701133c56195",
+  "hash": "30dc3beb49b9f9fcb3a9165e4c177144a584e22debc5c68a43e14d16fbef2a87"
+ },
+ {
+  "seq": 7,
+  "t": 29.15,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_FRONT"
+  },
+  "prev": "30dc3beb49b9f9fcb3a9165e4c177144a584e22debc5c68a43e14d16fbef2a87",
+  "hash": "6c3d3a505f1afcf59c98b8821d078522b68196a7fe1f36f531c1b653a141bcee"
+ },
+ {
+  "seq": 8,
+  "t": 29.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "6c3d3a505f1afcf59c98b8821d078522b68196a7fe1f36f531c1b653a141bcee",
+  "hash": "91b629c4a26c7cac809a8d54e1e5a1d4ab386f27ee0e53487bd9073191ca15fe"
+ },
+ {
+  "seq": 9,
+  "t": 29.325,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "recovery",
+   "v": 0.056
+  },
+  "prev": "91b629c4a26c7cac809a8d54e1e5a1d4ab386f27ee0e53487bd9073191ca15fe",
+  "hash": "613a0c67ecbff1c48f9ebade1a1a97e99f31264023980c859710073de6f061d9"
+ },
+ {
+  "seq": 10,
+  "t": 32.2,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_FRONT"
+  },
+  "prev": "613a0c67ecbff1c48f9ebade1a1a97e99f31264023980c859710073de6f061d9",
+  "hash": "793067e3ccc243ddc16988f085be9c92951802edfa102752ab712c48db85a912"
+ },
+ {
+  "seq": 11,
+  "t": 32.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "793067e3ccc243ddc16988f085be9c92951802edfa102752ab712c48db85a912",
+  "hash": "5524b6c431e4b9fae829c8ee01773c8751c92cd0dd89949e5daf3c182d0a059d"
+ },
+ {
+  "seq": 12,
+  "t": 47.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_3.0_S",
+   "v": -2.549
+  },
+  "prev": "5524b6c431e4b9fae829c8ee01773c8751c92cd0dd89949e5daf3c182d0a059d",
+  "hash": "47c7ce4e9ca0bbfaf5038638d7c5939ce37b7ebd97a7dba1636a157736c6503c"
+ },
+ {
+  "seq": 13,
+  "t": 50.65,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "47c7ce4e9ca0bbfaf5038638d7c5939ce37b7ebd97a7dba1636a157736c6503c",
+  "hash": "6f4632ccfbd43f4386057cb252f56f9315a61f2556ccd43ddf301a65ec898bae"
+ },
+ {
+  "seq": 14,
+  "t": 51.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -1.012
+  },
+  "prev": "6f4632ccfbd43f4386057cb252f56f9315a61f2556ccd43ddf301a65ec898bae",
+  "hash": "4a49ea27f9e0c66aab3ae33755acb333b1454e186c7d33491a8ae36119b5f91a"
+ },
+ {
+  "seq": 15,
+  "t": 55.05,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4a49ea27f9e0c66aab3ae33755acb333b1454e186c7d33491a8ae36119b5f91a",
+  "hash": "8db4d10814734a74c0c624c3e1e758a11f88aa74353992597cb7669788032a9b"
+ },
+ {
+  "seq": 16,
+  "t": 56.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.846
+  },
+  "prev": "8db4d10814734a74c0c624c3e1e758a11f88aa74353992597cb7669788032a9b",
+  "hash": "9ea87ded26180175646b5f5a2a36d28051633a6e4c08da06ea03448612a60f4b"
+ },
+ {
+  "seq": 17,
+  "t": 63.1,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "9ea87ded26180175646b5f5a2a36d28051633a6e4c08da06ea03448612a60f4b",
+  "hash": "aef37de24a8cb0a4c4f887c743d93f4a424e0e791ef0de79fe2266a4962e96ee"
+ },
+ {
+  "seq": 18,
+  "t": 63.1,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "aef37de24a8cb0a4c4f887c743d93f4a424e0e791ef0de79fe2266a4962e96ee",
+  "hash": "9bd74f1c0e36a7844cfe8dcc5b59ccb3f339065e55c4e06c0b230e831f7fce85"
+ },
+ {
+  "seq": 19,
+  "t": 86.25,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "fwd_3.0_S",
+   "v": 2.96
+  },
+  "prev": "9bd74f1c0e36a7844cfe8dcc5b59ccb3f339065e55c4e06c0b230e831f7fce85",
+  "hash": "8e7cf9caa6a96e41cabdddd66b553b4bed861e8fefd55c1fb70015c77855508c"
+ },
+ {
+  "seq": 20,
+  "t": 90.0,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "8e7cf9caa6a96e41cabdddd66b553b4bed861e8fefd55c1fb70015c77855508c",
+  "hash": "1297e69d602c9539d327a35de1b63bb3a2895ffa92f92eed628bb89bfe39c38f"
+ },
+ {
+  "seq": 21,
+  "t": 90.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "fwd_1.5_S",
+   "v": 0.622
+  },
+  "prev": "1297e69d602c9539d327a35de1b63bb3a2895ffa92f92eed628bb89bfe39c38f",
+  "hash": "e3cca9e52a67de1c853f788f90b594de6d4fcc6ad5e975aea21303ad2611fc08"
+ },
+ {
+  "seq": 22,
+  "t": 93.95,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "e3cca9e52a67de1c853f788f90b594de6d4fcc6ad5e975aea21303ad2611fc08",
+  "hash": "fc3f11eb8a8ab1d9b07e87fb740de420290949a655a2b73e26780bb0a56aa9b3"
+ },
+ {
+  "seq": 23,
+  "t": 94.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "fwd_1.5_S",
+   "v": 0.608
+  },
+  "prev": "fc3f11eb8a8ab1d9b07e87fb740de420290949a655a2b73e26780bb0a56aa9b3",
+  "hash": "c3c8cffa9196f140299528afbe49196056334ab983df7658d633994286be3765"
+ },
+ {
+  "seq": 24,
+  "t": 96.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "c3c8cffa9196f140299528afbe49196056334ab983df7658d633994286be3765",
+  "hash": "eaa18ca505b105f2b2fcb3a67611da4bc01b11d78b886a8177743cc383837ec2"
+ },
+ {
+  "seq": 25,
+  "t": 178.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_3.0_S",
+   "v": -2.504
+  },
+  "prev": "eaa18ca505b105f2b2fcb3a67611da4bc01b11d78b886a8177743cc383837ec2",
+  "hash": "7d228e7447eda40d2de04ecbccc6348296a33cdf85e3f4876c9d7913b9501840"
+ },
+ {
+  "seq": 26,
+  "t": 182.05,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "7d228e7447eda40d2de04ecbccc6348296a33cdf85e3f4876c9d7913b9501840",
+  "hash": "27ddb5d0eda249e951ea367f95d99bfb71425b2b309ac9253f638d26ad5092aa"
+ },
+ {
+  "seq": 27,
+  "t": 182.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.608
+  },
+  "prev": "27ddb5d0eda249e951ea367f95d99bfb71425b2b309ac9253f638d26ad5092aa",
+  "hash": "437768c7c54653c78572260bc93268a8c28ab480b5cb64cb6d24d5a8cbe2ed71"
+ },
+ {
+  "seq": 28,
+  "t": 186.0,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "437768c7c54653c78572260bc93268a8c28ab480b5cb64cb6d24d5a8cbe2ed71",
+  "hash": "b6fb3571f881d05cc26e9f357be9b4e4fa0a89c1d60b54bba5bd4a54bfdde408"
+ },
+ {
+  "seq": 29,
+  "t": 186.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.264
+  },
+  "prev": "b6fb3571f881d05cc26e9f357be9b4e4fa0a89c1d60b54bba5bd4a54bfdde408",
+  "hash": "b8579e65c3286bd76caa5774bd8d315c8013728d7298bdd5ca7dddd918e98fa4"
+ },
+ {
+  "seq": 30,
+  "t": 189.05,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b8579e65c3286bd76caa5774bd8d315c8013728d7298bdd5ca7dddd918e98fa4",
+  "hash": "2e7bba3635e700cea779ed0eff605e562cf39b6aa3206520548b380025e03e5b"
+ },
+ {
+  "seq": 31,
+  "t": 189.05,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "2e7bba3635e700cea779ed0eff605e562cf39b6aa3206520548b380025e03e5b",
+  "hash": "a99136986e0b1c3e19fb4cb7167d0f248e054b7d714f08e78b5497c14254fab1"
+ },
+ {
+  "seq": 32,
+  "t": 189.4,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.077
+  },
+  "prev": "a99136986e0b1c3e19fb4cb7167d0f248e054b7d714f08e78b5497c14254fab1",
+  "hash": "5a4e311f210b54a94b1e5abfaa6b0c2292bfd3670bbd2eeb7e8ae4e8db6d7840"
+ },
+ {
+  "seq": 33,
+  "t": 192.1,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "5a4e311f210b54a94b1e5abfaa6b0c2292bfd3670bbd2eeb7e8ae4e8db6d7840",
+  "hash": "70bdcecb92bd40446336bbe70f68ab77f80fcc3cb6f3f284eed83cfd04f4c532"
+ },
+ {
+  "seq": 34,
+  "t": 192.1,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "70bdcecb92bd40446336bbe70f68ab77f80fcc3cb6f3f284eed83cfd04f4c532",
+  "hash": "10f998ef2da8c5008fe74f67cbdf089f71e6d9f0b5f72f693a6bcf875bbad051"
+ },
+ {
+  "seq": 35,
+  "t": 192.425,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.1
+  },
+  "prev": "10f998ef2da8c5008fe74f67cbdf089f71e6d9f0b5f72f693a6bcf875bbad051",
+  "hash": "d6372e3644560d0162e1d82eb398b926a28f7ba96d01e03954c2458091e45c74"
+ },
+ {
+  "seq": 36,
+  "t": 195.15,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "d6372e3644560d0162e1d82eb398b926a28f7ba96d01e03954c2458091e45c74",
+  "hash": "fd938b0ce60314fb339787306130517abffc7938b01de5349a2cced494e072fd"
+ },
+ {
+  "seq": 37,
+  "t": 195.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "fd938b0ce60314fb339787306130517abffc7938b01de5349a2cced494e072fd",
+  "hash": "42ac34375ebcb2d5a28b2b8f7db526cedc9cbaa77e15633c6e8b22545a5e9f58"
+ },
+ {
+  "seq": 38,
+  "t": 195.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.083
+  },
+  "prev": "42ac34375ebcb2d5a28b2b8f7db526cedc9cbaa77e15633c6e8b22545a5e9f58",
+  "hash": "67f771b63084e4536b5be89a0b380dbae82d0a49d76e9e1baedc6c42f475fad0"
+ },
+ {
+  "seq": 39,
+  "t": 198.2,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "67f771b63084e4536b5be89a0b380dbae82d0a49d76e9e1baedc6c42f475fad0",
+  "hash": "cda63f78e186a29d4857bcb74b2b9e93203c8c304f1bdb47daae96a2498ffa9c"
+ },
+ {
+  "seq": 40,
+  "t": 198.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cda63f78e186a29d4857bcb74b2b9e93203c8c304f1bdb47daae96a2498ffa9c",
+  "hash": "d100b0eaa3198963ddd978d558484176c1ba0d922df89d9a106529c6dc1d9753"
+ },
+ {
+  "seq": 41,
+  "t": 198.475,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.06
+  },
+  "prev": "d100b0eaa3198963ddd978d558484176c1ba0d922df89d9a106529c6dc1d9753",
+  "hash": "aff8b71f7055eb8d307cd8bdfbdbb11373dd4390606782489c05db0f4b75d3af"
+ },
+ {
+  "seq": 42,
+  "t": 201.25,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "aff8b71f7055eb8d307cd8bdfbdbb11373dd4390606782489c05db0f4b75d3af",
+  "hash": "9aa082e80ffc234ae9218c2f24c9c691f4cea594f5b4955016ca167589633b09"
+ },
+ {
+  "seq": 43,
+  "t": 201.25,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9aa082e80ffc234ae9218c2f24c9c691f4cea594f5b4955016ca167589633b09",
+  "hash": "250bc5a57f35fce8a79e662050eb26ace9672c55acce1a0fe5fb87cf45d0dc32"
+ },
+ {
+  "seq": 44,
+  "t": 201.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.066
+  },
+  "prev": "250bc5a57f35fce8a79e662050eb26ace9672c55acce1a0fe5fb87cf45d0dc32",
+  "hash": "a0eb71ae1aefc9db3d4b9ec0202119a3ea57b452c400f28cdb83cd00a4913c1c"
+ },
+ {
+  "seq": 45,
+  "t": 204.3,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a0eb71ae1aefc9db3d4b9ec0202119a3ea57b452c400f28cdb83cd00a4913c1c",
+  "hash": "23f44b26e38a06b186f2020561a0e9b6bf282b80fa33633b3313c9a33bce052e"
+ },
+ {
+  "seq": 46,
+  "t": 204.3,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "23f44b26e38a06b186f2020561a0e9b6bf282b80fa33633b3313c9a33bce052e",
+  "hash": "540c8427820a22b332a8cc3483441b00d56d850d38d8e5e6f0af0efc1a56f6c6"
+ },
+ {
+  "seq": 47,
+  "t": 204.625,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.082
+  },
+  "prev": "540c8427820a22b332a8cc3483441b00d56d850d38d8e5e6f0af0efc1a56f6c6",
+  "hash": "a4239f8f88c3d3ba564b294256306b303f40fc286d33262cc240d2e23a075b7b"
+ },
+ {
+  "seq": 48,
+  "t": 207.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a4239f8f88c3d3ba564b294256306b303f40fc286d33262cc240d2e23a075b7b",
+  "hash": "aa3fd9433c278a16c106b287202e45a51d70baeaa5600ced76eec1aceb8a7a3f"
+ },
+ {
+  "seq": 49,
+  "t": 207.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "aa3fd9433c278a16c106b287202e45a51d70baeaa5600ced76eec1aceb8a7a3f",
+  "hash": "da8264389122efa70ffbb2a9101e2480a0ef686a969c533c7a58505f6fefe8db"
+ },
+ {
+  "seq": 50,
+  "t": 207.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.073
+  },
+  "prev": "da8264389122efa70ffbb2a9101e2480a0ef686a969c533c7a58505f6fefe8db",
+  "hash": "4dfb8127d94da787ab645ca8ce9147be31e6c519b09658214c64bcf2d3db5cce"
+ },
+ {
+  "seq": 51,
+  "t": 210.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "4dfb8127d94da787ab645ca8ce9147be31e6c519b09658214c64bcf2d3db5cce",
+  "hash": "a9e547d2cf3739fd622fb0779b9b3905e34c64992342b4b1842f82a049dd2be7"
+ },
+ {
+  "seq": 52,
+  "t": 210.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "a9e547d2cf3739fd622fb0779b9b3905e34c64992342b4b1842f82a049dd2be7",
+  "hash": "e93a49b3df757b6b553d1c274af501449c33845d8a1e431380bc4f5295c3687f"
+ },
+ {
+  "seq": 53,
+  "t": 210.675,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.053
+  },
+  "prev": "e93a49b3df757b6b553d1c274af501449c33845d8a1e431380bc4f5295c3687f",
+  "hash": "605a6d191088db83870bbd2912333ddf9160d36ee73489126a3aa817d5471264"
+ },
+ {
+  "seq": 54,
+  "t": 213.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "605a6d191088db83870bbd2912333ddf9160d36ee73489126a3aa817d5471264",
+  "hash": "6726541d8f3445507bfdd6d47d506c06b785542ff503c67f880290c97069bfa2"
+ },
+ {
+  "seq": 55,
+  "t": 213.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "6726541d8f3445507bfdd6d47d506c06b785542ff503c67f880290c97069bfa2",
+  "hash": "c42b8256b2f58669c0ad3f15dd45e9f4055d40b22ad75526c82d57f2365631d4"
+ },
+ {
+  "seq": 56,
+  "t": 213.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.075
+  },
+  "prev": "c42b8256b2f58669c0ad3f15dd45e9f4055d40b22ad75526c82d57f2365631d4",
+  "hash": "d11cf1dc38117a125a2952ccde370453f3659ea61638e92e72cb6c8dbc729934"
+ },
+ {
+  "seq": 57,
+  "t": 216.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "d11cf1dc38117a125a2952ccde370453f3659ea61638e92e72cb6c8dbc729934",
+  "hash": "b5d7d8f3e13a502a0989f4d230596623dcf25cc5ebc6615672c1bdfe7287602e"
+ },
+ {
+  "seq": 58,
+  "t": 216.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "b5d7d8f3e13a502a0989f4d230596623dcf25cc5ebc6615672c1bdfe7287602e",
+  "hash": "7b8d2a57965bd291e5a8cbf1f57ea1cc2a55daa61da3ae76559a3164731a4191"
+ },
+ {
+  "seq": 59,
+  "t": 216.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.053
+  },
+  "prev": "7b8d2a57965bd291e5a8cbf1f57ea1cc2a55daa61da3ae76559a3164731a4191",
+  "hash": "234907b3e0216e0f01a3f4a14f91d48d4cb665c39e56cf9f789e6dd1db3ee88e"
+ },
+ {
+  "seq": 60,
+  "t": 219.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "234907b3e0216e0f01a3f4a14f91d48d4cb665c39e56cf9f789e6dd1db3ee88e",
+  "hash": "9f1256f4f79df2c37ce62d55e6bc62231e3183feeb04263fe3913c2dc553122e"
+ },
+ {
+  "seq": 61,
+  "t": 219.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9f1256f4f79df2c37ce62d55e6bc62231e3183feeb04263fe3913c2dc553122e",
+  "hash": "0bddf3fe0a07c0edcead9dc56465019d80f08337efc3a1dae6cbb7fbf4cef94b"
+ },
+ {
+  "seq": 62,
+  "t": 219.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": -0.006
+  },
+  "prev": "0bddf3fe0a07c0edcead9dc56465019d80f08337efc3a1dae6cbb7fbf4cef94b",
+  "hash": "284fde0372790ac71ad6000a32dfad6a7daf1fde35e032175fa2312df6a506ca"
+ },
+ {
+  "seq": 63,
+  "t": 230.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "284fde0372790ac71ad6000a32dfad6a7daf1fde35e032175fa2312df6a506ca",
+  "hash": "a469f6c7a70ce6277ba8e51ff0bf9ff58e3ad6388d572575b2078d9c2b4df445"
+ },
+ {
+  "seq": 64,
+  "t": 230.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "a469f6c7a70ce6277ba8e51ff0bf9ff58e3ad6388d572575b2078d9c2b4df445",
+  "hash": "14bd9aad9592c361c2741a120ae96185fb8e9af6aa5bd29bd26f099f88b32ce4"
+ },
+ {
+  "seq": 65,
+  "t": 230.725,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.053
+  },
+  "prev": "14bd9aad9592c361c2741a120ae96185fb8e9af6aa5bd29bd26f099f88b32ce4",
+  "hash": "d5b2d56c5063a9e19e39e2075c7f562a9c34eaeb2dea84909d2292afcdb9918f"
+ },
+ {
+  "seq": 66,
+  "t": 233.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "d5b2d56c5063a9e19e39e2075c7f562a9c34eaeb2dea84909d2292afcdb9918f",
+  "hash": "4c26a78ec7d7de12f87687ba99a96e36426fbbbcd4ba631ad1119ea8ed2d1664"
+ },
+ {
+  "seq": 67,
+  "t": 233.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4c26a78ec7d7de12f87687ba99a96e36426fbbbcd4ba631ad1119ea8ed2d1664",
+  "hash": "d83cc07f6018f02270c083882ed0e49d741ef8a3471784b283153ff2b7befd6a"
+ },
+ {
+  "seq": 68,
+  "t": 248.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.214
+  },
+  "prev": "d83cc07f6018f02270c083882ed0e49d741ef8a3471784b283153ff2b7befd6a",
+  "hash": "42f4a96be645a4317f7c4b5afa50b8cc8fd90b91ef5350d5554f32a19c545c57"
+ },
+ {
+  "seq": 69,
+  "t": 251.5,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "42f4a96be645a4317f7c4b5afa50b8cc8fd90b91ef5350d5554f32a19c545c57",
+  "hash": "67dbc13fb19ead957e470ca5cc54c5565118e14009f72b9d1626354b91bfaeb5"
+ },
+ {
+  "seq": 70,
+  "t": 252.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.601
+  },
+  "prev": "67dbc13fb19ead957e470ca5cc54c5565118e14009f72b9d1626354b91bfaeb5",
+  "hash": "026e025d48adb72aadece5447b4c2334ab77d0c454947f085f7ef03995684585"
+ },
+ {
+  "seq": 71,
+  "t": 255.4,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "026e025d48adb72aadece5447b4c2334ab77d0c454947f085f7ef03995684585",
+  "hash": "c350f16f80aee383f3baf320817ff66506254c65372c6cbb3e4e63f4f22270e8"
+ },
+ {
+  "seq": 72,
+  "t": 256.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.585
+  },
+  "prev": "c350f16f80aee383f3baf320817ff66506254c65372c6cbb3e4e63f4f22270e8",
+  "hash": "5dc3aeff000a47d608d667b0be4e8c88eee44c59218e54ad29a13b3b619d0623"
+ },
+ {
+  "seq": 73,
+  "t": 259.3,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "5dc3aeff000a47d608d667b0be4e8c88eee44c59218e54ad29a13b3b619d0623",
+  "hash": "a09aa80fe9509f75e2a890d9fa86a859ce6b73d7caead164aa6f58d191724160"
+ },
+ {
+  "seq": 74,
+  "t": 259.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.29
+  },
+  "prev": "a09aa80fe9509f75e2a890d9fa86a859ce6b73d7caead164aa6f58d191724160",
+  "hash": "00baf78e6b4d457b527b9c6b76b83d07070bbb0fa49d143d8bafde71d466c104"
+ },
+ {
+  "seq": 75,
+  "t": 262.25,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "00baf78e6b4d457b527b9c6b76b83d07070bbb0fa49d143d8bafde71d466c104",
+  "hash": "683a78586d261c2933a17ae063873d5cdde6c4238e2e2f6660478da8ff8fea66"
+ },
+ {
+  "seq": 76,
+  "t": 262.25,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "683a78586d261c2933a17ae063873d5cdde6c4238e2e2f6660478da8ff8fea66",
+  "hash": "2ebbca58558c0302c45df2082bf4cce6de3bbab8e8eb97971da9b39cbf7a2c28"
+ },
+ {
+  "seq": 77,
+  "t": 276.75,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.277
+  },
+  "prev": "2ebbca58558c0302c45df2082bf4cce6de3bbab8e8eb97971da9b39cbf7a2c28",
+  "hash": "ebf5c7ea76bf767a8c3a80d3db21add67f3d9206b36e72e1fe355284d475f739"
+ },
+ {
+  "seq": 78,
+  "t": 280.65,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ebf5c7ea76bf767a8c3a80d3db21add67f3d9206b36e72e1fe355284d475f739",
+  "hash": "da5326dd379af59924df559d43fd1c34c806d2e8d545a42ddf9bd5ace74b4d98"
+ },
+ {
+  "seq": 79,
+  "t": 281.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.622
+  },
+  "prev": "da5326dd379af59924df559d43fd1c34c806d2e8d545a42ddf9bd5ace74b4d98",
+  "hash": "da5812deb9635e591f3614c301d060af102d54a1f770c81f4b5a2df27069f629"
+ },
+ {
+  "seq": 80,
+  "t": 284.55,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "da5812deb9635e591f3614c301d060af102d54a1f770c81f4b5a2df27069f629",
+  "hash": "2e98cc45ac4d4ea6bd35d942ad3f568365c3357f983fedfc53e8e111a230b21f"
+ },
+ {
+  "seq": 81,
+  "t": 285.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.597
+  },
+  "prev": "2e98cc45ac4d4ea6bd35d942ad3f568365c3357f983fedfc53e8e111a230b21f",
+  "hash": "2c42761e140b9af08982f5e6607d1acabdb0412217059123fdd791b53ae9dd2c"
+ },
+ {
+  "seq": 82,
+  "t": 287.0,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "2c42761e140b9af08982f5e6607d1acabdb0412217059123fdd791b53ae9dd2c",
+  "hash": "2513dac574279ecf70d658e16df38d18a7d32bd61f4e42763753a8cfb4a71c5d"
+ },
+ {
+  "seq": 83,
+  "t": 287.0,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "2513dac574279ecf70d658e16df38d18a7d32bd61f4e42763753a8cfb4a71c5d",
+  "hash": "8af85f0f1bb15fc7cb99bd3d530567c66dafb0492dcebdd21ac9d02348c86b64"
+ },
+ {
+  "seq": 84,
+  "t": 301.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.304
+  },
+  "prev": "8af85f0f1bb15fc7cb99bd3d530567c66dafb0492dcebdd21ac9d02348c86b64",
+  "hash": "d21dd7c5d69aac15d46daba9975f71b25770ed0da81fdc6fe5b8d9ac74048803"
+ },
+ {
+  "seq": 85,
+  "t": 305.4,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "d21dd7c5d69aac15d46daba9975f71b25770ed0da81fdc6fe5b8d9ac74048803",
+  "hash": "27ca46e0d1e8e7cf051cce594f6da39d0cf0edb9a3130da80ca2e577c36a139a"
+ },
+ {
+  "seq": 86,
+  "t": 306.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.598
+  },
+  "prev": "27ca46e0d1e8e7cf051cce594f6da39d0cf0edb9a3130da80ca2e577c36a139a",
+  "hash": "4a0bf9ea5d164b06b8ab75eecc91dd8975d814f4ff0705ed6c427533194b79e8"
+ },
+ {
+  "seq": 87,
+  "t": 309.3,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4a0bf9ea5d164b06b8ab75eecc91dd8975d814f4ff0705ed6c427533194b79e8",
+  "hash": "10d55b5732fdacd31d33c9564bd306210816b7915b8057acdc4ea68aad4d2453"
+ },
+ {
+  "seq": 88,
+  "t": 310.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.461
+  },
+  "prev": "10d55b5732fdacd31d33c9564bd306210816b7915b8057acdc4ea68aad4d2453",
+  "hash": "a357b3a8d4f9834a0ee757bfdcc0823a49265801600a1c5eb6eb62553225abd6"
+ },
+ {
+  "seq": 89,
+  "t": 310.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a357b3a8d4f9834a0ee757bfdcc0823a49265801600a1c5eb6eb62553225abd6",
+  "hash": "18d714a2b3a91ac2f0210bccf57ecd8a0b6c047b9345ddd7cbfc0518bf5460c4"
+ },
+ {
+  "seq": 90,
+  "t": 313.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "18d714a2b3a91ac2f0210bccf57ecd8a0b6c047b9345ddd7cbfc0518bf5460c4",
+  "hash": "5526afda7a73fffeb8e147d145218ae9c35f7604f6735218039d0b50369775a0"
+ },
+ {
+  "seq": 91,
+  "t": 313.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "5526afda7a73fffeb8e147d145218ae9c35f7604f6735218039d0b50369775a0",
+  "hash": "6be2701e2f94ea33a06c885f9321a02f1fc9c2706042f2e5a1170f8e726a3191"
+ },
+ {
+  "seq": 92,
+  "t": 313.725,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.087
+  },
+  "prev": "6be2701e2f94ea33a06c885f9321a02f1fc9c2706042f2e5a1170f8e726a3191",
+  "hash": "04d5bb35ff8a6bbb4119ad5757a7e210f15f3c5a76553efb1011c326958179f6"
+ },
+ {
+  "seq": 93,
+  "t": 316.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "04d5bb35ff8a6bbb4119ad5757a7e210f15f3c5a76553efb1011c326958179f6",
+  "hash": "886d6e7cfd4023c0802e6371fcd91f3014596d79b56cee734da55234a0b35a19"
+ },
+ {
+  "seq": 94,
+  "t": 316.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "886d6e7cfd4023c0802e6371fcd91f3014596d79b56cee734da55234a0b35a19",
+  "hash": "ae1c58809955c77acedb4adeb8bb9da0edfc8ee560a50f09944e5964f0aaf003"
+ },
+ {
+  "seq": 95,
+  "t": 316.75,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.058
+  },
+  "prev": "ae1c58809955c77acedb4adeb8bb9da0edfc8ee560a50f09944e5964f0aaf003",
+  "hash": "6f0dbde27198901b9a8189589e506d7ab0739fdf953cda5a34958bf5c8f79f7d"
+ },
+ {
+  "seq": 96,
+  "t": 319.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "6f0dbde27198901b9a8189589e506d7ab0739fdf953cda5a34958bf5c8f79f7d",
+  "hash": "84868f8dabe2ab6718989e956fb7997c0fd39951281b13d87bfa941a37012bef"
+ },
+ {
+  "seq": 97,
+  "t": 319.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "84868f8dabe2ab6718989e956fb7997c0fd39951281b13d87bfa941a37012bef",
+  "hash": "70f212d92a69adc9f78a3644b2015e825f794e42e21c77ee20b8409cc1a7f8ee"
+ },
+ {
+  "seq": 98,
+  "t": 319.825,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.057
+  },
+  "prev": "70f212d92a69adc9f78a3644b2015e825f794e42e21c77ee20b8409cc1a7f8ee",
+  "hash": "7ff92fd19f4c859a60b6b858aa1ac545b2eeec8c736ab504b5b2fffd43cfe63f"
+ },
+ {
+  "seq": 99,
+  "t": 322.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "7ff92fd19f4c859a60b6b858aa1ac545b2eeec8c736ab504b5b2fffd43cfe63f",
+  "hash": "cf46544e1f6e14f58d9b758d7d6b286286d03be99638b29009612e66896f01f1"
+ },
+ {
+  "seq": 100,
+  "t": 322.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cf46544e1f6e14f58d9b758d7d6b286286d03be99638b29009612e66896f01f1",
+  "hash": "9ca7b1ac5970a253e941141870223c37e1f229319a86620a3efb4988f5d99f71"
+ },
+ {
+  "seq": 101,
+  "t": 322.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.073
+  },
+  "prev": "9ca7b1ac5970a253e941141870223c37e1f229319a86620a3efb4988f5d99f71",
+  "hash": "37af6b8236cae980a78215ea17a65d55cf36377d0a0805cf7972f0fcf3bb94f8"
+ },
+ {
+  "seq": 102,
+  "t": 325.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "37af6b8236cae980a78215ea17a65d55cf36377d0a0805cf7972f0fcf3bb94f8",
+  "hash": "cab067e4f400fcf49b8fc0821b5e28e9e751d794e854fd14ca7fb5f30dd58551"
+ },
+ {
+  "seq": 103,
+  "t": 325.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cab067e4f400fcf49b8fc0821b5e28e9e751d794e854fd14ca7fb5f30dd58551",
+  "hash": "163d5bfa6185cdd96c5107b751da6a49f8f2eb9aaf82e304be9ed261d0ff44b2"
+ },
+ {
+  "seq": 104,
+  "t": 325.975,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.104
+  },
+  "prev": "163d5bfa6185cdd96c5107b751da6a49f8f2eb9aaf82e304be9ed261d0ff44b2",
+  "hash": "196d9017ad528fcbadd0e5b9eafecfc43216e02d9754917e463170a1bbdee5bc"
+ },
+ {
+  "seq": 105,
+  "t": 328.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "196d9017ad528fcbadd0e5b9eafecfc43216e02d9754917e463170a1bbdee5bc",
+  "hash": "11eff74cc98c3d89b24d9a0c3c24326b2d502c61b8fa8fa2c633feda5a0f3fa2"
+ },
+ {
+  "seq": 106,
+  "t": 328.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "11eff74cc98c3d89b24d9a0c3c24326b2d502c61b8fa8fa2c633feda5a0f3fa2",
+  "hash": "efa67fbb018644c19e741bf9990ef20007a635155df6f44dca6de5c3ec59c954"
+ },
+ {
+  "seq": 107,
+  "t": 328.975,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.07
+  },
+  "prev": "efa67fbb018644c19e741bf9990ef20007a635155df6f44dca6de5c3ec59c954",
+  "hash": "de3753956a8ca408baec67bcefa8d0851368f97364a43f6d8c1295d33283098c"
+ },
+ {
+  "seq": 108,
+  "t": 331.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "de3753956a8ca408baec67bcefa8d0851368f97364a43f6d8c1295d33283098c",
+  "hash": "63f1f566400c4c8b9aec8721b00da5f576729d4cf98b7e8d46f459070a61e888"
+ },
+ {
+  "seq": 109,
+  "t": 331.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "63f1f566400c4c8b9aec8721b00da5f576729d4cf98b7e8d46f459070a61e888",
+  "hash": "ca7fe75886521f0f1722192f52a076a1909adcff6b796662200fe98fa38c803e"
+ },
+ {
+  "seq": 110,
+  "t": 332.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.079
+  },
+  "prev": "ca7fe75886521f0f1722192f52a076a1909adcff6b796662200fe98fa38c803e",
+  "hash": "2268d1aaadfebd46f9ec92e558427a83919f559ee41a049edbe77aa7861ce86c"
+ },
+ {
+  "seq": 111,
+  "t": 334.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "2268d1aaadfebd46f9ec92e558427a83919f559ee41a049edbe77aa7861ce86c",
+  "hash": "21e7817a5861b15a2f7ed275e45d8e9535f68a8cc2cd7a8c2e99ecfc30801e94"
+ },
+ {
+  "seq": 112,
+  "t": 334.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "21e7817a5861b15a2f7ed275e45d8e9535f68a8cc2cd7a8c2e99ecfc30801e94",
+  "hash": "65804aa2205aff94aca491a1907798640536ec41a6bcb5a47987bdeac832aa47"
+ },
+ {
+  "seq": 113,
+  "t": 335.075,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.085
+  },
+  "prev": "65804aa2205aff94aca491a1907798640536ec41a6bcb5a47987bdeac832aa47",
+  "hash": "808213acba8008fa08fb04bf35fbd987adda8c186a7cf58b66aa2594a144c886"
+ },
+ {
+  "seq": 114,
+  "t": 337.8,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "808213acba8008fa08fb04bf35fbd987adda8c186a7cf58b66aa2594a144c886",
+  "hash": "a61cd2e7a6509dc87b22e297166cb7b4545055ff60979949789009e7498e8f88"
+ },
+ {
+  "seq": 115,
+  "t": 337.8,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "a61cd2e7a6509dc87b22e297166cb7b4545055ff60979949789009e7498e8f88",
+  "hash": "6c988fb3100a425f50b88324ef3d7fe1a7c149878ab8b972089225390803dfd9"
+ },
+ {
+  "seq": 116,
+  "t": 338.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.054
+  },
+  "prev": "6c988fb3100a425f50b88324ef3d7fe1a7c149878ab8b972089225390803dfd9",
+  "hash": "ae62b139d6a9ddaf95c90c4959a276bde858c50e9f738ba19bd94b33b2e6f5b8"
+ },
+ {
+  "seq": 117,
+  "t": 340.85,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "ae62b139d6a9ddaf95c90c4959a276bde858c50e9f738ba19bd94b33b2e6f5b8",
+  "hash": "0638d9f4f84729cecd93e806f921c38215614496b955cadfcf94a4f322bc7699"
+ },
+ {
+  "seq": 118,
+  "t": 340.85,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "0638d9f4f84729cecd93e806f921c38215614496b955cadfcf94a4f322bc7699",
+  "hash": "558a4f093c28f9527aba95e1032cc80b6f22f2eb914d3301fbf78416927833a3"
+ },
+ {
+  "seq": 119,
+  "t": 340.9,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": 0.021
+  },
+  "prev": "558a4f093c28f9527aba95e1032cc80b6f22f2eb914d3301fbf78416927833a3",
+  "hash": "6e20d8839894c41678a1d0ccd2babc89199b852082df33ebb34cb648b3216d3e"
+ },
+ {
+  "seq": 120,
+  "t": 353.05,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "6e20d8839894c41678a1d0ccd2babc89199b852082df33ebb34cb648b3216d3e",
+  "hash": "955552bd47fb2498309b758fa08912db44438b6efac1ca95b14756f9b23d9c76"
+ },
+ {
+  "seq": 121,
+  "t": 353.05,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "955552bd47fb2498309b758fa08912db44438b6efac1ca95b14756f9b23d9c76",
+  "hash": "2dcdc6aa2a7b0102538682ee7dde333c081a926b49058299c7ca58dec5e0eb7c"
+ },
+ {
+  "seq": 122,
+  "t": 367.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.18
+  },
+  "prev": "2dcdc6aa2a7b0102538682ee7dde333c081a926b49058299c7ca58dec5e0eb7c",
+  "hash": "69dc6dd77284f2c289e25aaffce87c13c69629787eb0fe64921b9182d2970ff6"
+ },
+ {
+  "seq": 123,
+  "t": 370.95,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "69dc6dd77284f2c289e25aaffce87c13c69629787eb0fe64921b9182d2970ff6",
+  "hash": "493b5a5cd555105701506b2fe90da7507284b1d9b025e3ce4e455c72b28b0fdb"
+ },
+ {
+  "seq": 124,
+  "t": 371.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.579
+  },
+  "prev": "493b5a5cd555105701506b2fe90da7507284b1d9b025e3ce4e455c72b28b0fdb",
+  "hash": "dd6168ae1621e951101dda828b5c23b838ebf4cb2aa3d5f57664ef262bd83478"
+ },
+ {
+  "seq": 125,
+  "t": 374.85,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "dd6168ae1621e951101dda828b5c23b838ebf4cb2aa3d5f57664ef262bd83478",
+  "hash": "cbe744703bb2d167c002491cd0ba9bb088c435173a6828e34f2ef4eb7f8c04f6"
+ },
+ {
+  "seq": 126,
+  "t": 375.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.631
+  },
+  "prev": "cbe744703bb2d167c002491cd0ba9bb088c435173a6828e34f2ef4eb7f8c04f6",
+  "hash": "3c8e2d76e0692ac9c47becebd478629961afff751670506eaa00bd25a5352086"
+ },
+ {
+  "seq": 127,
+  "t": 377.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "3c8e2d76e0692ac9c47becebd478629961afff751670506eaa00bd25a5352086",
+  "hash": "0ff8584c427ed08f637211a2b609fdc46b15b4fdafb64ef7978d26f3413d5178"
+ },
+ {
+  "seq": 128,
+  "t": 377.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.182
+  },
+  "prev": "0ff8584c427ed08f637211a2b609fdc46b15b4fdafb64ef7978d26f3413d5178",
+  "hash": "7e3d2fafc424b30100436bd3a0669fc4a047f7700a9a2a8304e5d06e59e32ac8"
+ },
+ {
+  "seq": 129,
+  "t": 380.25,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "7e3d2fafc424b30100436bd3a0669fc4a047f7700a9a2a8304e5d06e59e32ac8",
+  "hash": "82f5e5e5e579de62a0256f714de1baf7248b03868601ba4b28cc9386b467b32c"
+ },
+ {
+  "seq": 130,
+  "t": 380.25,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "82f5e5e5e579de62a0256f714de1baf7248b03868601ba4b28cc9386b467b32c",
+  "hash": "421fbe13210957224689758da15253d0f5bf3cfb595a83a375bef335123e0f84"
+ },
+ {
+  "seq": 131,
+  "t": 380.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.05
+  },
+  "prev": "421fbe13210957224689758da15253d0f5bf3cfb595a83a375bef335123e0f84",
+  "hash": "649c6eb3b1f33ac7062d1a621f5d1605da0cce8be9382ee7cdbe0fde87128d62"
+ },
+ {
+  "seq": 132,
+  "t": 383.3,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "649c6eb3b1f33ac7062d1a621f5d1605da0cce8be9382ee7cdbe0fde87128d62",
+  "hash": "a29e800a9ef712d0b7e7f619c62c2360b2461b5da77f67ee840a6321012fb70f"
+ },
+ {
+  "seq": 133,
+  "t": 383.3,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "a29e800a9ef712d0b7e7f619c62c2360b2461b5da77f67ee840a6321012fb70f",
+  "hash": "3715fea74ceceb184e2c702717704bc40ed624f14d928dd2173c557ca6812e03"
+ },
+ {
+  "seq": 134,
+  "t": 383.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.081
+  },
+  "prev": "3715fea74ceceb184e2c702717704bc40ed624f14d928dd2173c557ca6812e03",
+  "hash": "ecedba6911350b680ca3f0ed63bac85ea71df8a0930ba70bafdb0f5b12d8a4d3"
+ },
+ {
+  "seq": 135,
+  "t": 386.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "ecedba6911350b680ca3f0ed63bac85ea71df8a0930ba70bafdb0f5b12d8a4d3",
+  "hash": "fea1cf9c18ff6a8b9e5a169fd4ff2bb2ab5b84f3bcc2e91d34f3b96d06d8bda7"
+ },
+ {
+  "seq": 136,
+  "t": 386.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "fea1cf9c18ff6a8b9e5a169fd4ff2bb2ab5b84f3bcc2e91d34f3b96d06d8bda7",
+  "hash": "c05d5f44180ca58d2f238bdb3c1d42a309c5db844048c7ef8e3e69013769d759"
+ },
+ {
+  "seq": 137,
+  "t": 386.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.1
+  },
+  "prev": "c05d5f44180ca58d2f238bdb3c1d42a309c5db844048c7ef8e3e69013769d759",
+  "hash": "0d5c2c3f7633c9e785e225a8f6775d06e69231f7f4309c9ff12a7387c5770fd7"
+ },
+ {
+  "seq": 138,
+  "t": 389.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "0d5c2c3f7633c9e785e225a8f6775d06e69231f7f4309c9ff12a7387c5770fd7",
+  "hash": "af940f0179003840d26ed896d5147edbc3ac95dee6a8bc541c67f28acdfb8f35"
+ },
+ {
+  "seq": 139,
+  "t": 389.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "af940f0179003840d26ed896d5147edbc3ac95dee6a8bc541c67f28acdfb8f35",
+  "hash": "fd8ff5f485c6ae5d0350154978e5da7420bce9600e6eb6b88c78b1c838cad1f0"
+ },
+ {
+  "seq": 140,
+  "t": 389.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.089
+  },
+  "prev": "fd8ff5f485c6ae5d0350154978e5da7420bce9600e6eb6b88c78b1c838cad1f0",
+  "hash": "92e2ac448b7398372729105c58f71ea798174634318415c7d768450c586a4dbc"
+ },
+ {
+  "seq": 141,
+  "t": 392.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "92e2ac448b7398372729105c58f71ea798174634318415c7d768450c586a4dbc",
+  "hash": "71d903cac22fe112ce7c182325b94061a2298dd8ec8bba62e4d75f0a6a616d2a"
+ },
+ {
+  "seq": 142,
+  "t": 392.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "71d903cac22fe112ce7c182325b94061a2298dd8ec8bba62e4d75f0a6a616d2a",
+  "hash": "1308039421858695a8ab5e6f0da270c462bcc67539a813db36dcfd74aa7ee4ed"
+ },
+ {
+  "seq": 143,
+  "t": 392.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.069
+  },
+  "prev": "1308039421858695a8ab5e6f0da270c462bcc67539a813db36dcfd74aa7ee4ed",
+  "hash": "2e7c15a1e13a79e24685535f04115558446eff9d6a2695aebd165ef386cac734"
+ },
+ {
+  "seq": 144,
+  "t": 395.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "2e7c15a1e13a79e24685535f04115558446eff9d6a2695aebd165ef386cac734",
+  "hash": "191f45f82c44decb93512e576b007d2db04ecd017a7b7a1d81795b010958d77b"
+ },
+ {
+  "seq": 145,
+  "t": 395.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "191f45f82c44decb93512e576b007d2db04ecd017a7b7a1d81795b010958d77b",
+  "hash": "4f9c8bbe0026f5d62751da93361e939d2c067cf0e56e4f9f2678b9de0478c301"
+ },
+ {
+  "seq": 146,
+  "t": 395.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.081
+  },
+  "prev": "4f9c8bbe0026f5d62751da93361e939d2c067cf0e56e4f9f2678b9de0478c301",
+  "hash": "56c0ebbd47da2f714faca983e1739ae32855c4900f9e99b968bc9149f3018375"
+ },
+ {
+  "seq": 147,
+  "t": 398.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "56c0ebbd47da2f714faca983e1739ae32855c4900f9e99b968bc9149f3018375",
+  "hash": "9512ce88f6d0d916b96c3b69baf7d9edcdc27b892785344fca741fa5e2e4c2e4"
+ },
+ {
+  "seq": 148,
+  "t": 398.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9512ce88f6d0d916b96c3b69baf7d9edcdc27b892785344fca741fa5e2e4c2e4",
+  "hash": "be7e16f3f9eb182f118ad2fd1fab95197a3fd86158cc7b3c9272ccf102c0b7e5"
+ },
+ {
+  "seq": 149,
+  "t": 398.9,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.065
+  },
+  "prev": "be7e16f3f9eb182f118ad2fd1fab95197a3fd86158cc7b3c9272ccf102c0b7e5",
+  "hash": "78cf5774edc10c5323e1b92f8c616b783fb357a709ef94d7b7590395facbcc6d"
+ },
+ {
+  "seq": 150,
+  "t": 401.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "standstill",
+   "v": -0.013
+  },
+  "prev": "78cf5774edc10c5323e1b92f8c616b783fb357a709ef94d7b7590395facbcc6d",
+  "hash": "358c68f7e241c2107639c75446bf26a21f89ba6b13a380dbd369175b8c0b0073"
+ },
+ {
+  "seq": 151,
+  "t": 401.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_FRONT|FIELD_REAR"
+  },
+  "prev": "358c68f7e241c2107639c75446bf26a21f89ba6b13a380dbd369175b8c0b0073",
+  "hash": "e1d3912017a72f3a251e435f78411fd38c3b3988bd2c1b11a864bac5dadf7d74"
+ },
+ {
+  "seq": 152,
+  "t": 401.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT|FIELD_REAR"
+  },
+  "prev": "e1d3912017a72f3a251e435f78411fd38c3b3988bd2c1b11a864bac5dadf7d74",
+  "hash": "659340780d65e199f6bdb439b59d5b9dd856a6b66505a03af605cfdb93284d5b"
+ },
+ {
+  "seq": 153,
+  "t": 401.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "recovery",
+   "v": 0.051
+  },
+  "prev": "659340780d65e199f6bdb439b59d5b9dd856a6b66505a03af605cfdb93284d5b",
+  "hash": "77f488b9a06c2fd9f2955547a720bd282a6aaa7f516985cae260ef91bc32b245"
+ },
+ {
+  "seq": 154,
+  "t": 404.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_FRONT"
+  },
+  "prev": "77f488b9a06c2fd9f2955547a720bd282a6aaa7f516985cae260ef91bc32b245",
+  "hash": "79f037a41c85477254f0fd156bbd3d177a7781d4fdffccd473908fb5b1e5a806"
+ },
+ {
+  "seq": 155,
+  "t": 404.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT"
+  },
+  "prev": "79f037a41c85477254f0fd156bbd3d177a7781d4fdffccd473908fb5b1e5a806",
+  "hash": "5721cf1ad078ec3cde156efe31230bfab011888e87f3bd271a695d939d1fd10e"
+ },
+ {
+  "seq": 156,
+  "t": 404.975,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.051
+  },
+  "prev": "5721cf1ad078ec3cde156efe31230bfab011888e87f3bd271a695d939d1fd10e",
+  "hash": "dfe76576c91ae7360c7ade5aa1abd2cee91c1bb84eeb5c53021e5f6b5759589a"
+ },
+ {
+  "seq": 157,
+  "t": 405.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "standstill",
+   "v": -0.013
+  },
+  "prev": "dfe76576c91ae7360c7ade5aa1abd2cee91c1bb84eeb5c53021e5f6b5759589a",
+  "hash": "17b9477576e23cd27c3e4664f01571adbd173f5b55925f4d6a65718855633a8f"
+ },
+ {
+  "seq": 158,
+  "t": 407.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_FRONT|FIELD_REAR"
+  },
+  "prev": "17b9477576e23cd27c3e4664f01571adbd173f5b55925f4d6a65718855633a8f",
+  "hash": "5c5be090532e20fbc80e8622925a3f887b348bfcc50f55367ef99845a6356326"
+ },
+ {
+  "seq": 159,
+  "t": 407.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT|FIELD_REAR"
+  },
+  "prev": "5c5be090532e20fbc80e8622925a3f887b348bfcc50f55367ef99845a6356326",
+  "hash": "495c3dc40ee7450be678e84c19fe2171d5b80d635917fd5ade31303e22abe3e5"
+ },
+ {
+  "seq": 160,
+  "t": 408.075,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.091
+  },
+  "prev": "495c3dc40ee7450be678e84c19fe2171d5b80d635917fd5ade31303e22abe3e5",
+  "hash": "75bd8194569f46587032557ab9feda9ec8a6ada84f54054bbc0f75e2ad5b37d4"
+ },
+ {
+  "seq": 161,
+  "t": 408.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "standstill",
+   "v": 0.003
+  },
+  "prev": "75bd8194569f46587032557ab9feda9ec8a6ada84f54054bbc0f75e2ad5b37d4",
+  "hash": "421f38c740912f05a4e87c977f8c52dd66f6001885d2271f43b4462ecbe31de7"
+ },
+ {
+  "seq": 162,
+  "t": 410.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_FRONT|FIELD_REAR"
+  },
+  "prev": "421f38c740912f05a4e87c977f8c52dd66f6001885d2271f43b4462ecbe31de7",
+  "hash": "20416febc34422467beedbb486f872406d14e9bae1d240b4bac5adcbd9a2eaec"
+ },
+ {
+  "seq": 163,
+  "t": 410.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT|FIELD_REAR"
+  },
+  "prev": "20416febc34422467beedbb486f872406d14e9bae1d240b4bac5adcbd9a2eaec",
+  "hash": "3531893d737fc4176ccec4474af6bb661e1e6003f71da8af4f7299df7385ab48"
+ },
+ {
+  "seq": 164,
+  "t": 410.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "standstill",
+   "v": 0.0
+  },
+  "prev": "3531893d737fc4176ccec4474af6bb661e1e6003f71da8af4f7299df7385ab48",
+  "hash": "7ad58cacd1afc26cb8aae9d75f217833ab13e331fa53b475084b068bcd7ac878"
+ },
+ {
+  "seq": 165,
+  "t": 410.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": 0.0
+  },
+  "prev": "7ad58cacd1afc26cb8aae9d75f217833ab13e331fa53b475084b068bcd7ac878",
+  "hash": "c75078871303168014dd4f8b949cf7c21c92c3f2a483769668b6b865bdd04e60"
+ },
+ {
+  "seq": 166,
+  "t": 429.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "c75078871303168014dd4f8b949cf7c21c92c3f2a483769668b6b865bdd04e60",
+  "hash": "41460dd30f9c9bd654b9ac61608f948f1d32388a7100306d60eb172453c86792"
+ },
+ {
+  "seq": 167,
+  "t": 429.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_FRONT|FIELD_REAR"
+  },
+  "prev": "41460dd30f9c9bd654b9ac61608f948f1d32388a7100306d60eb172453c86792",
+  "hash": "84a968bcc82a37be452e02168e1a2106f873ed2fce35f0e291b033c7044c111d"
+ },
+ {
+  "seq": 168,
+  "t": 444.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.182
+  },
+  "prev": "84a968bcc82a37be452e02168e1a2106f873ed2fce35f0e291b033c7044c111d",
+  "hash": "ed6884c4d305918d0ec9bfe5713ce694a82d63b18e1a6ce6f58c65ffb511bc73"
+ },
+ {
+  "seq": 169,
+  "t": 448.0,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ed6884c4d305918d0ec9bfe5713ce694a82d63b18e1a6ce6f58c65ffb511bc73",
+  "hash": "486bac3708e1f3669c0a36fc747406cad291b53f42c096102e6624b37a12831c"
+ },
+ {
+  "seq": 170,
+  "t": 448.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.65
+  },
+  "prev": "486bac3708e1f3669c0a36fc747406cad291b53f42c096102e6624b37a12831c",
+  "hash": "9ad38e65e1d5310a6aff186d369456edc4d2233e4c7f836d4893312f22c2753f"
+ },
+ {
+  "seq": 171,
+  "t": 451.95,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9ad38e65e1d5310a6aff186d369456edc4d2233e4c7f836d4893312f22c2753f",
+  "hash": "ef98d4d494183b28bdf10747ca0fbbc94591ebbb41b15c44a44b6adca752d2b4"
+ },
+ {
+  "seq": 172,
+  "t": 452.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.615
+  },
+  "prev": "ef98d4d494183b28bdf10747ca0fbbc94591ebbb41b15c44a44b6adca752d2b4",
+  "hash": "254a49ff4ab2412ed31695e69ee7a36cbb44b2a78ec0a5b7330adf641e7c96f4"
+ },
+ {
+  "seq": 173,
+  "t": 460.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "254a49ff4ab2412ed31695e69ee7a36cbb44b2a78ec0a5b7330adf641e7c96f4",
+  "hash": "dea8ff19c43751715bee9afe7bd85521f0fea1ca91233dc97c44eca6c2de625c"
+ },
+ {
+  "seq": 174,
+  "t": 460.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "dea8ff19c43751715bee9afe7bd85521f0fea1ca91233dc97c44eca6c2de625c",
+  "hash": "eac5a0a63f5a921080351c56c48d696f703941e0a938f37cfeaa225fe01c33e0"
+ },
+ {
+  "seq": 175,
+  "t": 475.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.199
+  },
+  "prev": "eac5a0a63f5a921080351c56c48d696f703941e0a938f37cfeaa225fe01c33e0",
+  "hash": "ea37df549daf127e4d27ca7b3bdca1fd7c41d24bdd6692fc99c95b81363722e1"
+ },
+ {
+  "seq": 176,
+  "t": 479.0,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ea37df549daf127e4d27ca7b3bdca1fd7c41d24bdd6692fc99c95b81363722e1",
+  "hash": "fc8c325a52f89269b6cc220c57adce2ec784a2b9b06f9adefa841819b1b605da"
+ },
+ {
+  "seq": 177,
+  "t": 479.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.633
+  },
+  "prev": "fc8c325a52f89269b6cc220c57adce2ec784a2b9b06f9adefa841819b1b605da",
+  "hash": "71c8f26a3fc6d1b1691c79821f73d29c1fb979aa6553c3f325a3f67bafc7d3a2"
+ },
+ {
+  "seq": 178,
+  "t": 482.9,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "71c8f26a3fc6d1b1691c79821f73d29c1fb979aa6553c3f325a3f67bafc7d3a2",
+  "hash": "b18e4e034d50f29e7b61c4e870d4edc494139cb28183c3e2ac0897761b6e207f"
+ },
+ {
+  "seq": 179,
+  "t": 483.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.588
+  },
+  "prev": "b18e4e034d50f29e7b61c4e870d4edc494139cb28183c3e2ac0897761b6e207f",
+  "hash": "ef5a4eaa4377a4a89865fe8a2986d3dcb93f9d98b0c0c0d4135140bf52912f4b"
+ },
+ {
+  "seq": 180,
+  "t": 486.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ef5a4eaa4377a4a89865fe8a2986d3dcb93f9d98b0c0c0d4135140bf52912f4b",
+  "hash": "97fdd26d36bbd9353afeb944194338b56f1eee109ed6de7a350665bd5ec84492"
+ },
+ {
+  "seq": 181,
+  "t": 486.9,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.28
+  },
+  "prev": "97fdd26d36bbd9353afeb944194338b56f1eee109ed6de7a350665bd5ec84492",
+  "hash": "071d48594f627d458ff58056b227bd7a1448c6c5298dd57c64690fe5c3ca5a86"
+ },
+ {
+  "seq": 182,
+  "t": 489.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "071d48594f627d458ff58056b227bd7a1448c6c5298dd57c64690fe5c3ca5a86",
+  "hash": "c6ab17f8c104b33ea9970c849610da0a101d2269a266dd9c7bea9e435d636eac"
+ },
+ {
+  "seq": 183,
+  "t": 489.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "c6ab17f8c104b33ea9970c849610da0a101d2269a266dd9c7bea9e435d636eac",
+  "hash": "400976a4f845c046d6475f1dde50c917ce0a0e6cd9c028fc5fd29184460c30e5"
+ },
+ {
+  "seq": 184,
+  "t": 489.875,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.094
+  },
+  "prev": "400976a4f845c046d6475f1dde50c917ce0a0e6cd9c028fc5fd29184460c30e5",
+  "hash": "576827154d60c06a43354a4a4eaf2ccb966581fdbcd945a8349f6214fcd24b3b"
+ },
+ {
+  "seq": 185,
+  "t": 492.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "576827154d60c06a43354a4a4eaf2ccb966581fdbcd945a8349f6214fcd24b3b",
+  "hash": "176926348d31aeeb981480f02a773b98d85545b581db932e879977d5e9a60f5f"
+ },
+ {
+  "seq": 186,
+  "t": 492.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "176926348d31aeeb981480f02a773b98d85545b581db932e879977d5e9a60f5f",
+  "hash": "21a5996f32b207a1bfa6790f0aebf1c409e4516ced8714ca798649b451b5d483"
+ },
+ {
+  "seq": 187,
+  "t": 492.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.065
+  },
+  "prev": "21a5996f32b207a1bfa6790f0aebf1c409e4516ced8714ca798649b451b5d483",
+  "hash": "a3ed1a90df578acd726a7893b83a13855e99c24ff9bd76781644f789725d07c8"
+ },
+ {
+  "seq": 188,
+  "t": 495.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a3ed1a90df578acd726a7893b83a13855e99c24ff9bd76781644f789725d07c8",
+  "hash": "49a54d6e0033e1cb9e8b4cb328b6f14ebcd937b13104c2cbdb4f52527bb089c5"
+ },
+ {
+  "seq": 189,
+  "t": 495.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "49a54d6e0033e1cb9e8b4cb328b6f14ebcd937b13104c2cbdb4f52527bb089c5",
+  "hash": "dd0a950d0b02cb9d9b822c7a4b3b2cf64f90d1ec4f079e5b9adb5a16ad3256c6"
+ },
+ {
+  "seq": 190,
+  "t": 495.925,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.119
+  },
+  "prev": "dd0a950d0b02cb9d9b822c7a4b3b2cf64f90d1ec4f079e5b9adb5a16ad3256c6",
+  "hash": "e5462f3639be6c5f2b95963276fbcceae8305fed2aa58d106db24c2cc42b84bc"
+ },
+ {
+  "seq": 191,
+  "t": 498.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "e5462f3639be6c5f2b95963276fbcceae8305fed2aa58d106db24c2cc42b84bc",
+  "hash": "28235d4f60f575bd9c71443791a974e500ea9f7e77776cdd02c983bd736c060e"
+ },
+ {
+  "seq": 192,
+  "t": 498.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "28235d4f60f575bd9c71443791a974e500ea9f7e77776cdd02c983bd736c060e",
+  "hash": "e6637cce33878a611a35a6b611965647e5af03d06f47f9ecd801117ef96b29ee"
+ },
+ {
+  "seq": 193,
+  "t": 498.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.066
+  },
+  "prev": "e6637cce33878a611a35a6b611965647e5af03d06f47f9ecd801117ef96b29ee",
+  "hash": "5205eb5c17cc2b85969debccf1179f3ca301f4ecc8cd0ee5f2f6a55db31cd399"
+ },
+ {
+  "seq": 194,
+  "t": 501.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "5205eb5c17cc2b85969debccf1179f3ca301f4ecc8cd0ee5f2f6a55db31cd399",
+  "hash": "d3ed54db7da731968d79d70929189de5b4414c0c02bcaac895a9a8edadeb60ad"
+ },
+ {
+  "seq": 195,
+  "t": 501.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "d3ed54db7da731968d79d70929189de5b4414c0c02bcaac895a9a8edadeb60ad",
+  "hash": "bf9d7cb3a81270ec60709b3d335b1e600cb8c52b74c058ae903f43affa920b68"
+ },
+ {
+  "seq": 196,
+  "t": 501.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.057
+  },
+  "prev": "bf9d7cb3a81270ec60709b3d335b1e600cb8c52b74c058ae903f43affa920b68",
+  "hash": "f3d821a7781fceb9805ae36e2db0f1cde15e80eee85acb9958c8306dba2a08e5"
+ },
+ {
+  "seq": 197,
+  "t": 504.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "f3d821a7781fceb9805ae36e2db0f1cde15e80eee85acb9958c8306dba2a08e5",
+  "hash": "65146965b83e8ce34a1742f00d79897e52d6370287f729dbf98a9bebf81c85b9"
+ },
+ {
+  "seq": 198,
+  "t": 504.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "65146965b83e8ce34a1742f00d79897e52d6370287f729dbf98a9bebf81c85b9",
+  "hash": "1ff31603367b3e164d274cb85a5f62ffe84964f56da82c2d552bf05cf6839322"
+ },
+ {
+  "seq": 199,
+  "t": 505.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.064
+  },
+  "prev": "1ff31603367b3e164d274cb85a5f62ffe84964f56da82c2d552bf05cf6839322",
+  "hash": "a8d5107bda860adb8bc4538e39e7e8f814830790244d9d555550492e674ae9b8"
+ },
+ {
+  "seq": 200,
+  "t": 507.8,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a8d5107bda860adb8bc4538e39e7e8f814830790244d9d555550492e674ae9b8",
+  "hash": "8b5a658c281d4255eca397c2d12bdfc9aa2529d645accb0c54138e5b7f1db64a"
+ },
+ {
+  "seq": 201,
+  "t": 507.8,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "8b5a658c281d4255eca397c2d12bdfc9aa2529d645accb0c54138e5b7f1db64a",
+  "hash": "305c0b4a2a92bdeb50dbc1a152ab664317f1bb1a528286190aa70aa6f14f50ce"
+ },
+ {
+  "seq": 202,
+  "t": 508.125,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.059
+  },
+  "prev": "305c0b4a2a92bdeb50dbc1a152ab664317f1bb1a528286190aa70aa6f14f50ce",
+  "hash": "559fe2744a6b69b19c85a280fa5318c3ad2255e8fca2e98888994ab3f7b0299d"
+ },
+ {
+  "seq": 203,
+  "t": 510.85,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "559fe2744a6b69b19c85a280fa5318c3ad2255e8fca2e98888994ab3f7b0299d",
+  "hash": "2f3aa951128651303377908f39f27aaa029359a556a1502714afd7381f7adf69"
+ },
+ {
+  "seq": 204,
+  "t": 510.85,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "2f3aa951128651303377908f39f27aaa029359a556a1502714afd7381f7adf69",
+  "hash": "e63ddb894c532d6447d33d9eb868f63fc577e48800e6749589b13736630cc557"
+ },
+ {
+  "seq": 205,
+  "t": 511.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.075
+  },
+  "prev": "e63ddb894c532d6447d33d9eb868f63fc577e48800e6749589b13736630cc557",
+  "hash": "653790412a813ce4440a3faeff9248fb1b112c04c3521cc475da9a993538e3e8"
+ },
+ {
+  "seq": 206,
+  "t": 513.9,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "653790412a813ce4440a3faeff9248fb1b112c04c3521cc475da9a993538e3e8",
+  "hash": "48edace34ec3a78ade4bdad8e8e141b1f88ee28505e77760401d6cd4bfd5de80"
+ },
+ {
+  "seq": 207,
+  "t": 513.9,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "48edace34ec3a78ade4bdad8e8e141b1f88ee28505e77760401d6cd4bfd5de80",
+  "hash": "dc9f3c5f3768d42b09b9dfd2b61e9ab905a0cf1ab5c9609f9751f6e33345922f"
+ },
+ {
+  "seq": 208,
+  "t": 514.075,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.069
+  },
+  "prev": "dc9f3c5f3768d42b09b9dfd2b61e9ab905a0cf1ab5c9609f9751f6e33345922f",
+  "hash": "efaeb4944322617e362cd08835f40c1ba9a7dcb71826dfcdf5a400b6b6366b00"
+ },
+ {
+  "seq": 209,
+  "t": 516.95,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "efaeb4944322617e362cd08835f40c1ba9a7dcb71826dfcdf5a400b6b6366b00",
+  "hash": "107d2ab508fa67319bd761e3e1b197a2858724a50543828bced801dd0c48ac49"
+ },
+ {
+  "seq": 210,
+  "t": 516.95,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "107d2ab508fa67319bd761e3e1b197a2858724a50543828bced801dd0c48ac49",
+  "hash": "deabda6f9ab21fd1701b46282eaa6495ea2b18a20ef23fb93f609ee5f98a6abc"
+ },
+ {
+  "seq": 211,
+  "t": 517.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.056
+  },
+  "prev": "deabda6f9ab21fd1701b46282eaa6495ea2b18a20ef23fb93f609ee5f98a6abc",
+  "hash": "05c05f94cecbcf7123f63313107984320081c4d2300125801cdf8eb8b5be5b93"
+ },
+ {
+  "seq": 212,
+  "t": 520.0,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "05c05f94cecbcf7123f63313107984320081c4d2300125801cdf8eb8b5be5b93",
+  "hash": "3d4a0b0a70572d71d9c3ecc85cda8a4524d3f5f92f1c418de08a3d58ed15de5e"
+ },
+ {
+  "seq": 213,
+  "t": 520.0,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "3d4a0b0a70572d71d9c3ecc85cda8a4524d3f5f92f1c418de08a3d58ed15de5e",
+  "hash": "8ed8b3c844819ee32527f6382736766916bae82985272dda1a440eeb1436939a"
+ },
+ {
+  "seq": 214,
+  "t": 520.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": 0.004
+  },
+  "prev": "8ed8b3c844819ee32527f6382736766916bae82985272dda1a440eeb1436939a",
+  "hash": "0016a5cbc5a62f372b973573ceb248142cc3793fd53503fa1f35463bf6c0ce0a"
+ },
+ {
+  "seq": 215,
+  "t": 532.25,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "0016a5cbc5a62f372b973573ceb248142cc3793fd53503fa1f35463bf6c0ce0a",
+  "hash": "5edd05ae24c734cdbfa8f47b1620a5c44ef985f31ca29ae9f502e8937275e96a"
+ },
+ {
+  "seq": 216,
+  "t": 532.25,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "5edd05ae24c734cdbfa8f47b1620a5c44ef985f31ca29ae9f502e8937275e96a",
+  "hash": "500bd37bebbc5e171be47c2ea9348f82d153300e096b898f8e15525da7ed3b3a"
+ },
+ {
+  "seq": 217,
+  "t": 546.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.24
+  },
+  "prev": "500bd37bebbc5e171be47c2ea9348f82d153300e096b898f8e15525da7ed3b3a",
+  "hash": "75013a4ecb89c54cdc26dfbe8ff659bc17947cdfc9b76af0be5a0c1ea6b2652c"
+ },
+ {
+  "seq": 218,
+  "t": 550.6,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "75013a4ecb89c54cdc26dfbe8ff659bc17947cdfc9b76af0be5a0c1ea6b2652c",
+  "hash": "33adc3bf22721537d71ad15e1960ee477511276615d45d5295a6a6847d901708"
+ },
+ {
+  "seq": 219,
+  "t": 551.25,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.563
+  },
+  "prev": "33adc3bf22721537d71ad15e1960ee477511276615d45d5295a6a6847d901708",
+  "hash": "555beaa44bf251333375e0f39b08b6b554a4c84ba4862a5a27b48e728b6870e5"
+ },
+ {
+  "seq": 220,
+  "t": 554.5,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "555beaa44bf251333375e0f39b08b6b554a4c84ba4862a5a27b48e728b6870e5",
+  "hash": "c298e914d682e2ebae6104491b4c5c7873d2dce1e9dd4b4d0553e0e834f08e07"
+ },
+ {
+  "seq": 221,
+  "t": 555.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.679
+  },
+  "prev": "c298e914d682e2ebae6104491b4c5c7873d2dce1e9dd4b4d0553e0e834f08e07",
+  "hash": "bc671440e3e3d386eaaf3141ebd4e4e5d536a295e414db76e68acd4c5cd6939b"
+ },
+ {
+  "seq": 222,
+  "t": 560.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "bc671440e3e3d386eaaf3141ebd4e4e5d536a295e414db76e68acd4c5cd6939b",
+  "hash": "4d1fa44570c64f6ba78ff0fa053ec6e89c0f1587f081ddcc66ed65dcb2f430c1"
+ },
+ {
+  "seq": 223,
+  "t": 560.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4d1fa44570c64f6ba78ff0fa053ec6e89c0f1587f081ddcc66ed65dcb2f430c1",
+  "hash": "f035995903a888434b3a2d9f485df4e0de9ee468cc87247c0501a41ffc9f3072"
+ },
+ {
+  "seq": 224,
+  "t": 575.25,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.206
+  },
+  "prev": "f035995903a888434b3a2d9f485df4e0de9ee468cc87247c0501a41ffc9f3072",
+  "hash": "183e266e0f4ef28b706a15eb1b88f0134709f2be111e93a3df81744247e2bb8f"
+ },
+ {
+  "seq": 225,
+  "t": 579.15,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "183e266e0f4ef28b706a15eb1b88f0134709f2be111e93a3df81744247e2bb8f",
+  "hash": "7257c646b10c81c6f9d60504547a79132331c37b7b6ec13481d09dafde2c0523"
+ },
+ {
+  "seq": 226,
+  "t": 579.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.621
+  },
+  "prev": "7257c646b10c81c6f9d60504547a79132331c37b7b6ec13481d09dafde2c0523",
+  "hash": "dced638027abcaeba5055bf594a9b2dcc02614199922cfc2891162021fa93acc"
+ },
+ {
+  "seq": 227,
+  "t": 583.05,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "dced638027abcaeba5055bf594a9b2dcc02614199922cfc2891162021fa93acc",
+  "hash": "ca6ef69c52a5a5fda37abebf2cec7c41d59b28db9e06f031cf581ead0db0783b"
+ },
+ {
+  "seq": 228,
+  "t": 583.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.581
+  },
+  "prev": "ca6ef69c52a5a5fda37abebf2cec7c41d59b28db9e06f031cf581ead0db0783b",
+  "hash": "69bf61aa9b0df4da79f5e14416f68cd92f232b28768e6e90e82c0d1a0fe6afd4"
+ },
+ {
+  "seq": 229,
+  "t": 586.95,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "69bf61aa9b0df4da79f5e14416f68cd92f232b28768e6e90e82c0d1a0fe6afd4",
+  "hash": "b57d1c9ce3dcf8b14c576e21bf374083e0888f1ac4bb8c87871cbb0f5a595940"
+ },
+ {
+  "seq": 230,
+  "t": 587.25,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.197
+  },
+  "prev": "b57d1c9ce3dcf8b14c576e21bf374083e0888f1ac4bb8c87871cbb0f5a595940",
+  "hash": "e8593a34e0766edc2be6505ed28bceaec3736375eba8bf149ddb216a0c42a0c7"
+ },
+ {
+  "seq": 231,
+  "t": 595.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "e8593a34e0766edc2be6505ed28bceaec3736375eba8bf149ddb216a0c42a0c7",
+  "hash": "3058598453bde6311de1d73ff2cf599f9663cb3d62cf62ea0ee950420b57741b"
+ },
+ {
+  "seq": 232,
+  "t": 595.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "3058598453bde6311de1d73ff2cf599f9663cb3d62cf62ea0ee950420b57741b",
+  "hash": "fe5a78c780d8a8be5b1ed1559c4bc058c5d5024396983a721282051fbcaf6098"
+ },
+ {
+  "seq": 233,
+  "t": 609.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.271
+  },
+  "prev": "fe5a78c780d8a8be5b1ed1559c4bc058c5d5024396983a721282051fbcaf6098",
+  "hash": "d4a85150f645a476d20c7e0261cba20e3d98c5b72c859b2e070ea366be00ccaf"
+ },
+ {
+  "seq": 234,
+  "t": 613.85,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "d4a85150f645a476d20c7e0261cba20e3d98c5b72c859b2e070ea366be00ccaf",
+  "hash": "08ffc57a987d966c38625b37d10a512e5d842b1b226878e04dd575ba01140c21"
+ },
+ {
+  "seq": 235,
+  "t": 614.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.588
+  },
+  "prev": "08ffc57a987d966c38625b37d10a512e5d842b1b226878e04dd575ba01140c21",
+  "hash": "603bba2a152ab3cb6fc778ea70910bf9280fdd19daf59a01874ce0016274ff02"
+ },
+ {
+  "seq": 236,
+  "t": 617.75,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "603bba2a152ab3cb6fc778ea70910bf9280fdd19daf59a01874ce0016274ff02",
+  "hash": "852f8f27f16166ce8e7d7ecea71314fa9f72cf2c390cd8cbd1fe10248ba7f590"
+ },
+ {
+  "seq": 237,
+  "t": 618.4,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.601
+  },
+  "prev": "852f8f27f16166ce8e7d7ecea71314fa9f72cf2c390cd8cbd1fe10248ba7f590",
+  "hash": "b23ba7e0f749a9fa4029041f1d1a3bd59ae73737f89ab1b800066f3405d343ad"
+ },
+ {
+  "seq": 238,
+  "t": 623.0,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b23ba7e0f749a9fa4029041f1d1a3bd59ae73737f89ab1b800066f3405d343ad",
+  "hash": "2d21b258d83f99be973ae984ca570b67eca198f45368f5c1368ba5a88ec64166"
+ },
+ {
+  "seq": 239,
+  "t": 623.0,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "2d21b258d83f99be973ae984ca570b67eca198f45368f5c1368ba5a88ec64166",
+  "hash": "4ed2541e9a8c95c14823f29ddbf671a5a84a9ba5f09e9f906669712f980bc7e7"
+ },
+ {
+  "seq": 240,
+  "t": 637.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.302
+  },
+  "prev": "4ed2541e9a8c95c14823f29ddbf671a5a84a9ba5f09e9f906669712f980bc7e7",
+  "hash": "6611f39834e8bec52724927d11ea4e25a3f5057aac5a3215e891faf401b55ff9"
+ },
+ {
+  "seq": 241,
+  "t": 641.45,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "6611f39834e8bec52724927d11ea4e25a3f5057aac5a3215e891faf401b55ff9",
+  "hash": "39f8f424f997df6ac662d209130c3ec30f9983997329f9a995f6e70b95805f7a"
+ },
+ {
+  "seq": 242,
+  "t": 642.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.677
+  },
+  "prev": "39f8f424f997df6ac662d209130c3ec30f9983997329f9a995f6e70b95805f7a",
+  "hash": "b8fabbbf2f3bf3abb06130b8e4a0814e6def150d257172538bb98dacb5279750"
+ },
+ {
+  "seq": 243,
+  "t": 645.4,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "b8fabbbf2f3bf3abb06130b8e4a0814e6def150d257172538bb98dacb5279750",
+  "hash": "135d4bb529e59d51548f79f1db2d764665d4af89d6b2e927c5d14ac0a82a37b6"
+ },
+ {
+  "seq": 244,
+  "t": 646.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.636
+  },
+  "prev": "135d4bb529e59d51548f79f1db2d764665d4af89d6b2e927c5d14ac0a82a37b6",
+  "hash": "7d56a8c8d4fa1a881a4fb5f961f34f69698e7de38f43e13e5468f3e9d2d436cb"
+ },
+ {
+  "seq": 245,
+  "t": 659.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "7d56a8c8d4fa1a881a4fb5f961f34f69698e7de38f43e13e5468f3e9d2d436cb",
+  "hash": "be17394049d693efbadf1443d19834578db7e9592e593485341439e433673a45"
+ },
+ {
+  "seq": 246,
+  "t": 659.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "be17394049d693efbadf1443d19834578db7e9592e593485341439e433673a45",
+  "hash": "0e49abdef53008955265050b5287bbad2fb4801f12eaad602f0ab55a71ab752c"
+ },
+ {
+  "seq": 247,
+  "t": 674.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.247
+  },
+  "prev": "0e49abdef53008955265050b5287bbad2fb4801f12eaad602f0ab55a71ab752c",
+  "hash": "e589f0af91f4bc9b8de268b553353e06980d4d90a2250038cb9851ca62eec7d0"
+ },
+ {
+  "seq": 248,
+  "t": 678.1,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "e589f0af91f4bc9b8de268b553353e06980d4d90a2250038cb9851ca62eec7d0",
+  "hash": "89b6d6ea0b55a127dcb78f02453753fe91dd239ddde8038accfa07c8475a0f21"
+ },
+ {
+  "seq": 249,
+  "t": 678.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.665
+  },
+  "prev": "89b6d6ea0b55a127dcb78f02453753fe91dd239ddde8038accfa07c8475a0f21",
+  "hash": "4b728a2471eabe8a5e015dcf85c3c436e8cfb71fdf2685ec0d712e5671dbd4af"
+ },
+ {
+  "seq": 250,
+  "t": 682.05,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4b728a2471eabe8a5e015dcf85c3c436e8cfb71fdf2685ec0d712e5671dbd4af",
+  "hash": "138cdeb9d7ffd00d6efd75ed8aebe107eb16ab7bd89d7d5b22ad2733c903b626"
+ },
+ {
+  "seq": 251,
+  "t": 682.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.561
+  },
+  "prev": "138cdeb9d7ffd00d6efd75ed8aebe107eb16ab7bd89d7d5b22ad2733c903b626",
+  "hash": "d2dbe841cb0d2dad521ecc4f473b4c7012218236923a7870cfac6126117cf717"
+ },
+ {
+  "seq": 252,
+  "t": 694.15,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "d2dbe841cb0d2dad521ecc4f473b4c7012218236923a7870cfac6126117cf717",
+  "hash": "f4ea8ae4d6c7a3e61c96c5b0f6f1e7d10f91be8055d1b23536093fb1fb8d06d6"
+ },
+ {
+  "seq": 253,
+  "t": 694.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "f4ea8ae4d6c7a3e61c96c5b0f6f1e7d10f91be8055d1b23536093fb1fb8d06d6",
+  "hash": "11fd0f4dca2babbf8353cb7a67481b131751fa6b1e0919bfbafe541078275189"
+ },
+ {
+  "seq": 254,
+  "t": 694.4,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.055
+  },
+  "prev": "11fd0f4dca2babbf8353cb7a67481b131751fa6b1e0919bfbafe541078275189",
+  "hash": "df1e6fb72a00cc8cdcb6a805e234a7c66ad4c4aa9c89a252bfcfdb8b4ebdc9a8"
+ },
+ {
+  "seq": 255,
+  "t": 697.2,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "df1e6fb72a00cc8cdcb6a805e234a7c66ad4c4aa9c89a252bfcfdb8b4ebdc9a8",
+  "hash": "96d5313fa3e6dc09dce4c21a6bffbdbd6ae16790823ad17f496c8a692c35f6f1"
+ },
+ {
+  "seq": 256,
+  "t": 697.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "96d5313fa3e6dc09dce4c21a6bffbdbd6ae16790823ad17f496c8a692c35f6f1",
+  "hash": "e3ed21ac34499da6cda6dcbb9f45eab5585df1ba31f204457559c2e60d4c8e54"
+ },
+ {
+  "seq": 257,
+  "t": 711.75,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.262
+  },
+  "prev": "e3ed21ac34499da6cda6dcbb9f45eab5585df1ba31f204457559c2e60d4c8e54",
+  "hash": "d83eaac4d2c95d4c03d7ec69c562278a514dc747b71750271006ebae65ba180f"
+ },
+ {
+  "seq": 258,
+  "t": 715.65,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "d83eaac4d2c95d4c03d7ec69c562278a514dc747b71750271006ebae65ba180f",
+  "hash": "e7c8a92d4aece089eea4018cf9d6726f5f8157383d19533713e1ba2562ba6a31"
+ },
+ {
+  "seq": 259,
+  "t": 716.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.612
+  },
+  "prev": "e7c8a92d4aece089eea4018cf9d6726f5f8157383d19533713e1ba2562ba6a31",
+  "hash": "cf2df9cbd9512b009a22ad0288ab8b5b59eae447c312745ed3f7a6ee715df0b0"
+ },
+ {
+  "seq": 260,
+  "t": 719.55,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cf2df9cbd9512b009a22ad0288ab8b5b59eae447c312745ed3f7a6ee715df0b0",
+  "hash": "49a8972fd627d3d788ccc33693db0e8bae8b8314095082d35371cb7a3beb848f"
+ },
+ {
+  "seq": 261,
+  "t": 720.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.613
+  },
+  "prev": "49a8972fd627d3d788ccc33693db0e8bae8b8314095082d35371cb7a3beb848f",
+  "hash": "1578abf6085cf195bc93251efa13f8f4a4f222d5c004341d1586689dd02aa5ff"
+ },
+ {
+  "seq": 262,
+  "t": 720.475,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "REMOTE_LINK",
+   "age": 0.525
+  },
+  "prev": "1578abf6085cf195bc93251efa13f8f4a4f222d5c004341d1586689dd02aa5ff",
+  "hash": "57331b5a821519bcb779d561ee569d9da67333ef6ad0f895f6c3a3b271040ee5"
+ },
+ {
+  "seq": 263,
+  "t": 722.05,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "57331b5a821519bcb779d561ee569d9da67333ef6ad0f895f6c3a3b271040ee5",
+  "hash": "e3fbf815e1c82faf1e5bf78a1171a5a5acfb9e75cbf2ac4298cf6fc5eb15210a"
+ },
+ {
+  "seq": 264,
+  "t": 722.05,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR|REMOTE_LINK"
+  },
+  "prev": "e3fbf815e1c82faf1e5bf78a1171a5a5acfb9e75cbf2ac4298cf6fc5eb15210a",
+  "hash": "64cd666ebcf4e9f6859cfb5999bc88808ab333911372ad5d01eadd17b872c50f"
+ },
+ {
+  "seq": 265,
+  "t": 736.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.256
+  },
+  "prev": "64cd666ebcf4e9f6859cfb5999bc88808ab333911372ad5d01eadd17b872c50f",
+  "hash": "59d79eb6feff1317655aa3cb24e984b7b81983db080575205f7a1fab4d092bf3"
+ },
+ {
+  "seq": 266,
+  "t": 740.45,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "59d79eb6feff1317655aa3cb24e984b7b81983db080575205f7a1fab4d092bf3",
+  "hash": "7610b7f5872cb59e6301ae5b56b642f7bd8a2d8522a88960108264b782948b1b"
+ },
+ {
+  "seq": 267,
+  "t": 741.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.596
+  },
+  "prev": "7610b7f5872cb59e6301ae5b56b642f7bd8a2d8522a88960108264b782948b1b",
+  "hash": "eeb0d79e4fa856857cc5af3e5e8227edd4d08077e28fe12f4a9de18b3db246f1"
+ },
+ {
+  "seq": 268,
+  "t": 744.35,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "eeb0d79e4fa856857cc5af3e5e8227edd4d08077e28fe12f4a9de18b3db246f1",
+  "hash": "0bd338f9e3801f391d2f37e086d06493c7ba35e0a333d6a84662bdc656f7d129"
+ },
+ {
+  "seq": 269,
+  "t": 745.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.6
+  },
+  "prev": "0bd338f9e3801f391d2f37e086d06493c7ba35e0a333d6a84662bdc656f7d129",
+  "hash": "b43560560788ec4ff664a5bfa5e623a097b9e517188ed580c52f20039bdf4318"
+ },
+ {
+  "seq": 270,
+  "t": 748.85,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b43560560788ec4ff664a5bfa5e623a097b9e517188ed580c52f20039bdf4318",
+  "hash": "56436c92162d5c900a0c2a39db2ab34211dd5613ff9aeed768594941f1c88015"
+ },
+ {
+  "seq": 271,
+  "t": 748.85,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "56436c92162d5c900a0c2a39db2ab34211dd5613ff9aeed768594941f1c88015",
+  "hash": "d78973e758e966f056a31fe9040edf958251dcc80e2bfd663ee8b07b86ac8b1e"
+ },
+ {
+  "seq": 272,
+  "t": 763.4,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.273
+  },
+  "prev": "d78973e758e966f056a31fe9040edf958251dcc80e2bfd663ee8b07b86ac8b1e",
+  "hash": "4a438c00f8e2bae68b71936b11da73aec098103936cacbcd0b4f4852bc367cde"
+ },
+ {
+  "seq": 273,
+  "t": 767.3,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4a438c00f8e2bae68b71936b11da73aec098103936cacbcd0b4f4852bc367cde",
+  "hash": "93053fa0458a4dab1e14de6437c762a0488e6d051e36d2335e01e83c84aced28"
+ },
+ {
+  "seq": 274,
+  "t": 768.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.677
+  },
+  "prev": "93053fa0458a4dab1e14de6437c762a0488e6d051e36d2335e01e83c84aced28",
+  "hash": "6a9731e0be9d3baf6cd321b770f4b4f6630d2cc4aeff4cb9508ac62aafdbe82a"
+ },
+ {
+  "seq": 275,
+  "t": 771.25,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "6a9731e0be9d3baf6cd321b770f4b4f6630d2cc4aeff4cb9508ac62aafdbe82a",
+  "hash": "985a0156d71e5320757e4b05be40437aa811e9fba1e5654a942be68f94b260ca"
+ },
+ {
+  "seq": 276,
+  "t": 771.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.642
+  },
+  "prev": "985a0156d71e5320757e4b05be40437aa811e9fba1e5654a942be68f94b260ca",
+  "hash": "3da41d37df6ee6fec02b5cf5e247f252cf6ee56d7d9829dfe58fa2190bd465ce"
+ },
+ {
+  "seq": 277,
+  "t": 772.95,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "3da41d37df6ee6fec02b5cf5e247f252cf6ee56d7d9829dfe58fa2190bd465ce",
+  "hash": "82700614161a57a716bc2cca66d53e235e046145c3a64f889d342fa70fee4d32"
+ },
+ {
+  "seq": 278,
+  "t": 772.95,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "82700614161a57a716bc2cca66d53e235e046145c3a64f889d342fa70fee4d32",
+  "hash": "dbce879f1eb2b2613f8d8d9b5fb9d8f391f0a0bc0fa47b930d93d25f986a4f97"
+ },
+ {
+  "seq": 279,
+  "t": 787.45,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.249
+  },
+  "prev": "dbce879f1eb2b2613f8d8d9b5fb9d8f391f0a0bc0fa47b930d93d25f986a4f97",
+  "hash": "715c5dcbacb0e5f2f82273c8cdb150d78ebc8462f4011a74e88466b195e394e9"
+ },
+ {
+  "seq": 280,
+  "t": 791.35,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "715c5dcbacb0e5f2f82273c8cdb150d78ebc8462f4011a74e88466b195e394e9",
+  "hash": "ffcb8b3b050669f31dce050826ef010db5a2f2806ffdf2b9c973b687800a4a29"
+ },
+ {
+  "seq": 281,
+  "t": 792.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.587
+  },
+  "prev": "ffcb8b3b050669f31dce050826ef010db5a2f2806ffdf2b9c973b687800a4a29",
+  "hash": "92e4018de5da4f8065f3340a7bb67d77c4aa6950c58bae29ec504a6a5c0a4fbb"
+ },
+ {
+  "seq": 282,
+  "t": 795.25,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "92e4018de5da4f8065f3340a7bb67d77c4aa6950c58bae29ec504a6a5c0a4fbb",
+  "hash": "740c7a641c40cd210c847840d59a5eeaddd230efdcf1aa81043746c4f25b7658"
+ },
+ {
+  "seq": 283,
+  "t": 795.9,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.588
+  },
+  "prev": "740c7a641c40cd210c847840d59a5eeaddd230efdcf1aa81043746c4f25b7658",
+  "hash": "d37f4064e62cecd03e9ea8dc02b31fc43dc1b5a8b813b506d2f424be69f693cf"
+ },
+ {
+  "seq": 284,
+  "t": 803.95,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "d37f4064e62cecd03e9ea8dc02b31fc43dc1b5a8b813b506d2f424be69f693cf",
+  "hash": "38776a3a43ec4041168e86f0fed4032eaaed28e05cc7f6319cace6728c2499ac"
+ },
+ {
+  "seq": 285,
+  "t": 803.95,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "38776a3a43ec4041168e86f0fed4032eaaed28e05cc7f6319cace6728c2499ac",
+  "hash": "6d3d1e8bfaa17f609bfd64d5624473380e60203c0d9cd5ec2f2bc3b0d5a1daf8"
+ },
+ {
+  "seq": 286,
+  "t": 818.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.304
+  },
+  "prev": "6d3d1e8bfaa17f609bfd64d5624473380e60203c0d9cd5ec2f2bc3b0d5a1daf8",
+  "hash": "cb7a750276ba7f07da271ff66006ed6a72572f9c3346eee3c162f1ef6ae323b1"
+ },
+ {
+  "seq": 287,
+  "t": 822.4,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cb7a750276ba7f07da271ff66006ed6a72572f9c3346eee3c162f1ef6ae323b1",
+  "hash": "0faabde2eb566cb724da110eaff35e6d079c417c96d292bbe8aa3e3879af544c"
+ },
+ {
+  "seq": 288,
+  "t": 823.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.679
+  },
+  "prev": "0faabde2eb566cb724da110eaff35e6d079c417c96d292bbe8aa3e3879af544c",
+  "hash": "9dcb37e38495ba2bb8369b52b2bd902e5f96822a490250f92125db49c394d01a"
+ },
+ {
+  "seq": 289,
+  "t": 826.35,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9dcb37e38495ba2bb8369b52b2bd902e5f96822a490250f92125db49c394d01a",
+  "hash": "55ce6dab64e310dd76a9aae4a0d6e31715f1d0e6f9783ef1f0c29248fa2972cb"
+ },
+ {
+  "seq": 290,
+  "t": 827.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.574
+  },
+  "prev": "55ce6dab64e310dd76a9aae4a0d6e31715f1d0e6f9783ef1f0c29248fa2972cb",
+  "hash": "60482fb67c9036522ad915e4181db19c13ed5fc9920d771c8027e06a18b54965"
+ },
+ {
+  "seq": 291,
+  "t": 828.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "60482fb67c9036522ad915e4181db19c13ed5fc9920d771c8027e06a18b54965",
+  "hash": "bfae69e3e39cc7ee9fb10230ac5d77012bd23dd57ae0a977bf251755db287d0c"
+ },
+ {
+  "seq": 292,
+  "t": 831.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "bfae69e3e39cc7ee9fb10230ac5d77012bd23dd57ae0a977bf251755db287d0c",
+  "hash": "bdf1a674c68923906bdbf66689ae5392a32ab1dfd7a833efcbd6a93f20c36aa1"
+ },
+ {
+  "seq": 293,
+  "t": 831.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "bdf1a674c68923906bdbf66689ae5392a32ab1dfd7a833efcbd6a93f20c36aa1",
+  "hash": "a7b9e2c33e217cfac3fab51a5ee3984da498b1d43252353ddf24c1fdca112f8a"
+ },
+ {
+  "seq": 294,
+  "t": 846.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.207
+  },
+  "prev": "a7b9e2c33e217cfac3fab51a5ee3984da498b1d43252353ddf24c1fdca112f8a",
+  "hash": "507246ce36146c355e63c87fbd8bc61bd1893995511e7a8e30e6e7a7e9759639"
+ },
+ {
+  "seq": 295,
+  "t": 849.65,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "507246ce36146c355e63c87fbd8bc61bd1893995511e7a8e30e6e7a7e9759639",
+  "hash": "d0d1299f191cda162fc76d71fd09a829665bca4e3772c2a83ffb98e403c8a333"
+ },
+ {
+  "seq": 296,
+  "t": 850.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.604
+  },
+  "prev": "d0d1299f191cda162fc76d71fd09a829665bca4e3772c2a83ffb98e403c8a333",
+  "hash": "68b342f274383ef2af92dff2ed8416807329ecd66de7f4b13ec93c28a1b100a3"
+ },
+ {
+  "seq": 297,
+  "t": 853.55,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "68b342f274383ef2af92dff2ed8416807329ecd66de7f4b13ec93c28a1b100a3",
+  "hash": "8ef1c47e8e5b181bf1c871307fa05a81a0c6176885cb43399cc65d7ee5c57259"
+ },
+ {
+  "seq": 298,
+  "t": 854.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.596
+  },
+  "prev": "8ef1c47e8e5b181bf1c871307fa05a81a0c6176885cb43399cc65d7ee5c57259",
+  "hash": "0fc8f808ebe75db314f02573fa25d00193fbcfd553dba5124c6ec86468492905"
+ },
+ {
+  "seq": 299,
+  "t": 855.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "0fc8f808ebe75db314f02573fa25d00193fbcfd553dba5124c6ec86468492905",
+  "hash": "9735e6cd7b92bf33cae31f76a11b6cb3203da563a7b531626798d1e62e20c074"
+ },
+ {
+  "seq": 300,
+  "t": 855.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.222
+  },
+  "prev": "9735e6cd7b92bf33cae31f76a11b6cb3203da563a7b531626798d1e62e20c074",
+  "hash": "66c29d04ff4dd66ee63d523eccfdd574c739b308aad196809b4ebcea9d5fd004"
+ },
+ {
+  "seq": 301,
+  "t": 858.25,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "66c29d04ff4dd66ee63d523eccfdd574c739b308aad196809b4ebcea9d5fd004",
+  "hash": "71bde1581535cea67acef90efa1a586f52120349dcd4dedd55164306bc5130c3"
+ },
+ {
+  "seq": 302,
+  "t": 858.25,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "71bde1581535cea67acef90efa1a586f52120349dcd4dedd55164306bc5130c3",
+  "hash": "a13f58835f501f4e7e223cdcea4f709832348bc4724fc977c415f1cb75af11d2"
+ },
+ {
+  "seq": 303,
+  "t": 858.625,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.067
+  },
+  "prev": "a13f58835f501f4e7e223cdcea4f709832348bc4724fc977c415f1cb75af11d2",
+  "hash": "9599460d6703439e531bc1bff394235b4c9333ad8710f514959b1b4d94573646"
+ },
+ {
+  "seq": 304,
+  "t": 861.3,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "9599460d6703439e531bc1bff394235b4c9333ad8710f514959b1b4d94573646",
+  "hash": "17da533c9ffa4375b82b8f4408ae0fe0e8eb48c86edd27f1b88805619ba93dae"
+ },
+ {
+  "seq": 305,
+  "t": 861.3,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "17da533c9ffa4375b82b8f4408ae0fe0e8eb48c86edd27f1b88805619ba93dae",
+  "hash": "742e073982c954c058c717c10015e5cce9e1db49e5768be12f2d24f6d4f9a174"
+ },
+ {
+  "seq": 306,
+  "t": 861.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.052
+  },
+  "prev": "742e073982c954c058c717c10015e5cce9e1db49e5768be12f2d24f6d4f9a174",
+  "hash": "efb17a57d19ef93aca7d9fa8612342157042c8c7ee393436977d3fb7befc3bb8"
+ },
+ {
+  "seq": 307,
+  "t": 864.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "efb17a57d19ef93aca7d9fa8612342157042c8c7ee393436977d3fb7befc3bb8",
+  "hash": "06eba133c38d21f79c2eecd9f3f8f6d214b28328cf1fc2e2f29a3b2a05509106"
+ },
+ {
+  "seq": 308,
+  "t": 864.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "06eba133c38d21f79c2eecd9f3f8f6d214b28328cf1fc2e2f29a3b2a05509106",
+  "hash": "162fd5e90b89f58256d46010c1b56a4ef2cb27813b69b4d9a39bf520588adcb0"
+ },
+ {
+  "seq": 309,
+  "t": 864.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.082
+  },
+  "prev": "162fd5e90b89f58256d46010c1b56a4ef2cb27813b69b4d9a39bf520588adcb0",
+  "hash": "96feb16c9749571a27c6c60dcec3fefcbf590343442c07098283bdd618bf209d"
+ },
+ {
+  "seq": 310,
+  "t": 867.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "96feb16c9749571a27c6c60dcec3fefcbf590343442c07098283bdd618bf209d",
+  "hash": "ddd61924e9b97ed51698cd05885d3a11d1a3ec2e71f4d1b1be451f06b31d8132"
+ },
+ {
+  "seq": 311,
+  "t": 867.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ddd61924e9b97ed51698cd05885d3a11d1a3ec2e71f4d1b1be451f06b31d8132",
+  "hash": "56789561e3741cac67b0052eae8d14bda250e74e93f6751bf07e605e6b718af7"
+ },
+ {
+  "seq": 312,
+  "t": 867.725,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.087
+  },
+  "prev": "56789561e3741cac67b0052eae8d14bda250e74e93f6751bf07e605e6b718af7",
+  "hash": "a0f5ace2201e89c18cb68599b94b9092c2d4450b346aef95477f7cfa151c2c01"
+ },
+ {
+  "seq": 313,
+  "t": 870.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a0f5ace2201e89c18cb68599b94b9092c2d4450b346aef95477f7cfa151c2c01",
+  "hash": "4dd0165c1a07dfc1f7096028cf5f85925d4983b0a9d8a4611d9ba4a9c91f3b59"
+ },
+ {
+  "seq": 314,
+  "t": 870.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4dd0165c1a07dfc1f7096028cf5f85925d4983b0a9d8a4611d9ba4a9c91f3b59",
+  "hash": "8f824c22fc580ac27d38dbd01fdd1e32ac4c63ee25218d67757cf5f04ef2037c"
+ },
+ {
+  "seq": 315,
+  "t": 870.75,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.074
+  },
+  "prev": "8f824c22fc580ac27d38dbd01fdd1e32ac4c63ee25218d67757cf5f04ef2037c",
+  "hash": "9f7d3ef8f4df1c286bc67861615dbb3ab2359750659e310ca017e1d854694100"
+ },
+ {
+  "seq": 316,
+  "t": 873.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "9f7d3ef8f4df1c286bc67861615dbb3ab2359750659e310ca017e1d854694100",
+  "hash": "afd6f026311fe9b7451e1cdbf71bc63e4d67fe567ad98666e6ca8c9834f06f9a"
+ },
+ {
+  "seq": 317,
+  "t": 873.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "afd6f026311fe9b7451e1cdbf71bc63e4d67fe567ad98666e6ca8c9834f06f9a",
+  "hash": "c1ef7ca6b3dce459b8624c7bc7a4da0e515426a9d9dcdd69fc9cc87d75dbdc2b"
+ },
+ {
+  "seq": 318,
+  "t": 873.525,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.052
+  },
+  "prev": "c1ef7ca6b3dce459b8624c7bc7a4da0e515426a9d9dcdd69fc9cc87d75dbdc2b",
+  "hash": "e1a7fb508988ab674f14730cfc435c02130ae90da24ec2f86061dc92f12d60a9"
+ },
+ {
+  "seq": 319,
+  "t": 876.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "e1a7fb508988ab674f14730cfc435c02130ae90da24ec2f86061dc92f12d60a9",
+  "hash": "49adec3d07678bd9a1e184749cb1267a7f64d2c2c0f77bbbc22931d000fa6639"
+ },
+ {
+  "seq": 320,
+  "t": 876.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "49adec3d07678bd9a1e184749cb1267a7f64d2c2c0f77bbbc22931d000fa6639",
+  "hash": "9f3e4abe3792f57eaa21cdfc766dc59cca06c56e42efa034da917eec83320d65"
+ },
+ {
+  "seq": 321,
+  "t": 876.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.079
+  },
+  "prev": "9f3e4abe3792f57eaa21cdfc766dc59cca06c56e42efa034da917eec83320d65",
+  "hash": "a6860806407963a61bfff81a521a858626a6d14f810fab8850b3520a280ae81b"
+ },
+ {
+  "seq": 322,
+  "t": 879.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a6860806407963a61bfff81a521a858626a6d14f810fab8850b3520a280ae81b",
+  "hash": "aba1bf36f214e7048926a5478a3e48ac650d1b6c46ca07a6ab757f0464863681"
+ },
+ {
+  "seq": 323,
+  "t": 879.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "aba1bf36f214e7048926a5478a3e48ac650d1b6c46ca07a6ab757f0464863681",
+  "hash": "383b47f562bec8e20d2147232edd45b2a2dbfeac4a486b128daeb8b7c61a821c"
+ },
+ {
+  "seq": 324,
+  "t": 879.9,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.077
+  },
+  "prev": "383b47f562bec8e20d2147232edd45b2a2dbfeac4a486b128daeb8b7c61a821c",
+  "hash": "6f70bc807ec70c48b92b986919619d087ef81f8044a1af8cd934f7195d21181a"
+ },
+ {
+  "seq": 325,
+  "t": 882.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "6f70bc807ec70c48b92b986919619d087ef81f8044a1af8cd934f7195d21181a",
+  "hash": "330f345e6e531ee602898be7cf29c5bf3d5dc89697e86e2a6bd0e0508128f6ed"
+ },
+ {
+  "seq": 326,
+  "t": 882.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "330f345e6e531ee602898be7cf29c5bf3d5dc89697e86e2a6bd0e0508128f6ed",
+  "hash": "da2b3c45238cfda453ec1cb8cdd6ee3956b68fe2e8b2e786e01be895d55c6fca"
+ },
+ {
+  "seq": 327,
+  "t": 883.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.061
+  },
+  "prev": "da2b3c45238cfda453ec1cb8cdd6ee3956b68fe2e8b2e786e01be895d55c6fca",
+  "hash": "f247ceaa2555c55b6f7d82a4a290c3c2321b0c927148f82a1665a1dcab7d284e"
+ },
+ {
+  "seq": 328,
+  "t": 885.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "f247ceaa2555c55b6f7d82a4a290c3c2321b0c927148f82a1665a1dcab7d284e",
+  "hash": "7a654dbed0e61db07af4a4407c94cec2858712254a8c0e538c06b1258ae3b374"
+ },
+ {
+  "seq": 329,
+  "t": 885.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "7a654dbed0e61db07af4a4407c94cec2858712254a8c0e538c06b1258ae3b374",
+  "hash": "8bd971868fa7a695e3a8974dde0ce8aea9356a45a84dfeaeefb4c9caafc766c7"
+ },
+ {
+  "seq": 330,
+  "t": 885.975,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.052
+  },
+  "prev": "8bd971868fa7a695e3a8974dde0ce8aea9356a45a84dfeaeefb4c9caafc766c7",
+  "hash": "0c03c8cbe8b3e80a1e23be1d409f943234d1457a34dd82eb5128eeac08a24b48"
+ },
+ {
+  "seq": 331,
+  "t": 888.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "0c03c8cbe8b3e80a1e23be1d409f943234d1457a34dd82eb5128eeac08a24b48",
+  "hash": "9a93f81ae1b55f22e72439b369d30c26d02b7a41a192a58226f577d14669f00e"
+ },
+ {
+  "seq": 332,
+  "t": 888.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9a93f81ae1b55f22e72439b369d30c26d02b7a41a192a58226f577d14669f00e",
+  "hash": "d294f5203550b05d4e9e10da9c689c700bb6ff023368223621e014d50ae3d9cf"
+ },
+ {
+  "seq": 333,
+  "t": 888.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": -0.006
+  },
+  "prev": "d294f5203550b05d4e9e10da9c689c700bb6ff023368223621e014d50ae3d9cf",
+  "hash": "ff289b2c9d5fd13f323e2415df95487c6679fc37d34812950ae1bda1595919e0"
+ },
+ {
+  "seq": 334,
+  "t": 905.05,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "ff289b2c9d5fd13f323e2415df95487c6679fc37d34812950ae1bda1595919e0",
+  "hash": "2ef6b289be6b37f0396af90e5693f77def6e89e81ac53a9defa7af14157714e2"
+ },
+ {
+  "seq": 335,
+  "t": 905.05,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "2ef6b289be6b37f0396af90e5693f77def6e89e81ac53a9defa7af14157714e2",
+  "hash": "5f452c643e66e3581a0999febdc5cdbee224f0bf8b05b6094696ca6c6ddd79d8"
+ },
+ {
+  "seq": 336,
+  "t": 919.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.217
+  },
+  "prev": "5f452c643e66e3581a0999febdc5cdbee224f0bf8b05b6094696ca6c6ddd79d8",
+  "hash": "91379bc4555485f40bdf826278f66fe208cf98ff3aaecdfd9f3751bc0438efe9"
+ },
+ {
+  "seq": 337,
+  "t": 923.4,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "91379bc4555485f40bdf826278f66fe208cf98ff3aaecdfd9f3751bc0438efe9",
+  "hash": "689ff2a66fc61155c2de5f5e5dc8c5830228968d757edce88c318d44220b0660"
+ },
+ {
+  "seq": 338,
+  "t": 924.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.593
+  },
+  "prev": "689ff2a66fc61155c2de5f5e5dc8c5830228968d757edce88c318d44220b0660",
+  "hash": "755d80f158dea2afbdafdf734d867cb59658d2219632b306fedfd7f9af4d5fdf"
+ },
+ {
+  "seq": 339,
+  "t": 927.3,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "755d80f158dea2afbdafdf734d867cb59658d2219632b306fedfd7f9af4d5fdf",
+  "hash": "f40b4c06363d8c0eb8e1f6008979a2dafce33cd78789fd6da12ea00c5da948bf"
+ },
+ {
+  "seq": 340,
+  "t": 928.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.682
+  },
+  "prev": "f40b4c06363d8c0eb8e1f6008979a2dafce33cd78789fd6da12ea00c5da948bf",
+  "hash": "cff3f0b41e097d43195137077543357c1989b7d481bf89cc5da3792d0995ad69"
+ },
+ {
+  "seq": 341,
+  "t": 930.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "cff3f0b41e097d43195137077543357c1989b7d481bf89cc5da3792d0995ad69",
+  "hash": "47ca9311035d276e6e5c3c234ce8f2065b73fe83fcbf983f79651bc815250d3c"
+ },
+ {
+  "seq": 342,
+  "t": 930.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "47ca9311035d276e6e5c3c234ce8f2065b73fe83fcbf983f79651bc815250d3c",
+  "hash": "dc546e44228fedcbca0aa38e068607ea3dbebaf5142f88e981f73e104238418f"
+ },
+ {
+  "seq": 343,
+  "t": 930.425,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.058
+  },
+  "prev": "dc546e44228fedcbca0aa38e068607ea3dbebaf5142f88e981f73e104238418f",
+  "hash": "03f06c1e788eb0b0447dfb4e24ff9090a0241e4aec99e3bcb4276f507e55573d"
+ },
+ {
+  "seq": 344,
+  "t": 933.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "03f06c1e788eb0b0447dfb4e24ff9090a0241e4aec99e3bcb4276f507e55573d",
+  "hash": "39ddf4efb51ce5bc872b978e6ef4821e25e0c2356dd257b2bc43ee0dc9ef3893"
+ },
+ {
+  "seq": 345,
+  "t": 933.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "39ddf4efb51ce5bc872b978e6ef4821e25e0c2356dd257b2bc43ee0dc9ef3893",
+  "hash": "e22eda0d6b42c5e01d247a57c0ec0aadc234855e1f6a53c5c89d6b43e3509ccf"
+ },
+ {
+  "seq": 346,
+  "t": 947.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.269
+  },
+  "prev": "e22eda0d6b42c5e01d247a57c0ec0aadc234855e1f6a53c5c89d6b43e3509ccf",
+  "hash": "6de4455849159467d04461bbca7333f3ab900fcf905f138f767095f315a67323"
+ },
+ {
+  "seq": 347,
+  "t": 951.85,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "6de4455849159467d04461bbca7333f3ab900fcf905f138f767095f315a67323",
+  "hash": "449f9c5f761fe0e8f2550097f5ac19874e7d2bb84f92c42ed8f86c0e402c600a"
+ },
+ {
+  "seq": 348,
+  "t": 952.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.586
+  },
+  "prev": "449f9c5f761fe0e8f2550097f5ac19874e7d2bb84f92c42ed8f86c0e402c600a",
+  "hash": "71a4bcc4cfd158254f49111e676497621e680bd7d6c3dd00a97a52e99e0b53ce"
+ },
+ {
+  "seq": 349,
+  "t": 955.75,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "71a4bcc4cfd158254f49111e676497621e680bd7d6c3dd00a97a52e99e0b53ce",
+  "hash": "ef5a7b79787614e6bdc0c8c6450e0ea584b70517f6630419cae467c577c773d1"
+ },
+ {
+  "seq": 350,
+  "t": 956.45,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.68
+  },
+  "prev": "ef5a7b79787614e6bdc0c8c6450e0ea584b70517f6630419cae467c577c773d1",
+  "hash": "0a58842f3c19e903519d9a811fb1b1eaaf36f95544532630e1b0290c5d25ce4b"
+ },
+ {
+  "seq": 351,
+  "t": 958.15,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "0a58842f3c19e903519d9a811fb1b1eaaf36f95544532630e1b0290c5d25ce4b",
+  "hash": "b63ea8d0efc57567b51ea70e4cbfa17a5b3f95115fc94026b80eaaf378da79fa"
+ },
+ {
+  "seq": 352,
+  "t": 958.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "b63ea8d0efc57567b51ea70e4cbfa17a5b3f95115fc94026b80eaaf378da79fa",
+  "hash": "f001acf8d09884fce4fa1ecadd2daad84ef8048184dc67c306722aa728584bdb"
+ },
+ {
+  "seq": 353,
+  "t": 972.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.225
+  },
+  "prev": "f001acf8d09884fce4fa1ecadd2daad84ef8048184dc67c306722aa728584bdb",
+  "hash": "743096cabac6aa2601af80b8120284db3b36c824be0199901edc8324f5a35e47"
+ },
+ {
+  "seq": 354,
+  "t": 976.5,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "743096cabac6aa2601af80b8120284db3b36c824be0199901edc8324f5a35e47",
+  "hash": "95388eaf1d34f76190911d7b2a183f127bd0883ed6b2a95c9fc17fb469cee92c"
+ },
+ {
+  "seq": 355,
+  "t": 977.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.615
+  },
+  "prev": "95388eaf1d34f76190911d7b2a183f127bd0883ed6b2a95c9fc17fb469cee92c",
+  "hash": "24d60783c6f1d1bdf76c80d6f46167129e07f5b433412914b93dada947df0c65"
+ },
+ {
+  "seq": 356,
+  "t": 980.4,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "24d60783c6f1d1bdf76c80d6f46167129e07f5b433412914b93dada947df0c65",
+  "hash": "1511f1ea07026adeed29da1bd8977779833db2efd47e5dff00a8156f444722df"
+ },
+ {
+  "seq": 357,
+  "t": 981.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.589
+  },
+  "prev": "1511f1ea07026adeed29da1bd8977779833db2efd47e5dff00a8156f444722df",
+  "hash": "afdbc57848e54a51ddd6206c55d4176e4b06b07d1bf6673143e62d47f2e6c015"
+ },
+ {
+  "seq": 358,
+  "t": 985.15,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "afdbc57848e54a51ddd6206c55d4176e4b06b07d1bf6673143e62d47f2e6c015",
+  "hash": "bb63dc6ac2157bcfa826bedaa6545f8f84f4dea4dc01f38a4d06581121dee01b"
+ },
+ {
+  "seq": 359,
+  "t": 985.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "bb63dc6ac2157bcfa826bedaa6545f8f84f4dea4dc01f38a4d06581121dee01b",
+  "hash": "112200bab40f4f04b31a3ce57b0521bad428d67d7f55c0e341c66c3ad057a620"
+ },
+ {
+  "seq": 360,
+  "t": 999.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.264
+  },
+  "prev": "112200bab40f4f04b31a3ce57b0521bad428d67d7f55c0e341c66c3ad057a620",
+  "hash": "1641cdc21c6efe775af24dc91a95a4f135d88746c62128af3670e149aeb30330"
+ },
+ {
+  "seq": 361,
+  "t": 1003.6,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "1641cdc21c6efe775af24dc91a95a4f135d88746c62128af3670e149aeb30330",
+  "hash": "022d782d6bbdf6516e43cbe61625f047a6674554ef7cecf84f0457632ccf600b"
+ },
+ {
+  "seq": 362,
+  "t": 1004.25,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.578
+  },
+  "prev": "022d782d6bbdf6516e43cbe61625f047a6674554ef7cecf84f0457632ccf600b",
+  "hash": "5a924b1d26d47f285530f1cb98042d00bd08068ad626c293027310e0312e9dbd"
+ },
+ {
+  "seq": 363,
+  "t": 1007.5,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "5a924b1d26d47f285530f1cb98042d00bd08068ad626c293027310e0312e9dbd",
+  "hash": "0618afb6b2074361622043392e1bbe3b57033c28b29d6d042f70914e10c8ff5f"
+ },
+ {
+  "seq": 364,
+  "t": 1008.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.613
+  },
+  "prev": "0618afb6b2074361622043392e1bbe3b57033c28b29d6d042f70914e10c8ff5f",
+  "hash": "ad55c74a08a0fa459489b97bcac5b8bdc26bf6195e7caece1abda3ed4cff2f51"
+ },
+ {
+  "seq": 365,
+  "t": 1016.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "ad55c74a08a0fa459489b97bcac5b8bdc26bf6195e7caece1abda3ed4cff2f51",
+  "hash": "cb1126287143929b9d4edf4ae9c2df3bdbabbad3216d1e24e94a910de3046545"
+ },
+ {
+  "seq": 366,
+  "t": 1016.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cb1126287143929b9d4edf4ae9c2df3bdbabbad3216d1e24e94a910de3046545",
+  "hash": "c2a921d31a88e70abbf4298ae179fced0db1b339473628b22ea4554ab20a74b5"
+ },
+ {
+  "seq": 367,
+  "t": 1031.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.318
+  },
+  "prev": "c2a921d31a88e70abbf4298ae179fced0db1b339473628b22ea4554ab20a74b5",
+  "hash": "4a40b95e7da0059dae7d8916945c109eb163e4540b2aa60a92d48918fd85a5a1"
+ },
+ {
+  "seq": 368,
+  "t": 1035.05,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4a40b95e7da0059dae7d8916945c109eb163e4540b2aa60a92d48918fd85a5a1",
+  "hash": "408fadf4bc228985ddb40e6ac20d988103e1821ebfb4a9a63df1aa19d2eb2795"
+ },
+ {
+  "seq": 369,
+  "t": 1035.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.575
+  },
+  "prev": "408fadf4bc228985ddb40e6ac20d988103e1821ebfb4a9a63df1aa19d2eb2795",
+  "hash": "8b849cbf90ecbb39fd6a90d28d2894d7279fe2c0ebff6421856070d340d32142"
+ },
+ {
+  "seq": 370,
+  "t": 1038.95,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "8b849cbf90ecbb39fd6a90d28d2894d7279fe2c0ebff6421856070d340d32142",
+  "hash": "dafde68c1513306aa08442105e71324c0e3d1fae5b78c8b0b96495c6df56f7ff"
+ },
+ {
+  "seq": 371,
+  "t": 1039.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.608
+  },
+  "prev": "dafde68c1513306aa08442105e71324c0e3d1fae5b78c8b0b96495c6df56f7ff",
+  "hash": "87ff4562f06c4d414b9dd553d6117adef265849456a6966439858d442dfd9b07"
+ },
+ {
+  "seq": 372,
+  "t": 1043.0,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "87ff4562f06c4d414b9dd553d6117adef265849456a6966439858d442dfd9b07",
+  "hash": "2d8a6c60a54d447090a5bf0d4b63cc9484e0a35944695cc8741878a4e86a76cf"
+ },
+ {
+  "seq": 373,
+  "t": 1043.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": -0.069
+  },
+  "prev": "2d8a6c60a54d447090a5bf0d4b63cc9484e0a35944695cc8741878a4e86a76cf",
+  "hash": "bedfc6807dc6d1d242876c7a594e597bf86a16b83e8147c38bc48d52dbc03753"
+ },
+ {
+  "seq": 374,
+  "t": 1050.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "bedfc6807dc6d1d242876c7a594e597bf86a16b83e8147c38bc48d52dbc03753",
+  "hash": "61dca33a58be34c463dbf731578a128529d9ed1c4ef80a5d857b6cb18202f5c8"
+ },
+ {
+  "seq": 375,
+  "t": 1050.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "61dca33a58be34c463dbf731578a128529d9ed1c4ef80a5d857b6cb18202f5c8",
+  "hash": "7dd94a4459d19622aac3a2a94d24f6f7ce2074a30e55bd7caf511c0506620b3b"
+ },
+ {
+  "seq": 376,
+  "t": 1064.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.314
+  },
+  "prev": "7dd94a4459d19622aac3a2a94d24f6f7ce2074a30e55bd7caf511c0506620b3b",
+  "hash": "bc181fde08126ea29dfc7a46272358d2f97ea21780f5caff0b1137f66969458b"
+ },
+ {
+  "seq": 377,
+  "t": 1068.85,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "bc181fde08126ea29dfc7a46272358d2f97ea21780f5caff0b1137f66969458b",
+  "hash": "c161c8e96fdff2e3daa236c5b71a56a857de6b94f9e907a5a95ac3c6231dee33"
+ },
+ {
+  "seq": 378,
+  "t": 1069.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.574
+  },
+  "prev": "c161c8e96fdff2e3daa236c5b71a56a857de6b94f9e907a5a95ac3c6231dee33",
+  "hash": "76c69df0a6b4aa477c6fc96d9464d2edfec1f73d9bd9c80602df72d9f1be709e"
+ },
+ {
+  "seq": 379,
+  "t": 1072.75,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "76c69df0a6b4aa477c6fc96d9464d2edfec1f73d9bd9c80602df72d9f1be709e",
+  "hash": "b948dbda93b3e7526d3502d0ceae8e46eb611fcfcc24e07df95dd37e54f13f64"
+ },
+ {
+  "seq": 380,
+  "t": 1073.4,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.608
+  },
+  "prev": "b948dbda93b3e7526d3502d0ceae8e46eb611fcfcc24e07df95dd37e54f13f64",
+  "hash": "36a66cdb98cf3544e3e09a7985cdaf64b60e7072e75cc990912d9b96a6dcf4c7"
+ },
+ {
+  "seq": 381,
+  "t": 1080.2,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "36a66cdb98cf3544e3e09a7985cdaf64b60e7072e75cc990912d9b96a6dcf4c7",
+  "hash": "aba7bddb75a7bf601643f2f3f9d75be1f3f583c324a60b6f0eadc8a8ebe035cc"
+ },
+ {
+  "seq": 382,
+  "t": 1080.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "aba7bddb75a7bf601643f2f3f9d75be1f3f583c324a60b6f0eadc8a8ebe035cc",
+  "hash": "33ed30d66e55c75920d6a6f33b36004fd184d63c0166d145875c4b64a8c16f04"
+ },
+ {
+  "seq": 383,
+  "t": 1131.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.239
+  },
+  "prev": "33ed30d66e55c75920d6a6f33b36004fd184d63c0166d145875c4b64a8c16f04",
+  "hash": "759e1b1973cb09e762726863443bd471ee692c2c0f3cc8a7437bc00a71b4c009"
+ },
+ {
+  "seq": 384,
+  "t": 1135.7,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "759e1b1973cb09e762726863443bd471ee692c2c0f3cc8a7437bc00a71b4c009",
+  "hash": "55ce073421a32a2ab734242eb93c9269186a713ba9d735557b80a6df66fb5dcb"
+ },
+ {
+  "seq": 385,
+  "t": 1136.35,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.558
+  },
+  "prev": "55ce073421a32a2ab734242eb93c9269186a713ba9d735557b80a6df66fb5dcb",
+  "hash": "d150093ad2b229b99f55c5135363df554ea46b2e9a30542506ba3107bae6f613"
+ },
+ {
+  "seq": 386,
+  "t": 1139.6,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "d150093ad2b229b99f55c5135363df554ea46b2e9a30542506ba3107bae6f613",
+  "hash": "440b326aa5bb0ece1d9854354b10b643a58590ff5dc1c3a1b7c952d375199eae"
+ },
+ {
+  "seq": 387,
+  "t": 1140.25,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.617
+  },
+  "prev": "440b326aa5bb0ece1d9854354b10b643a58590ff5dc1c3a1b7c952d375199eae",
+  "hash": "c720f54f12804baaf4ea20e19d81a9b3f17201d181bfc16be0b9fa2c389f2715"
+ },
+ {
+  "seq": 388,
+  "t": 1145.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "c720f54f12804baaf4ea20e19d81a9b3f17201d181bfc16be0b9fa2c389f2715",
+  "hash": "52d2931fa5f6fd6582f7e045f8b1394d89c0a3f3e5de5d7821bd37d6af92ac82"
+ },
+ {
+  "seq": 389,
+  "t": 1145.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "52d2931fa5f6fd6582f7e045f8b1394d89c0a3f3e5de5d7821bd37d6af92ac82",
+  "hash": "b0f8e7154e40edafb0d485800104cdfc5f916db3bcdaa88faec6024cf8ec2aa0"
+ },
+ {
+  "seq": 390,
+  "t": 1160.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.301
+  },
+  "prev": "b0f8e7154e40edafb0d485800104cdfc5f916db3bcdaa88faec6024cf8ec2aa0",
+  "hash": "25c74475a139ea650d18412e69f200587bee4f402abddb0a246b830765bf3f67"
+ },
+ {
+  "seq": 391,
+  "t": 1164.1,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "25c74475a139ea650d18412e69f200587bee4f402abddb0a246b830765bf3f67",
+  "hash": "0f06b106f4edfc9effe9f6d8ae77b2f52ca21fe9df0604fb18eac6075b2f2727"
+ },
+ {
+  "seq": 392,
+  "t": 1164.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.664
+  },
+  "prev": "0f06b106f4edfc9effe9f6d8ae77b2f52ca21fe9df0604fb18eac6075b2f2727",
+  "hash": "bbc2bb61682416789379f59b52b4a736c609071ad872a08771037f08a3bd5a46"
+ },
+ {
+  "seq": 393,
+  "t": 1168.1,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "bbc2bb61682416789379f59b52b4a736c609071ad872a08771037f08a3bd5a46",
+  "hash": "ce8c78179398aa25cd530ac03b9d31ca7b791e2ffec820e60222a0a17b24dfbf"
+ },
+ {
+  "seq": 394,
+  "t": 1168.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.65
+  },
+  "prev": "ce8c78179398aa25cd530ac03b9d31ca7b791e2ffec820e60222a0a17b24dfbf",
+  "hash": "8f2de78b943873ba06dda90a9fa62c612d966f6452663bc906b0a9facdafeca3"
+ },
+ {
+  "seq": 395,
+  "t": 1179.15,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "8f2de78b943873ba06dda90a9fa62c612d966f6452663bc906b0a9facdafeca3",
+  "hash": "1748eda44a9d02567ce21c89e0190acd2dad41b861e8569f30cd0eb625ad0193"
+ },
+ {
+  "seq": 396,
+  "t": 1179.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "1748eda44a9d02567ce21c89e0190acd2dad41b861e8569f30cd0eb625ad0193",
+  "hash": "e013141ed2f3158188526464f8de67d5e2a496bcc17186169d7d8b6ccb013ad5"
+ },
+ {
+  "seq": 397,
+  "t": 1193.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.244
+  },
+  "prev": "e013141ed2f3158188526464f8de67d5e2a496bcc17186169d7d8b6ccb013ad5",
+  "hash": "b0394330a97c9316cc1b37ed6fff71f3ff51156a17323f5107d1e3c8077e6857"
+ },
+ {
+  "seq": 398,
+  "t": 1197.5,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "b0394330a97c9316cc1b37ed6fff71f3ff51156a17323f5107d1e3c8077e6857",
+  "hash": "71d2bb644769a7c1b007f1c50b8653dc865e7bdcf8db17d62a89bfc2eb340580"
+ },
+ {
+  "seq": 399,
+  "t": 1198.15,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.595
+  },
+  "prev": "71d2bb644769a7c1b007f1c50b8653dc865e7bdcf8db17d62a89bfc2eb340580",
+  "hash": "6522881a8147606c49b88929b9756545ba59dc7aa312b338ee4f7095e88233ce"
+ },
+ {
+  "seq": 400,
+  "t": 1201.4,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "6522881a8147606c49b88929b9756545ba59dc7aa312b338ee4f7095e88233ce",
+  "hash": "87887b7d10353f1d4703fa07440a2498f12e6092f50fb0085154cb4728fc9056"
+ },
+ {
+  "seq": 401,
+  "t": 1202.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.568
+  },
+  "prev": "87887b7d10353f1d4703fa07440a2498f12e6092f50fb0085154cb4728fc9056",
+  "hash": "b0cec76a76398422a9b74f84549d2a47c910059fa608f655eb0d3c5fdba60731"
+ },
+ {
+  "seq": 402,
+  "t": 1220.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b0cec76a76398422a9b74f84549d2a47c910059fa608f655eb0d3c5fdba60731",
+  "hash": "514223c98e7acc8a332e382fdbdb5f70c5eb85359dafde1d540b2d76036c8e65"
+ },
+ {
+  "seq": 403,
+  "t": 1220.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "514223c98e7acc8a332e382fdbdb5f70c5eb85359dafde1d540b2d76036c8e65",
+  "hash": "e04f39341084a011ff8f94729e7c7e433b79e1c75d2db87b309a2155e08ce47c"
+ },
+ {
+  "seq": 404,
+  "t": 1235.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.317
+  },
+  "prev": "e04f39341084a011ff8f94729e7c7e433b79e1c75d2db87b309a2155e08ce47c",
+  "hash": "77dd9570383be3473157377391183e5712293eff59e713d7267d0b95683d84a4"
+ },
+ {
+  "seq": 405,
+  "t": 1238.9,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "77dd9570383be3473157377391183e5712293eff59e713d7267d0b95683d84a4",
+  "hash": "d69def887afae0b258156423732bcdd132a5eac6bfab5e1c47ab60cc5ec670f7"
+ },
+ {
+  "seq": 406,
+  "t": 1239.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.623
+  },
+  "prev": "d69def887afae0b258156423732bcdd132a5eac6bfab5e1c47ab60cc5ec670f7",
+  "hash": "72904afae60b32822541bcde02cda9519cca8477686f6e460116be34b4550c11"
+ },
+ {
+  "seq": 407,
+  "t": 1242.8,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "72904afae60b32822541bcde02cda9519cca8477686f6e460116be34b4550c11",
+  "hash": "388b2d35e40aff75165e1625d39d86285fd686dd0bf85bb9466812b76d08550d"
+ },
+ {
+  "seq": 408,
+  "t": 1243.45,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.636
+  },
+  "prev": "388b2d35e40aff75165e1625d39d86285fd686dd0bf85bb9466812b76d08550d",
+  "hash": "0d3797a5daef0618bb41cdd7eb5b311a8d1b40cbcc8be18e7d97d3323e8bdc41"
+ },
+ {
+  "seq": 409,
+  "t": 1254.8,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "0d3797a5daef0618bb41cdd7eb5b311a8d1b40cbcc8be18e7d97d3323e8bdc41",
+  "hash": "42b8a593dcab2f6067ad7bb11e9b8495b9cab3db200907738531aebfd12db1d7"
+ },
+ {
+  "seq": 410,
+  "t": 1254.8,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "42b8a593dcab2f6067ad7bb11e9b8495b9cab3db200907738531aebfd12db1d7",
+  "hash": "fa9edeea56e12a9a714cbfeea23b0ed7b1da67d4f3e45377a7717792d6694e5a"
+ },
+ {
+  "seq": 411,
+  "t": 1269.35,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.304
+  },
+  "prev": "fa9edeea56e12a9a714cbfeea23b0ed7b1da67d4f3e45377a7717792d6694e5a",
+  "hash": "10ef4080ae0407cd244bbca3543be531446bcbe7235beaa12c6914edc354a350"
+ },
+ {
+  "seq": 412,
+  "t": 1273.25,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "10ef4080ae0407cd244bbca3543be531446bcbe7235beaa12c6914edc354a350",
+  "hash": "9412cf387b3f1daedd1f040bd0efaa9711af81f39ced8ff5c59f64ebc41c4f2c"
+ },
+ {
+  "seq": 413,
+  "t": 1273.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.661
+  },
+  "prev": "9412cf387b3f1daedd1f040bd0efaa9711af81f39ced8ff5c59f64ebc41c4f2c",
+  "hash": "e43563a25a50ad9058b673e7f2846c3e3780b5fd55fd477c64cfb109cfbb8e0c"
+ },
+ {
+  "seq": 414,
+  "t": 1277.2,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "e43563a25a50ad9058b673e7f2846c3e3780b5fd55fd477c64cfb109cfbb8e0c",
+  "hash": "e422539701ecbb674b27fcd885e09bbdbee214666e38e403939630b64a10da8e"
+ },
+ {
+  "seq": 415,
+  "t": 1277.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.563
+  },
+  "prev": "e422539701ecbb674b27fcd885e09bbdbee214666e38e403939630b64a10da8e",
+  "hash": "976309073512709e11d84e9124f8fbeb8250f2ae97bcf9047a88615b9691c566"
+ },
+ {
+  "seq": 416,
+  "t": 1290.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "976309073512709e11d84e9124f8fbeb8250f2ae97bcf9047a88615b9691c566",
+  "hash": "8c16e148368c5e54cccdeb2fe6a4534e164e8d96e87a37f443727cd3b6d86c49"
+ },
+ {
+  "seq": 417,
+  "t": 1290.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "8c16e148368c5e54cccdeb2fe6a4534e164e8d96e87a37f443727cd3b6d86c49",
+  "hash": "358dfd3777de41c49ed8655fdb5ad6607fb73c630ce9427de7c07362649389de"
+ },
+ {
+  "seq": 418,
+  "t": 1305.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.271
+  },
+  "prev": "358dfd3777de41c49ed8655fdb5ad6607fb73c630ce9427de7c07362649389de",
+  "hash": "87e057aefd698abc365328bf7f51dbd2d5f64676ca55f236224a1f4807c9bd3d"
+ },
+ {
+  "seq": 419,
+  "t": 1309.1,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "87e057aefd698abc365328bf7f51dbd2d5f64676ca55f236224a1f4807c9bd3d",
+  "hash": "6285566e3430f12e9c5924e8eae023433c371553134c5a1796c0c5245b045bc5"
+ },
+ {
+  "seq": 420,
+  "t": 1309.75,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.609
+  },
+  "prev": "6285566e3430f12e9c5924e8eae023433c371553134c5a1796c0c5245b045bc5",
+  "hash": "9427de59209ebd93710cf84bb4b1f95db6dc34d2c6ac7812dd17a8526dfffd5d"
+ },
+ {
+  "seq": 421,
+  "t": 1313.0,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9427de59209ebd93710cf84bb4b1f95db6dc34d2c6ac7812dd17a8526dfffd5d",
+  "hash": "ac54f5d5da761d3d0fc291a5698463bf80ccb2c0523221997220c60ed81ccf47"
+ },
+ {
+  "seq": 422,
+  "t": 1313.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.592
+  },
+  "prev": "ac54f5d5da761d3d0fc291a5698463bf80ccb2c0523221997220c60ed81ccf47",
+  "hash": "5cba7c883a73f1e7ec91d3d8d521ad9709bbec59097f7b0cc2d6b359e2f99170"
+ },
+ {
+  "seq": 423,
+  "t": 1324.8,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "5cba7c883a73f1e7ec91d3d8d521ad9709bbec59097f7b0cc2d6b359e2f99170",
+  "hash": "3959c93575df492436e845ab9600296d99195ca4a79f841077056236f6d91f1f"
+ },
+ {
+  "seq": 424,
+  "t": 1324.8,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "3959c93575df492436e845ab9600296d99195ca4a79f841077056236f6d91f1f",
+  "hash": "45f87e6aab94d03b451cc44fad35db334cfeb74ac17dd6c27546eed516b4d94f"
+ },
+ {
+  "seq": 425,
+  "t": 1339.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.294
+  },
+  "prev": "45f87e6aab94d03b451cc44fad35db334cfeb74ac17dd6c27546eed516b4d94f",
+  "hash": "6f49b416bc50cd6f35a8edc5e1259d684b0bfd96ef3b4d2584361545a94c3497"
+ },
+ {
+  "seq": 426,
+  "t": 1343.2,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "6f49b416bc50cd6f35a8edc5e1259d684b0bfd96ef3b4d2584361545a94c3497",
+  "hash": "aa7712020ac02161faca0096fd6684736454856c38e394c09b0479a9cb1944fc"
+ },
+ {
+  "seq": 427,
+  "t": 1343.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.596
+  },
+  "prev": "aa7712020ac02161faca0096fd6684736454856c38e394c09b0479a9cb1944fc",
+  "hash": "e48a7c4e8fa730567c9e72edc976aa7bfafa59e7d80ec0eb47212a6096b95906"
+ },
+ {
+  "seq": 428,
+  "t": 1346.25,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "e48a7c4e8fa730567c9e72edc976aa7bfafa59e7d80ec0eb47212a6096b95906",
+  "hash": "8be06e54083361b89902a85722952f73e73dd67258057de25e39d865d8a7b6db"
+ },
+ {
+  "seq": 429,
+  "t": 1347.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.433
+  },
+  "prev": "8be06e54083361b89902a85722952f73e73dd67258057de25e39d865d8a7b6db",
+  "hash": "fb18bac4307976257fd0b2bbdc49012665d8eb67c6c0e51a5730a006c5b4a8a8"
+ },
+ {
+  "seq": 430,
+  "t": 1349.3,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "fb18bac4307976257fd0b2bbdc49012665d8eb67c6c0e51a5730a006c5b4a8a8",
+  "hash": "27262b3d0af248f62ad79639eb9403de34ada05c001baefa51a5af3d24e95f3a"
+ },
+ {
+  "seq": 431,
+  "t": 1349.3,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "27262b3d0af248f62ad79639eb9403de34ada05c001baefa51a5af3d24e95f3a",
+  "hash": "8277219a7dadaa424de8d59f9295813a9617c318d5424c24bac24179f77bef4e"
+ },
+ {
+  "seq": 432,
+  "t": 1349.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.089
+  },
+  "prev": "8277219a7dadaa424de8d59f9295813a9617c318d5424c24bac24179f77bef4e",
+  "hash": "eab5b709ae99dd08ed993a11cfdfc5b43b404603096bc5717402e4d9bf2576bb"
+ },
+ {
+  "seq": 433,
+  "t": 1352.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "eab5b709ae99dd08ed993a11cfdfc5b43b404603096bc5717402e4d9bf2576bb",
+  "hash": "7d5dacdcbdeda72a31796072f787c6668d113fa7b7f2ca02202c64790ce4e149"
+ },
+ {
+  "seq": 434,
+  "t": 1352.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "7d5dacdcbdeda72a31796072f787c6668d113fa7b7f2ca02202c64790ce4e149",
+  "hash": "dc5ef914ed14bfd150b1ca1060b3e0c7a4b55907cc061f07b53fd7e729ae9ff1"
+ },
+ {
+  "seq": 435,
+  "t": 1352.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.079
+  },
+  "prev": "dc5ef914ed14bfd150b1ca1060b3e0c7a4b55907cc061f07b53fd7e729ae9ff1",
+  "hash": "12e73bf6dffad44b85888a8728c247d7b06e14c36759a03f57100638989c0a8b"
+ },
+ {
+  "seq": 436,
+  "t": 1355.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "12e73bf6dffad44b85888a8728c247d7b06e14c36759a03f57100638989c0a8b",
+  "hash": "b7f75280bf656528db5a772a10eee1fc36315f934aa195471b817ecafff928b5"
+ },
+ {
+  "seq": 437,
+  "t": 1355.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "b7f75280bf656528db5a772a10eee1fc36315f934aa195471b817ecafff928b5",
+  "hash": "fed479bd89e0eab864fd9a67156059cb0697dcfbac660ceaecdaa1cc055c43bd"
+ },
+ {
+  "seq": 438,
+  "t": 1355.75,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.06
+  },
+  "prev": "fed479bd89e0eab864fd9a67156059cb0697dcfbac660ceaecdaa1cc055c43bd",
+  "hash": "4c0f1b35d55fad9a716cc6b68d90774a6e1586c4495931723e37269c512438d1"
+ },
+ {
+  "seq": 439,
+  "t": 1358.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "4c0f1b35d55fad9a716cc6b68d90774a6e1586c4495931723e37269c512438d1",
+  "hash": "8e34933650b58148d66f8fa7d8d9734a0aeac46372fab6064a34225b3b4deec4"
+ },
+ {
+  "seq": 440,
+  "t": 1358.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "8e34933650b58148d66f8fa7d8d9734a0aeac46372fab6064a34225b3b4deec4",
+  "hash": "e53e1a9edb8a52bb05d52eca57f285ba5a5ae3ef945f977a22d84d6e66738523"
+ },
+ {
+  "seq": 441,
+  "t": 1358.725,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.051
+  },
+  "prev": "e53e1a9edb8a52bb05d52eca57f285ba5a5ae3ef945f977a22d84d6e66738523",
+  "hash": "23ebb2019ef76a8ba838ca294d375dc2e490d4cefbc0d9bdd1c0b6c475cb8c93"
+ },
+ {
+  "seq": 442,
+  "t": 1361.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "23ebb2019ef76a8ba838ca294d375dc2e490d4cefbc0d9bdd1c0b6c475cb8c93",
+  "hash": "66fdab4ff3faf0e8aebcab8c2de3b391f85a4883b125bcc1176a394861f5ab68"
+ },
+ {
+  "seq": 443,
+  "t": 1361.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "66fdab4ff3faf0e8aebcab8c2de3b391f85a4883b125bcc1176a394861f5ab68",
+  "hash": "060e2b72edde886baad2ae88fdba3e42a1484ed699e922f748723894f65a71f2"
+ },
+ {
+  "seq": 444,
+  "t": 1361.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.07
+  },
+  "prev": "060e2b72edde886baad2ae88fdba3e42a1484ed699e922f748723894f65a71f2",
+  "hash": "9a3def9acbaab675002691ca82f8f8dde8659639caceb95ed3fe45eee2096e30"
+ },
+ {
+  "seq": 445,
+  "t": 1364.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "9a3def9acbaab675002691ca82f8f8dde8659639caceb95ed3fe45eee2096e30",
+  "hash": "bb41ae62dc9964c893e7c7a1478a17340c775abb83f0134d4b00c3bd2f1fb69d"
+ },
+ {
+  "seq": 446,
+  "t": 1364.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "bb41ae62dc9964c893e7c7a1478a17340c775abb83f0134d4b00c3bd2f1fb69d",
+  "hash": "643de968a1ce21c127599be8c3bbdcedbff371ab09e410f1618ad94fe90d8bfa"
+ },
+ {
+  "seq": 447,
+  "t": 1364.875,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.056
+  },
+  "prev": "643de968a1ce21c127599be8c3bbdcedbff371ab09e410f1618ad94fe90d8bfa",
+  "hash": "49284c5679bd32cc3049eefde4c5420ef57233432d896ca90567069a94e2283c"
+ },
+ {
+  "seq": 448,
+  "t": 1367.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "49284c5679bd32cc3049eefde4c5420ef57233432d896ca90567069a94e2283c",
+  "hash": "92dbbbb70706e62016374d4899dbd315f37e0009ff7f6aaed1fd1d4e9e7ec0cb"
+ },
+ {
+  "seq": 449,
+  "t": 1367.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "92dbbbb70706e62016374d4899dbd315f37e0009ff7f6aaed1fd1d4e9e7ec0cb",
+  "hash": "aeb31e8b11d81ffaa48f93afa8ea5350c4b007cf89c600447287655ab8400955"
+ },
+ {
+  "seq": 450,
+  "t": 1367.975,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.105
+  },
+  "prev": "aeb31e8b11d81ffaa48f93afa8ea5350c4b007cf89c600447287655ab8400955",
+  "hash": "22081f0de6415da603337b17add681c2d2d18fd29cfc281d3fd835813dca5d30"
+ },
+ {
+  "seq": 451,
+  "t": 1370.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "22081f0de6415da603337b17add681c2d2d18fd29cfc281d3fd835813dca5d30",
+  "hash": "4f26636d1674a8c9fd3946619bed942d7b37184d7c16c8c1f6fdfdf5842e9e5f"
+ },
+ {
+  "seq": 452,
+  "t": 1370.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4f26636d1674a8c9fd3946619bed942d7b37184d7c16c8c1f6fdfdf5842e9e5f",
+  "hash": "969a8614c35f2c4bb683ef86f3fa9e124bbf38ea8f74db4f5130763a16ee249f"
+ },
+ {
+  "seq": 453,
+  "t": 1370.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.1
+  },
+  "prev": "969a8614c35f2c4bb683ef86f3fa9e124bbf38ea8f74db4f5130763a16ee249f",
+  "hash": "30435887399f3a68fa8e9ac81c66f51ce6b58706c6f23acdaac0de4d794a31d8"
+ },
+ {
+  "seq": 454,
+  "t": 1373.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "30435887399f3a68fa8e9ac81c66f51ce6b58706c6f23acdaac0de4d794a31d8",
+  "hash": "3ed60eafef2f85747816bea19847ae619bf80d1d83a4856babcc0540d912c0a0"
+ },
+ {
+  "seq": 455,
+  "t": 1373.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "3ed60eafef2f85747816bea19847ae619bf80d1d83a4856babcc0540d912c0a0",
+  "hash": "2d72efce5be6fd2503884de7fa81cf708b74b5f5f37dd8b72064cc0eabf6611e"
+ },
+ {
+  "seq": 456,
+  "t": 1374.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.054
+  },
+  "prev": "2d72efce5be6fd2503884de7fa81cf708b74b5f5f37dd8b72064cc0eabf6611e",
+  "hash": "915b258472625a968ce4192374c2c2c0011025df0047061eb2a20faf64ccd412"
+ },
+ {
+  "seq": 457,
+  "t": 1376.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "915b258472625a968ce4192374c2c2c0011025df0047061eb2a20faf64ccd412",
+  "hash": "777444d62919643b366fbfc178925a3e5a404a63c02fed07471ab436cb554d89"
+ },
+ {
+  "seq": 458,
+  "t": 1376.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "777444d62919643b366fbfc178925a3e5a404a63c02fed07471ab436cb554d89",
+  "hash": "63cf00108a38662242ca345c36bae0068bbcc99d09eda703d5192f4b322b23df"
+ },
+ {
+  "seq": 459,
+  "t": 1377.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.07
+  },
+  "prev": "63cf00108a38662242ca345c36bae0068bbcc99d09eda703d5192f4b322b23df",
+  "hash": "8ef2d83b50096c82a53970479293ad57bf9fce21e6fec56c3b6d06cbbd4e4203"
+ },
+ {
+  "seq": 460,
+  "t": 1379.8,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "8ef2d83b50096c82a53970479293ad57bf9fce21e6fec56c3b6d06cbbd4e4203",
+  "hash": "8f8406492bb84a13b6387c81956b908890f02ad5a5fda423931714ac5b915176"
+ },
+ {
+  "seq": 461,
+  "t": 1379.8,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "8f8406492bb84a13b6387c81956b908890f02ad5a5fda423931714ac5b915176",
+  "hash": "e3c42dfb0e18078018e381719a33f5aca9776daa06924e5fba3b449f4aa5b5ba"
+ },
+ {
+  "seq": 462,
+  "t": 1379.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": -0.015
+  },
+  "prev": "e3c42dfb0e18078018e381719a33f5aca9776daa06924e5fba3b449f4aa5b5ba",
+  "hash": "f5b7b0d949235f2ec1ce24252b0c3b6787262f681c9d220b938d4b125f566cac"
+ },
+ {
+  "seq": 463,
+  "t": 1389.95,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "f5b7b0d949235f2ec1ce24252b0c3b6787262f681c9d220b938d4b125f566cac",
+  "hash": "52a6fa77ef706bcb1195dd0fbf25423d2b4677e6d73a59580bcc62c0a694b4bb"
+ },
+ {
+  "seq": 464,
+  "t": 1389.95,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "52a6fa77ef706bcb1195dd0fbf25423d2b4677e6d73a59580bcc62c0a694b4bb",
+  "hash": "6d025be895aa61a343a695b88c7b4ab61acde774820a72255eff9dd90a7f4771"
+ },
+ {
+  "seq": 465,
+  "t": 1404.4,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_S",
+   "v": -2.155
+  },
+  "prev": "6d025be895aa61a343a695b88c7b4ab61acde774820a72255eff9dd90a7f4771",
+  "hash": "7fb5cc476c5d3f9cdb4f5fbc502d781688c959d903698ab053e0f47bdb1f8d2a"
+ },
+ {
+  "seq": 466,
+  "t": 1407.85,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "7fb5cc476c5d3f9cdb4f5fbc502d781688c959d903698ab053e0f47bdb1f8d2a",
+  "hash": "c226c34be6742ad463ed6558b1b9d49e17d05b28fe4f28e8ec6536d433862871"
+ },
+ {
+  "seq": 467,
+  "t": 1408.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.588
+  },
+  "prev": "c226c34be6742ad463ed6558b1b9d49e17d05b28fe4f28e8ec6536d433862871",
+  "hash": "15a7e21486af0a8f4a2d4087ad8ff7d0e883754b02189f6497e8d7b5cb6cd18b"
+ },
+ {
+  "seq": 468,
+  "t": 1411.75,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "15a7e21486af0a8f4a2d4087ad8ff7d0e883754b02189f6497e8d7b5cb6cd18b",
+  "hash": "2223360f9012d359463227f9e369c904ea9a56a44762cade5289ef640773f4ce"
+ },
+ {
+  "seq": 469,
+  "t": 1412.4,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_S",
+   "v": -0.591
+  },
+  "prev": "2223360f9012d359463227f9e369c904ea9a56a44762cade5289ef640773f4ce",
+  "hash": "cbb921961e96f342d9cf66ef5f02c0464bdeb22917d59eb88c7824ab5841d39e"
+ },
+ {
+  "seq": 470,
+  "t": 1415.65,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cbb921961e96f342d9cf66ef5f02c0464bdeb22917d59eb88c7824ab5841d39e",
+  "hash": "be903528633527e1845318809a6eac7a4ff2bcf3db6041392d9a5514775ad35e"
+ },
+ {
+  "seq": 471,
+  "t": 1416.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.233
+  },
+  "prev": "be903528633527e1845318809a6eac7a4ff2bcf3db6041392d9a5514775ad35e",
+  "hash": "b7726f489fd97103e1af2746fb44835bfaa1cd62f110a87d26b84ea3e449329a"
+ },
+ {
+  "seq": 472,
+  "t": 1421.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b7726f489fd97103e1af2746fb44835bfaa1cd62f110a87d26b84ea3e449329a",
+  "hash": "1fcfad2ee93ae4717df145e0ecc1d26c189b36c6959b334484cbb94b761e2695"
+ },
+ {
+  "seq": 473,
+  "t": 1421.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "1fcfad2ee93ae4717df145e0ecc1d26c189b36c6959b334484cbb94b761e2695",
+  "hash": "d9193d13320ff9eb7332e51d1cd3b0ff1347194eaf6bbde80edf8e801598e0a4"
+ },
+ {
+  "seq": 474,
+  "t": 1435.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_R1",
+   "v": -2.028
+  },
+  "prev": "d9193d13320ff9eb7332e51d1cd3b0ff1347194eaf6bbde80edf8e801598e0a4",
+  "hash": "bcc2e97384a77a45e1256c095865261e92a8509ca2b59b06f643e301b6d3844f"
+ },
+ {
+  "seq": 475,
+  "t": 1439.2,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "bcc2e97384a77a45e1256c095865261e92a8509ca2b59b06f643e301b6d3844f",
+  "hash": "1af30a3d5d09088605bae539977ce589f08a88f2aa0c0b5920c01c8ce66801fd"
+ },
+ {
+  "seq": 476,
+  "t": 1439.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_R1",
+   "v": -0.607
+  },
+  "prev": "1af30a3d5d09088605bae539977ce589f08a88f2aa0c0b5920c01c8ce66801fd",
+  "hash": "a4f3012dd6f3617e0a75df243f4f353f6dd4b011fd7bca1277ea325d930af242"
+ },
+ {
+  "seq": 477,
+  "t": 1443.1,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "a4f3012dd6f3617e0a75df243f4f353f6dd4b011fd7bca1277ea325d930af242",
+  "hash": "7a7ce3557911498fb9c0179aac3ca248c1b64ffd28a9af7b0e6b1780587cb951"
+ },
+ {
+  "seq": 478,
+  "t": 1443.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_R1",
+   "v": -0.646
+  },
+  "prev": "7a7ce3557911498fb9c0179aac3ca248c1b64ffd28a9af7b0e6b1780587cb951",
+  "hash": "e96de38d5405a37661d5cf5d815534aab3ffad1d53bc11ef695d966463ffbc18"
+ },
+ {
+  "seq": 479,
+  "t": 1447.0,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "e96de38d5405a37661d5cf5d815534aab3ffad1d53bc11ef695d966463ffbc18",
+  "hash": "205192a4ec334ccb6eef3873b16277f8b0982279f89d7df00363004ee27d699c"
+ },
+ {
+  "seq": 480,
+  "t": 1448.45,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.421
+  },
+  "prev": "205192a4ec334ccb6eef3873b16277f8b0982279f89d7df00363004ee27d699c",
+  "hash": "31787474e8e53087d03e5f03ee6eae8a2c119a30031d61207d01e10192b7004f"
+ },
+ {
+  "seq": 481,
+  "t": 1450.05,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "31787474e8e53087d03e5f03ee6eae8a2c119a30031d61207d01e10192b7004f",
+  "hash": "7d36c5bb898525931ad814e59dadb9cf3d1c71e437513d8acca23fdffe46ca39"
+ },
+ {
+  "seq": 482,
+  "t": 1450.05,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "7d36c5bb898525931ad814e59dadb9cf3d1c71e437513d8acca23fdffe46ca39",
+  "hash": "ac1c5a0cadd4ef1a23aec453a0db3f30fadde070d3045424fd6847d3c5a7e15e"
+ },
+ {
+  "seq": 483,
+  "t": 1450.375,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.06
+  },
+  "prev": "ac1c5a0cadd4ef1a23aec453a0db3f30fadde070d3045424fd6847d3c5a7e15e",
+  "hash": "7856d3eaea939af0916117953e421baa3bbc8a6604443e82f507f655f851fd0d"
+ },
+ {
+  "seq": 484,
+  "t": 1453.1,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "7856d3eaea939af0916117953e421baa3bbc8a6604443e82f507f655f851fd0d",
+  "hash": "5bf4f8e6096b8a43fe1767935ebf26e498229bcd68f0c7bda7c34dba03ac07e3"
+ },
+ {
+  "seq": 485,
+  "t": 1453.1,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "5bf4f8e6096b8a43fe1767935ebf26e498229bcd68f0c7bda7c34dba03ac07e3",
+  "hash": "5e0d09885a2d2c670a499e2ae7a194c34b05625ad0561aeb41cd18ce0fbd5966"
+ },
+ {
+  "seq": 486,
+  "t": 1453.475,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.077
+  },
+  "prev": "5e0d09885a2d2c670a499e2ae7a194c34b05625ad0561aeb41cd18ce0fbd5966",
+  "hash": "e30ee90bf16db2b65a1353b65250d994c44ab1f46ae9c05ef0b8a46a37a2d4e3"
+ },
+ {
+  "seq": 487,
+  "t": 1456.15,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "e30ee90bf16db2b65a1353b65250d994c44ab1f46ae9c05ef0b8a46a37a2d4e3",
+  "hash": "8e3807d7f798b65bede317a7f4097fd1781ef911447392de3f8ac7e7e9d67abb"
+ },
+ {
+  "seq": 488,
+  "t": 1456.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "8e3807d7f798b65bede317a7f4097fd1781ef911447392de3f8ac7e7e9d67abb",
+  "hash": "fecc2039d8f88b3a5d50872f997b508b243ca93a414a85b3dd84b6d4e3cbe1a3"
+ },
+ {
+  "seq": 489,
+  "t": 1456.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.063
+  },
+  "prev": "fecc2039d8f88b3a5d50872f997b508b243ca93a414a85b3dd84b6d4e3cbe1a3",
+  "hash": "82187306d848bf05f9cd2845e43620fab1c637c5af2b1450b17abe87efd68ecd"
+ },
+ {
+  "seq": 490,
+  "t": 1459.2,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "82187306d848bf05f9cd2845e43620fab1c637c5af2b1450b17abe87efd68ecd",
+  "hash": "1923c0416b00f6210f3cd57424892924b1b7c24056dd529883db6f0839771f9e"
+ },
+ {
+  "seq": 491,
+  "t": 1459.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "1923c0416b00f6210f3cd57424892924b1b7c24056dd529883db6f0839771f9e",
+  "hash": "d2d228b87770c0e1c1358e8470d25d518843801c21facf6392960fdc8c6d90ea"
+ },
+ {
+  "seq": 492,
+  "t": 1459.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.062
+  },
+  "prev": "d2d228b87770c0e1c1358e8470d25d518843801c21facf6392960fdc8c6d90ea",
+  "hash": "c79c114da301025899376054323b8280859ee8a332ce9b4140bd42321260362a"
+ },
+ {
+  "seq": 493,
+  "t": 1462.25,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "c79c114da301025899376054323b8280859ee8a332ce9b4140bd42321260362a",
+  "hash": "d4dcd87a65af1f6b27d5930514aae26ec9d1aa815e46bbafb015c9ed9f2825c0"
+ },
+ {
+  "seq": 494,
+  "t": 1462.25,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "d4dcd87a65af1f6b27d5930514aae26ec9d1aa815e46bbafb015c9ed9f2825c0",
+  "hash": "da1887852ab0427afb40fff8cc9c77ac19f3f4cb2a88de6da8180e8a50ac229c"
+ },
+ {
+  "seq": 495,
+  "t": 1462.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.062
+  },
+  "prev": "da1887852ab0427afb40fff8cc9c77ac19f3f4cb2a88de6da8180e8a50ac229c",
+  "hash": "b3980f3fea08b19920f2e2c34ffcb32a6ddaf7358526d2da69a1d64ec68581b8"
+ },
+ {
+  "seq": 496,
+  "t": 1465.3,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b3980f3fea08b19920f2e2c34ffcb32a6ddaf7358526d2da69a1d64ec68581b8",
+  "hash": "a07bc722bc711b7f439d6ba91773cba2a8771022861a1012aaeac816943050e8"
+ },
+ {
+  "seq": 497,
+  "t": 1465.3,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "a07bc722bc711b7f439d6ba91773cba2a8771022861a1012aaeac816943050e8",
+  "hash": "854f2e49d67543d00afdc70b8d0a9a764a0b5f458a9d41076968cb11dd9be097"
+ },
+ {
+  "seq": 498,
+  "t": 1465.575,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.064
+  },
+  "prev": "854f2e49d67543d00afdc70b8d0a9a764a0b5f458a9d41076968cb11dd9be097",
+  "hash": "effaf2e107ce73a7377982f85c7eed17200cd7e8d871afb18f49dc6df2273d06"
+ },
+ {
+  "seq": 499,
+  "t": 1468.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "effaf2e107ce73a7377982f85c7eed17200cd7e8d871afb18f49dc6df2273d06",
+  "hash": "21b7afb85391744d2bbb83632dfb70d052cde62e4dfa3122023dcfe4face0598"
+ },
+ {
+  "seq": 500,
+  "t": 1468.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "21b7afb85391744d2bbb83632dfb70d052cde62e4dfa3122023dcfe4face0598",
+  "hash": "3b4e2d94e48483cf631ad284e3be9216eebedfa31fa154e4ae00f99a4883f176"
+ },
+ {
+  "seq": 501,
+  "t": 1468.375,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.054
+  },
+  "prev": "3b4e2d94e48483cf631ad284e3be9216eebedfa31fa154e4ae00f99a4883f176",
+  "hash": "90b3b45460377ede51cff3467bcc5856114f2c0c91500db61663f076deb793e6"
+ },
+ {
+  "seq": 502,
+  "t": 1471.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "90b3b45460377ede51cff3467bcc5856114f2c0c91500db61663f076deb793e6",
+  "hash": "be74ae1ead2ac826d600044ccec93665637321f72c84357b14ab0ca1abcc09b0"
+ },
+ {
+  "seq": 503,
+  "t": 1471.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "be74ae1ead2ac826d600044ccec93665637321f72c84357b14ab0ca1abcc09b0",
+  "hash": "4777320f3cecf825334c211c3f80fa87d75cffea5581ec2569c12d4ce5fe87cb"
+ },
+ {
+  "seq": 504,
+  "t": 1471.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.059
+  },
+  "prev": "4777320f3cecf825334c211c3f80fa87d75cffea5581ec2569c12d4ce5fe87cb",
+  "hash": "6abb5b28106f4587c33d85162decd6a2ec0448589277d7e0e78e10a053c9fad3"
+ },
+ {
+  "seq": 505,
+  "t": 1474.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "6abb5b28106f4587c33d85162decd6a2ec0448589277d7e0e78e10a053c9fad3",
+  "hash": "1b8632756372da5c5bc3c07f69c326430e72290a53686c04f0cd28a257ebdfb4"
+ },
+ {
+  "seq": 506,
+  "t": 1474.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "1b8632756372da5c5bc3c07f69c326430e72290a53686c04f0cd28a257ebdfb4",
+  "hash": "3b4470a84128ebf250d998551a0e61b8d0787dc15b5fd564635d99db6fb64b25"
+ },
+ {
+  "seq": 507,
+  "t": 1474.775,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.058
+  },
+  "prev": "3b4470a84128ebf250d998551a0e61b8d0787dc15b5fd564635d99db6fb64b25",
+  "hash": "89e7b229ab0d6e447e048b4e444d14d95a027385372cf17836a2fe3a5f485a32"
+ },
+ {
+  "seq": 508,
+  "t": 1477.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "89e7b229ab0d6e447e048b4e444d14d95a027385372cf17836a2fe3a5f485a32",
+  "hash": "75fb556ddf5b836f9717a16f32433393c2d645e17245285ca9eb245c190e7537"
+ },
+ {
+  "seq": 509,
+  "t": 1477.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "75fb556ddf5b836f9717a16f32433393c2d645e17245285ca9eb245c190e7537",
+  "hash": "40e65f28a5f3922a599e74b2afe90140149bd44b48529d960691a9a7e8f92e07"
+ },
+ {
+  "seq": 510,
+  "t": 1477.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.063
+  },
+  "prev": "40e65f28a5f3922a599e74b2afe90140149bd44b48529d960691a9a7e8f92e07",
+  "hash": "9f48a1cb0eb9897b2f5929cc3259f31921a4d8dc5e0829c81645cbb4e8e04341"
+ },
+ {
+  "seq": 511,
+  "t": 1480.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "9f48a1cb0eb9897b2f5929cc3259f31921a4d8dc5e0829c81645cbb4e8e04341",
+  "hash": "f9b14e8c613f684d429dcc5ebce7b6591b535ff5564780ae89605dfe162dd4a1"
+ },
+ {
+  "seq": 512,
+  "t": 1480.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "f9b14e8c613f684d429dcc5ebce7b6591b535ff5564780ae89605dfe162dd4a1",
+  "hash": "e8c028177f717d089fb7850d39cb089ba09a544608b373ec0fb4bbaea05bfd24"
+ },
+ {
+  "seq": 513,
+  "t": 1480.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": 0.019
+  },
+  "prev": "e8c028177f717d089fb7850d39cb089ba09a544608b373ec0fb4bbaea05bfd24",
+  "hash": "a2713e5b229bfc79db90a1d6c6057ea91d57f8d3b97810b6c1f493eebe8999bb"
+ },
+ {
+  "seq": 514,
+  "t": 1489.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a2713e5b229bfc79db90a1d6c6057ea91d57f8d3b97810b6c1f493eebe8999bb",
+  "hash": "06ad222f1f0d7f5212789b8a9433c73e08dbc3293c2c15ff30f5749c28f6eede"
+ },
+ {
+  "seq": 515,
+  "t": 1489.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "06ad222f1f0d7f5212789b8a9433c73e08dbc3293c2c15ff30f5749c28f6eede",
+  "hash": "7fad48c1b9356707a292b5c48c0ceb9ee6a8ecc1916f66d1e77b5b2b647506b0"
+ },
+ {
+  "seq": 516,
+  "t": 1506.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_R2",
+   "v": -2.32
+  },
+  "prev": "7fad48c1b9356707a292b5c48c0ceb9ee6a8ecc1916f66d1e77b5b2b647506b0",
+  "hash": "4deda9b17fd39ab80fff38557f7e9e1fc79995bf6bdb015c903739bc8f5d6586"
+ },
+ {
+  "seq": 517,
+  "t": 1509.9,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "4deda9b17fd39ab80fff38557f7e9e1fc79995bf6bdb015c903739bc8f5d6586",
+  "hash": "e8e1a4ae78d18ae6a2936f7c2347891544e068b06862e0f36db4fb85c6a0e9d1"
+ },
+ {
+  "seq": 518,
+  "t": 1510.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_R2",
+   "v": -0.64
+  },
+  "prev": "e8e1a4ae78d18ae6a2936f7c2347891544e068b06862e0f36db4fb85c6a0e9d1",
+  "hash": "2159dd7d95e03c1ea75e290e45e70f9d3cb5491d35fad43f23f90a35200f32e0"
+ },
+ {
+  "seq": 519,
+  "t": 1511.05,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "2159dd7d95e03c1ea75e290e45e70f9d3cb5491d35fad43f23f90a35200f32e0",
+  "hash": "329ed27ed8e1dee5319ce92b012fca9a2acdb4e25e864995cca9e37819ec0972"
+ },
+ {
+  "seq": 520,
+  "t": 1511.6,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_R1",
+   "v": -0.286
+  },
+  "prev": "329ed27ed8e1dee5319ce92b012fca9a2acdb4e25e864995cca9e37819ec0972",
+  "hash": "be7014b4592f39ee2ab8424d3e124ae842473a5b48f17858c359ffc74977aa68"
+ },
+ {
+  "seq": 521,
+  "t": 1514.1,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "be7014b4592f39ee2ab8424d3e124ae842473a5b48f17858c359ffc74977aa68",
+  "hash": "b61a595aa42811f9b831d67155facdafe32e3dff5a2c9bd1cd11b579cf2d3cc3"
+ },
+ {
+  "seq": 522,
+  "t": 1514.1,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "b61a595aa42811f9b831d67155facdafe32e3dff5a2c9bd1cd11b579cf2d3cc3",
+  "hash": "9a02e150203cf5d15446ebcf089ef534e1eafc18ef0f85c06a847421eb736717"
+ },
+ {
+  "seq": 523,
+  "t": 1514.425,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.071
+  },
+  "prev": "9a02e150203cf5d15446ebcf089ef534e1eafc18ef0f85c06a847421eb736717",
+  "hash": "e72fa5b1f08b34b5614798831890783e1d4bf79159bb2e6f19ecf9725133d45d"
+ },
+ {
+  "seq": 524,
+  "t": 1517.15,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "e72fa5b1f08b34b5614798831890783e1d4bf79159bb2e6f19ecf9725133d45d",
+  "hash": "05e6eddbc717b0ba61bcb239c1c39b7f24c9edb4c5d1c7e19a44a80a37197977"
+ },
+ {
+  "seq": 525,
+  "t": 1517.15,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "05e6eddbc717b0ba61bcb239c1c39b7f24c9edb4c5d1c7e19a44a80a37197977",
+  "hash": "678a57894b2619be559ea31d6a5f962be211ebd16c9bf33fab27695da44531f0"
+ },
+ {
+  "seq": 526,
+  "t": 1517.475,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.073
+  },
+  "prev": "678a57894b2619be559ea31d6a5f962be211ebd16c9bf33fab27695da44531f0",
+  "hash": "3ed96b3b09e305eb393b760fb041e0922287d4433d0507efc4772a95adfafed6"
+ },
+ {
+  "seq": 527,
+  "t": 1520.2,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "3ed96b3b09e305eb393b760fb041e0922287d4433d0507efc4772a95adfafed6",
+  "hash": "a9088aaac1b30973d9b546566d7818a87445fb0fcc6f264bfc57444d697da969"
+ },
+ {
+  "seq": 528,
+  "t": 1520.2,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "a9088aaac1b30973d9b546566d7818a87445fb0fcc6f264bfc57444d697da969",
+  "hash": "62d078fd293edfa2f2e5e08fe1ba1ee84a79f6acb767146fe3e220520b927dff"
+ },
+ {
+  "seq": 529,
+  "t": 1520.525,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.108
+  },
+  "prev": "62d078fd293edfa2f2e5e08fe1ba1ee84a79f6acb767146fe3e220520b927dff",
+  "hash": "86edd574bd8a90f13b178df32b00d4b248b3375d3a6e207a9de28c7d58c7c5d8"
+ },
+ {
+  "seq": 530,
+  "t": 1523.25,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "86edd574bd8a90f13b178df32b00d4b248b3375d3a6e207a9de28c7d58c7c5d8",
+  "hash": "de873e13fa9f1814dc3553b9c4012c0a1105ed548c632c462712a11cc2348f18"
+ },
+ {
+  "seq": 531,
+  "t": 1523.25,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "de873e13fa9f1814dc3553b9c4012c0a1105ed548c632c462712a11cc2348f18",
+  "hash": "1a6ecb78170d5c731e376b99c1d0cfe73a68e80d45658f237b9a2a822123a081"
+ },
+ {
+  "seq": 532,
+  "t": 1523.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.067
+  },
+  "prev": "1a6ecb78170d5c731e376b99c1d0cfe73a68e80d45658f237b9a2a822123a081",
+  "hash": "57f44934405c063cbab35d015674737e7b082038b15110ebf2ae706598604dc6"
+ },
+ {
+  "seq": 533,
+  "t": 1526.3,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "57f44934405c063cbab35d015674737e7b082038b15110ebf2ae706598604dc6",
+  "hash": "adf15567e6fbc692d44317e71a7289bf031b1ead75fb34933d76694a33de8927"
+ },
+ {
+  "seq": 534,
+  "t": 1526.3,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "adf15567e6fbc692d44317e71a7289bf031b1ead75fb34933d76694a33de8927",
+  "hash": "9eb111c69c5fb6704a9c80745dfa7d458e060cfb93a7126d04349cf74b1b93f0"
+ },
+ {
+  "seq": 535,
+  "t": 1526.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.079
+  },
+  "prev": "9eb111c69c5fb6704a9c80745dfa7d458e060cfb93a7126d04349cf74b1b93f0",
+  "hash": "93fa1ea8429fd10ef63c94a7b4cb418eae3ca4acbf007e650a911751c6f32596"
+ },
+ {
+  "seq": 536,
+  "t": 1529.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "93fa1ea8429fd10ef63c94a7b4cb418eae3ca4acbf007e650a911751c6f32596",
+  "hash": "da25340dd106475971eb3acf3172ade3ab94969e1129a03eadd46ad31e33ab6b"
+ },
+ {
+  "seq": 537,
+  "t": 1529.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "da25340dd106475971eb3acf3172ade3ab94969e1129a03eadd46ad31e33ab6b",
+  "hash": "9ffe18316864ff47f11015083b676d94b14bb8089263b5eec6e65c65be8d4b13"
+ },
+ {
+  "seq": 538,
+  "t": 1529.625,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.066
+  },
+  "prev": "9ffe18316864ff47f11015083b676d94b14bb8089263b5eec6e65c65be8d4b13",
+  "hash": "a24f628b135b73a21d16a02df66bc78c95a46a9fdc321bc7623023cc9395b9c9"
+ },
+ {
+  "seq": 539,
+  "t": 1532.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "a24f628b135b73a21d16a02df66bc78c95a46a9fdc321bc7623023cc9395b9c9",
+  "hash": "ba676b95588ef2c1b9a9d043e3681a1ff4fe427dce56441c0409dc3b5bd337f2"
+ },
+ {
+  "seq": 540,
+  "t": 1532.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ba676b95588ef2c1b9a9d043e3681a1ff4fe427dce56441c0409dc3b5bd337f2",
+  "hash": "7ee90a0be444712380f6561a64b0588ea53cb23fbb25a8af0e784a453090e0c5"
+ },
+ {
+  "seq": 541,
+  "t": 1532.7,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.055
+  },
+  "prev": "7ee90a0be444712380f6561a64b0588ea53cb23fbb25a8af0e784a453090e0c5",
+  "hash": "5490c425e28ca4cfed56ab8e6d6d62c2e31e913f51cd3110dcfd26a8adbf9c3b"
+ },
+ {
+  "seq": 542,
+  "t": 1535.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "5490c425e28ca4cfed56ab8e6d6d62c2e31e913f51cd3110dcfd26a8adbf9c3b",
+  "hash": "58e1358b6d3ab0efd75d65ce4dd3185c4abd2665f5a02fb4c396c706ca2d74c1"
+ },
+ {
+  "seq": 543,
+  "t": 1535.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "58e1358b6d3ab0efd75d65ce4dd3185c4abd2665f5a02fb4c396c706ca2d74c1",
+  "hash": "0315ee5ffdb70d8b03b804b4048d7c2f6dad9526647b34656eafa2ef152e9a5c"
+ },
+ {
+  "seq": 544,
+  "t": 1535.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.053
+  },
+  "prev": "0315ee5ffdb70d8b03b804b4048d7c2f6dad9526647b34656eafa2ef152e9a5c",
+  "hash": "2bffc208875b9df00cf195a50041dddb795294dbb0d0e5c03cb6233b29b3352e"
+ },
+ {
+  "seq": 545,
+  "t": 1538.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "2bffc208875b9df00cf195a50041dddb795294dbb0d0e5c03cb6233b29b3352e",
+  "hash": "fa5a97dd91e67fbb6f3d08aa6e84b351d46d2d77fec59c20b406c4f362d305d2"
+ },
+ {
+  "seq": 546,
+  "t": 1538.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "fa5a97dd91e67fbb6f3d08aa6e84b351d46d2d77fec59c20b406c4f362d305d2",
+  "hash": "518d1b2d773d0ebc73a16dfdbb36cdd5e7502a331fcf84106766ce73b43a21c9"
+ },
+ {
+  "seq": 547,
+  "t": 1538.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.059
+  },
+  "prev": "518d1b2d773d0ebc73a16dfdbb36cdd5e7502a331fcf84106766ce73b43a21c9",
+  "hash": "b8454c0541d96639c651594be13df8d89b0fbe92f6f7c884e5cbd65957cf6527"
+ },
+ {
+  "seq": 548,
+  "t": 1541.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b8454c0541d96639c651594be13df8d89b0fbe92f6f7c884e5cbd65957cf6527",
+  "hash": "f3520f8f542bf6ade575395ed6e0e28f40b69b055af273c7289031036f3b6533"
+ },
+ {
+  "seq": 549,
+  "t": 1541.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "f3520f8f542bf6ade575395ed6e0e28f40b69b055af273c7289031036f3b6533",
+  "hash": "83b521e3123b8e873e049bedc6dad8cbf144e0fa2dba54194926036a015de6c9"
+ },
+ {
+  "seq": 550,
+  "t": 1541.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.088
+  },
+  "prev": "83b521e3123b8e873e049bedc6dad8cbf144e0fa2dba54194926036a015de6c9",
+  "hash": "35a5a764886c1c84533ab52215d4d49dbdd1255aa1b18acfb792ba8c5075ed0e"
+ },
+ {
+  "seq": 551,
+  "t": 1544.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "35a5a764886c1c84533ab52215d4d49dbdd1255aa1b18acfb792ba8c5075ed0e",
+  "hash": "badc60905d49ed09db6f0ef333459f1cc65bdb129ccae3e397971f5ceee68213"
+ },
+ {
+  "seq": 552,
+  "t": 1544.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "badc60905d49ed09db6f0ef333459f1cc65bdb129ccae3e397971f5ceee68213",
+  "hash": "99f0da23d43cb9990d42908e73cb337df111d48cc6a1afdb7d689c0f585b7bb8"
+ },
+ {
+  "seq": 553,
+  "t": 1544.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": 0.003
+  },
+  "prev": "99f0da23d43cb9990d42908e73cb337df111d48cc6a1afdb7d689c0f585b7bb8",
+  "hash": "2e81df08b6492fc205040bbd6376bf4c1ea62f13589e67dc0528f1277927d264"
+ },
+ {
+  "seq": 554,
+  "t": 1549.85,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "2e81df08b6492fc205040bbd6376bf4c1ea62f13589e67dc0528f1277927d264",
+  "hash": "5e2e626cbd3359283506d3410a1e9e47fc0279a82c1399dda699182bc23bcf43"
+ },
+ {
+  "seq": 555,
+  "t": 1549.85,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "5e2e626cbd3359283506d3410a1e9e47fc0279a82c1399dda699182bc23bcf43",
+  "hash": "2a0379284daeb64358fc33707586e5842f7bbb7f6d3e5e26a51b3c7699946297"
+ },
+ {
+  "seq": 556,
+  "t": 1564.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_R1",
+   "v": -2.17
+  },
+  "prev": "2a0379284daeb64358fc33707586e5842f7bbb7f6d3e5e26a51b3c7699946297",
+  "hash": "c1e6ce08c094747c79a402e3b1e9cc3dd56e318830e2eb0230fc9202ce30baa2"
+ },
+ {
+  "seq": 557,
+  "t": 1567.75,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "c1e6ce08c094747c79a402e3b1e9cc3dd56e318830e2eb0230fc9202ce30baa2",
+  "hash": "3ee332880542f3fccc0c351e5494cda055a8b0d9741d0bfbe1d16f7098664e2a"
+ },
+ {
+  "seq": 558,
+  "t": 1568.45,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_R1",
+   "v": -0.679
+  },
+  "prev": "3ee332880542f3fccc0c351e5494cda055a8b0d9741d0bfbe1d16f7098664e2a",
+  "hash": "9870d9d378ea06e77f4fb812828109373d6263d48b76819af7c79ea2ea0b3736"
+ },
+ {
+  "seq": 559,
+  "t": 1571.7,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9870d9d378ea06e77f4fb812828109373d6263d48b76819af7c79ea2ea0b3736",
+  "hash": "cff868eaf7f0d14872ff0e3baa120ef330a478562ad864ba6a0653651092699a"
+ },
+ {
+  "seq": 560,
+  "t": 1572.35,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_R1",
+   "v": -0.636
+  },
+  "prev": "cff868eaf7f0d14872ff0e3baa120ef330a478562ad864ba6a0653651092699a",
+  "hash": "9f014915c7ca55b2656140bce251603b9cc83f927dec7ac18c751a5395b823fc"
+ },
+ {
+  "seq": 561,
+  "t": 1574.3,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9f014915c7ca55b2656140bce251603b9cc83f927dec7ac18c751a5395b823fc",
+  "hash": "0f73b63ddcb4832d8c46a077c46e4769c54620e5da41e55e003b25faed06318f"
+ },
+ {
+  "seq": 562,
+  "t": 1574.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.283
+  },
+  "prev": "0f73b63ddcb4832d8c46a077c46e4769c54620e5da41e55e003b25faed06318f",
+  "hash": "94f895351220311f81f1fa182b1040b8eecbc504c98eb29c4b04681680b2fb05"
+ },
+ {
+  "seq": 563,
+  "t": 1577.35,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "94f895351220311f81f1fa182b1040b8eecbc504c98eb29c4b04681680b2fb05",
+  "hash": "cd6d5fcc07bac965692c572beff2721348b7a7607d2e0db5c5ae640e54a0335b"
+ },
+ {
+  "seq": 564,
+  "t": 1577.35,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cd6d5fcc07bac965692c572beff2721348b7a7607d2e0db5c5ae640e54a0335b",
+  "hash": "50a75d483115aeafbbe669f86bcdf7051da63144f70ac6c43095592b1cbf92f0"
+ },
+ {
+  "seq": 565,
+  "t": 1577.65,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.088
+  },
+  "prev": "50a75d483115aeafbbe669f86bcdf7051da63144f70ac6c43095592b1cbf92f0",
+  "hash": "b26fa0a6d429077608fc6de8d670e101fb8cbe4e6239b2e99299a2dcf1e606ce"
+ },
+ {
+  "seq": 566,
+  "t": 1580.4,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b26fa0a6d429077608fc6de8d670e101fb8cbe4e6239b2e99299a2dcf1e606ce",
+  "hash": "7aa06fe21411147b640855c4007f1dff35a820f58ecb2fc40aebf04a9049f4f0"
+ },
+ {
+  "seq": 567,
+  "t": 1580.4,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "7aa06fe21411147b640855c4007f1dff35a820f58ecb2fc40aebf04a9049f4f0",
+  "hash": "768019213e0e02870efda6262532670fabc025cf582ac2d9ce28a50ae17f9f92"
+ },
+ {
+  "seq": 568,
+  "t": 1580.725,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.077
+  },
+  "prev": "768019213e0e02870efda6262532670fabc025cf582ac2d9ce28a50ae17f9f92",
+  "hash": "b222ff5c9051f1ec720ff35f4eae81172b6f1c90d6b750bb7f750f3b11c473b6"
+ },
+ {
+  "seq": 569,
+  "t": 1583.45,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b222ff5c9051f1ec720ff35f4eae81172b6f1c90d6b750bb7f750f3b11c473b6",
+  "hash": "6f4aac00d3b5ae5dfc878d016914b4c8ee5d3bb79b05e907a4452aaf32fff6b7"
+ },
+ {
+  "seq": 570,
+  "t": 1583.45,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "6f4aac00d3b5ae5dfc878d016914b4c8ee5d3bb79b05e907a4452aaf32fff6b7",
+  "hash": "d13ac05446b686a7c35bcfa0dc93752928f09eb64c6196f0584999c05037475d"
+ },
+ {
+  "seq": 571,
+  "t": 1583.8,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.072
+  },
+  "prev": "d13ac05446b686a7c35bcfa0dc93752928f09eb64c6196f0584999c05037475d",
+  "hash": "d15ba989fe60135f0631a382f9265db5b3c3426fffa7bf7e7ef588c2027e2780"
+ },
+ {
+  "seq": 572,
+  "t": 1586.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "d15ba989fe60135f0631a382f9265db5b3c3426fffa7bf7e7ef588c2027e2780",
+  "hash": "ef38b2c1194a28dba878b71d4eeb2b619ba629d0f6b6a39c65ce29c6b2f3f57c"
+ },
+ {
+  "seq": 573,
+  "t": 1586.5,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ef38b2c1194a28dba878b71d4eeb2b619ba629d0f6b6a39c65ce29c6b2f3f57c",
+  "hash": "583042d35333b6ae6d405b69fe33a4b2f8bf7c76b6cd0493a6d1fa4370ac938f"
+ },
+ {
+  "seq": 574,
+  "t": 1586.775,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.072
+  },
+  "prev": "583042d35333b6ae6d405b69fe33a4b2f8bf7c76b6cd0493a6d1fa4370ac938f",
+  "hash": "d1c09e767732ddd6b27be6b1401dedb3b333cc192c488c8c3cf30cf78e738ec1"
+ },
+ {
+  "seq": 575,
+  "t": 1589.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "d1c09e767732ddd6b27be6b1401dedb3b333cc192c488c8c3cf30cf78e738ec1",
+  "hash": "1acdc8f49bc389d49a37eec57c8076613dccddf829a252cbf440c2dba56a43a7"
+ },
+ {
+  "seq": 576,
+  "t": 1589.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "1acdc8f49bc389d49a37eec57c8076613dccddf829a252cbf440c2dba56a43a7",
+  "hash": "3d130850940cb4f0eb32396de5f2f3409551bed92b2585a53f3ce5ff4016f7a3"
+ },
+ {
+  "seq": 577,
+  "t": 1589.925,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.097
+  },
+  "prev": "3d130850940cb4f0eb32396de5f2f3409551bed92b2585a53f3ce5ff4016f7a3",
+  "hash": "b341788b3ed23db903d584017df1362e933729d5a202a72937ce0ac18107d0b4"
+ },
+ {
+  "seq": 578,
+  "t": 1592.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b341788b3ed23db903d584017df1362e933729d5a202a72937ce0ac18107d0b4",
+  "hash": "acd4c54b0cc3f18aa7c4b4dc8cc757a83e9f10ad56f0b78fc1957d1c900e583b"
+ },
+ {
+  "seq": 579,
+  "t": 1592.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "acd4c54b0cc3f18aa7c4b4dc8cc757a83e9f10ad56f0b78fc1957d1c900e583b",
+  "hash": "2f29edb1b3eddc955e1e2b4bb945b12acdf3e0b5c529ccb3b4c482e9f82c2f73"
+ },
+ {
+  "seq": 580,
+  "t": 1592.875,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.078
+  },
+  "prev": "2f29edb1b3eddc955e1e2b4bb945b12acdf3e0b5c529ccb3b4c482e9f82c2f73",
+  "hash": "8373ecb077cf70e15321c891a5735807b0f82015e275af16eb15495406937d89"
+ },
+ {
+  "seq": 581,
+  "t": 1595.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "8373ecb077cf70e15321c891a5735807b0f82015e275af16eb15495406937d89",
+  "hash": "ba3719aa1a2c0955109cd67dda01b21b2549b36e505c20befc85f684d1260d4d"
+ },
+ {
+  "seq": 582,
+  "t": 1595.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ba3719aa1a2c0955109cd67dda01b21b2549b36e505c20befc85f684d1260d4d",
+  "hash": "727335f4a354eff9ff88e6b3a20f42f2cfbd0323f56f63e8cddf041fa4c93540"
+ },
+ {
+  "seq": 583,
+  "t": 1595.95,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.076
+  },
+  "prev": "727335f4a354eff9ff88e6b3a20f42f2cfbd0323f56f63e8cddf041fa4c93540",
+  "hash": "705c6d7b7476d11b72b7933e58a604c7f29c876dd3976f57a5ccb2ee4ecfbda1"
+ },
+ {
+  "seq": 584,
+  "t": 1598.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "705c6d7b7476d11b72b7933e58a604c7f29c876dd3976f57a5ccb2ee4ecfbda1",
+  "hash": "dd50b0624f03bd7b234f8491d0900bae813f00da216dbdd9a6f5e29dc19f9e6b"
+ },
+ {
+  "seq": 585,
+  "t": 1598.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "dd50b0624f03bd7b234f8491d0900bae813f00da216dbdd9a6f5e29dc19f9e6b",
+  "hash": "fa53ccd38371d8e66b5ed873afc637f6218c4a0eb52c4f6583cd72c1a11bfca2"
+ },
+ {
+  "seq": 586,
+  "t": 1599.0,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.059
+  },
+  "prev": "fa53ccd38371d8e66b5ed873afc637f6218c4a0eb52c4f6583cd72c1a11bfca2",
+  "hash": "b43e9e405f421432eed74417e1f9bc7ef58c0cc9085bb85c4dc90b625cf39d1b"
+ },
+ {
+  "seq": 587,
+  "t": 1601.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "b43e9e405f421432eed74417e1f9bc7ef58c0cc9085bb85c4dc90b625cf39d1b",
+  "hash": "7a81fa756c0e377e6f7e695d8a2f3e3618fb09ee6e61ce2ca99344858d6444d8"
+ },
+ {
+  "seq": 588,
+  "t": 1601.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "7a81fa756c0e377e6f7e695d8a2f3e3618fb09ee6e61ce2ca99344858d6444d8",
+  "hash": "a9a090b95680bf982b0168fc0044035c1f5d61867ee6073eb7bdbaeee91afde9"
+ },
+ {
+  "seq": 589,
+  "t": 1602.025,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.054
+  },
+  "prev": "a9a090b95680bf982b0168fc0044035c1f5d61867ee6073eb7bdbaeee91afde9",
+  "hash": "50373217c0f13ceeab709dbd6b6720cb79fbaf5233cb6357310142d1cbba47ed"
+ },
+ {
+  "seq": 590,
+  "t": 1604.8,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "50373217c0f13ceeab709dbd6b6720cb79fbaf5233cb6357310142d1cbba47ed",
+  "hash": "2c877e47f6c8db5250361971842797f8fae923167f46a783f3b1b70d20d124c9"
+ },
+ {
+  "seq": 591,
+  "t": 1604.8,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "2c877e47f6c8db5250361971842797f8fae923167f46a783f3b1b70d20d124c9",
+  "hash": "77872fde260e2474fc588afa8275af4121433fe44f621dcd4f295201467e85c6"
+ },
+ {
+  "seq": 592,
+  "t": 1605.075,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.052
+  },
+  "prev": "77872fde260e2474fc588afa8275af4121433fe44f621dcd4f295201467e85c6",
+  "hash": "aa816c5e7618f4a41e4507e5ddf404c652039d48089170dcff2541a5cfd3cbac"
+ },
+ {
+  "seq": 593,
+  "t": 1607.85,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "aa816c5e7618f4a41e4507e5ddf404c652039d48089170dcff2541a5cfd3cbac",
+  "hash": "e2e1691432ad03fbdcdab22aa8089fb7ed946341a3d9f2eaaf0e970bd0840de8"
+ },
+ {
+  "seq": 594,
+  "t": 1607.85,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "e2e1691432ad03fbdcdab22aa8089fb7ed946341a3d9f2eaaf0e970bd0840de8",
+  "hash": "803b0a7bc0018e4102267910f837b6fb1f6d8081d8f6dc25790068bf2ee71c4e"
+ },
+ {
+  "seq": 595,
+  "t": 1607.9,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": 0.026
+  },
+  "prev": "803b0a7bc0018e4102267910f837b6fb1f6d8081d8f6dc25790068bf2ee71c4e",
+  "hash": "7c6fac0c39256d55b9506792bf4a9666681624f3c22ddb48971c00c1aef24905"
+ },
+ {
+  "seq": 596,
+  "t": 1622.05,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "7c6fac0c39256d55b9506792bf4a9666681624f3c22ddb48971c00c1aef24905",
+  "hash": "e7b76d2df566b9d5ccabe5277d6ac17b8c1588af0e98619f62df1d9200922a08"
+ },
+ {
+  "seq": 597,
+  "t": 1622.05,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "e7b76d2df566b9d5ccabe5277d6ac17b8c1588af0e98619f62df1d9200922a08",
+  "hash": "093b3420a315945f20420cfcb9480e82dc6164375e3cbb4febe1ab2aa940b5ac"
+ },
+ {
+  "seq": 598,
+  "t": 1636.5,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_R1",
+   "v": -2.121
+  },
+  "prev": "093b3420a315945f20420cfcb9480e82dc6164375e3cbb4febe1ab2aa940b5ac",
+  "hash": "be5f38e01c0f2b96511a2ab7f2bc7b1c8d1bcf9ab8e2dbc7439abd0bb2676b02"
+ },
+ {
+  "seq": 599,
+  "t": 1639.9,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "be5f38e01c0f2b96511a2ab7f2bc7b1c8d1bcf9ab8e2dbc7439abd0bb2676b02",
+  "hash": "95b12d0065f5679dd5c40edd278b9e497c827abce69c207dd72f6c44bdd2204d"
+ },
+ {
+  "seq": 600,
+  "t": 1640.55,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_R1",
+   "v": -0.594
+  },
+  "prev": "95b12d0065f5679dd5c40edd278b9e497c827abce69c207dd72f6c44bdd2204d",
+  "hash": "c7d5c67d1548843aae46a2a1e11b2b6697fb9f92e51417a444840e5a51bb6732"
+ },
+ {
+  "seq": 601,
+  "t": 1643.8,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "c7d5c67d1548843aae46a2a1e11b2b6697fb9f92e51417a444840e5a51bb6732",
+  "hash": "7a2b32301a124c0df61610864a2e8801f7335d112ba269618c54d3d2906ffd88"
+ },
+ {
+  "seq": 602,
+  "t": 1644.45,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_R1",
+   "v": -0.61
+  },
+  "prev": "7a2b32301a124c0df61610864a2e8801f7335d112ba269618c54d3d2906ffd88",
+  "hash": "9387bd82da6ce03fd7b0b28d63f50c6e8e67c34850ea5fda63bff1fc6d1c8bca"
+ },
+ {
+  "seq": 603,
+  "t": 1647.75,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "9387bd82da6ce03fd7b0b28d63f50c6e8e67c34850ea5fda63bff1fc6d1c8bca",
+  "hash": "2c58e676d686a2f247b83b8ccb22e52bf72fc10e83d9cb2c2fb501081a7cce75"
+ },
+ {
+  "seq": 604,
+  "t": 1648.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_R1",
+   "v": -0.343
+  },
+  "prev": "2c58e676d686a2f247b83b8ccb22e52bf72fc10e83d9cb2c2fb501081a7cce75",
+  "hash": "c32fda6f0c8529e486924ea7c8640b07b3d544808f78b8dff249d9a2ae9e33a4"
+ },
+ {
+  "seq": 605,
+  "t": 1651.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "c32fda6f0c8529e486924ea7c8640b07b3d544808f78b8dff249d9a2ae9e33a4",
+  "hash": "046f4b9cf14714fa009dbebd6707b16094ea4710d7eaf73f60a674db3cb84c1e"
+ },
+ {
+  "seq": 606,
+  "t": 1651.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "046f4b9cf14714fa009dbebd6707b16094ea4710d7eaf73f60a674db3cb84c1e",
+  "hash": "5e37671bd3c7e29ef64b54ffda38f3c9128ee1e6cdfe3de5e5788e269a07d832"
+ },
+ {
+  "seq": 607,
+  "t": 1666.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_R1",
+   "v": -2.166
+  },
+  "prev": "5e37671bd3c7e29ef64b54ffda38f3c9128ee1e6cdfe3de5e5788e269a07d832",
+  "hash": "d28db4888190677124e94d0e14f11bdaddcb24be1c1101f271ae929a5fcbee43"
+ },
+ {
+  "seq": 608,
+  "t": 1669.675,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "d28db4888190677124e94d0e14f11bdaddcb24be1c1101f271ae929a5fcbee43",
+  "hash": "c40e188a269500f02fcc37e02368177714006f720ef67c5855aa2b6d435fc5b6"
+ },
+ {
+  "seq": 609,
+  "t": 1670.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_1.5_R1",
+   "v": -0.582
+  },
+  "prev": "c40e188a269500f02fcc37e02368177714006f720ef67c5855aa2b6d435fc5b6",
+  "hash": "578bff8f2d9e1a14ebd9ad653f42e2291f15d449129454d01d2ba6dc101fa85e"
+ },
+ {
+  "seq": 610,
+  "t": 1673.55,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "578bff8f2d9e1a14ebd9ad653f42e2291f15d449129454d01d2ba6dc101fa85e",
+  "hash": "a1572570b3ac1e291145f0eb35f371fa20a2ebfb1740c2fb2cc89a13925c3d71"
+ },
+ {
+  "seq": 611,
+  "t": 1675.45,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_0.5_S",
+   "v": -0.434
+  },
+  "prev": "a1572570b3ac1e291145f0eb35f371fa20a2ebfb1740c2fb2cc89a13925c3d71",
+  "hash": "596e5dc593e1cb80557897f8636843ec384343923cafbf9589acdf392de00005"
+ },
+ {
+  "seq": 612,
+  "t": 1675.5,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "596e5dc593e1cb80557897f8636843ec384343923cafbf9589acdf392de00005",
+  "hash": "0159f95f53be3aee9927dd12248c4fe15418a7622206af6679fcaa8d380ae12a"
+ },
+ {
+  "seq": 613,
+  "t": 1678.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "0159f95f53be3aee9927dd12248c4fe15418a7622206af6679fcaa8d380ae12a",
+  "hash": "d81da2ebd8097d1e70c54672a627d06c439af49f59be163f0c74e9c8e1d7cf33"
+ },
+ {
+  "seq": 614,
+  "t": 1678.55,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "d81da2ebd8097d1e70c54672a627d06c439af49f59be163f0c74e9c8e1d7cf33",
+  "hash": "d2368f319494ce73b68117b21f932662e0b6e2152f351e507c5dc88a06097420"
+ },
+ {
+  "seq": 615,
+  "t": 1678.9,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.091
+  },
+  "prev": "d2368f319494ce73b68117b21f932662e0b6e2152f351e507c5dc88a06097420",
+  "hash": "3b03d86115b682717e2ec946f4e8362d0c86f1722e999cb18683acd313b478c4"
+ },
+ {
+  "seq": 616,
+  "t": 1681.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "3b03d86115b682717e2ec946f4e8362d0c86f1722e999cb18683acd313b478c4",
+  "hash": "b8b81dff78e71df864531b2574d026f738fddc3515e164ed6640103efe58a781"
+ },
+ {
+  "seq": 617,
+  "t": 1681.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "b8b81dff78e71df864531b2574d026f738fddc3515e164ed6640103efe58a781",
+  "hash": "1467493052ec3016b45d1b36090c1e7e3c3dc897c7f9f74de937bd5e79995b65"
+ },
+ {
+  "seq": 618,
+  "t": 1681.85,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.068
+  },
+  "prev": "1467493052ec3016b45d1b36090c1e7e3c3dc897c7f9f74de937bd5e79995b65",
+  "hash": "987f429616f47462d373e9b502fc025b4bf016d18b4e8157fe8756ff96b6a2e6"
+ },
+ {
+  "seq": 619,
+  "t": 1684.65,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "987f429616f47462d373e9b502fc025b4bf016d18b4e8157fe8756ff96b6a2e6",
+  "hash": "782e1402f79b0977ef39a4391c48d2c803c572f0523f103b73d1f19e8aa0e072"
+ },
+ {
+  "seq": 620,
+  "t": 1684.65,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "782e1402f79b0977ef39a4391c48d2c803c572f0523f103b73d1f19e8aa0e072",
+  "hash": "520af97a2d7fec0dd50a42cb886f82f22b21a9eddd5a556e5733ee201a380e28"
+ },
+ {
+  "seq": 621,
+  "t": 1684.925,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.078
+  },
+  "prev": "520af97a2d7fec0dd50a42cb886f82f22b21a9eddd5a556e5733ee201a380e28",
+  "hash": "9b6ffb7c03cabf180f918ea279be437534eeafeaf22e2e2ab5a494c39c755063"
+ },
+ {
+  "seq": 622,
+  "t": 1687.7,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "9b6ffb7c03cabf180f918ea279be437534eeafeaf22e2e2ab5a494c39c755063",
+  "hash": "095737b46c79cb7c263b876ee10e58d2f434549c7c52ffae06532fb4e779da10"
+ },
+ {
+  "seq": 623,
+  "t": 1687.7,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "095737b46c79cb7c263b876ee10e58d2f434549c7c52ffae06532fb4e779da10",
+  "hash": "a21317f8751f27f17e62cc377b4f55aae36c3240829e8956876b2daa74d00636"
+ },
+ {
+  "seq": 624,
+  "t": 1688.025,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.082
+  },
+  "prev": "a21317f8751f27f17e62cc377b4f55aae36c3240829e8956876b2daa74d00636",
+  "hash": "7f2aee63feaba7369522ccae0bfab50fec15a133a4795b9fa7c1002bbc82a081"
+ },
+ {
+  "seq": 625,
+  "t": 1690.75,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "7f2aee63feaba7369522ccae0bfab50fec15a133a4795b9fa7c1002bbc82a081",
+  "hash": "cd6915fd1cb7c944a022318f1238fcd7b24cdb462f97cc1d3338b53d895b9c1d"
+ },
+ {
+  "seq": 626,
+  "t": 1690.75,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "cd6915fd1cb7c944a022318f1238fcd7b24cdb462f97cc1d3338b53d895b9c1d",
+  "hash": "f1752d6526c139002bc5cbb4790ec5f9c30e374530e25a7de98d125a095a483b"
+ },
+ {
+  "seq": 627,
+  "t": 1691.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.065
+  },
+  "prev": "f1752d6526c139002bc5cbb4790ec5f9c30e374530e25a7de98d125a095a483b",
+  "hash": "e81a4768516af066026b210f774159731d51f1cf7f1ba9d4558a5236673767ee"
+ },
+ {
+  "seq": 628,
+  "t": 1693.8,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "e81a4768516af066026b210f774159731d51f1cf7f1ba9d4558a5236673767ee",
+  "hash": "336ad4943a84dc95363a56430b8b84274afcbfbd595420cd3aaaca2405376b4f"
+ },
+ {
+  "seq": 629,
+  "t": 1693.8,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "336ad4943a84dc95363a56430b8b84274afcbfbd595420cd3aaaca2405376b4f",
+  "hash": "938c980702637331a07d0842506e936f6ce4e06287238458ddd52ed7a18d4280"
+ },
+ {
+  "seq": 630,
+  "t": 1694.1,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.07
+  },
+  "prev": "938c980702637331a07d0842506e936f6ce4e06287238458ddd52ed7a18d4280",
+  "hash": "3eda90441248852258b572976ac162a7b9309030b9db4789a7932348b31d0560"
+ },
+ {
+  "seq": 631,
+  "t": 1696.85,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "3eda90441248852258b572976ac162a7b9309030b9db4789a7932348b31d0560",
+  "hash": "216180794cfc058b5ebd0c9a8babe4c84d638d680d95d1d90de6576d7224baf3"
+ },
+ {
+  "seq": 632,
+  "t": 1696.85,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "216180794cfc058b5ebd0c9a8babe4c84d638d680d95d1d90de6576d7224baf3",
+  "hash": "64e49fd3f7030464de24d78b84a9b4ddd3460853682ef2c02c14813407aab088"
+ },
+ {
+  "seq": 633,
+  "t": 1697.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.071
+  },
+  "prev": "64e49fd3f7030464de24d78b84a9b4ddd3460853682ef2c02c14813407aab088",
+  "hash": "8b4d609a32b896aebe0394c7116b58a6ea6460fd08c4c7223e01a95eb9cb3290"
+ },
+ {
+  "seq": 634,
+  "t": 1699.9,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "8b4d609a32b896aebe0394c7116b58a6ea6460fd08c4c7223e01a95eb9cb3290",
+  "hash": "7ce9dff0ce2775c713322c5982890f04c91dbe13de98528093f32efb6e246e34"
+ },
+ {
+  "seq": 635,
+  "t": 1699.9,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "7ce9dff0ce2775c713322c5982890f04c91dbe13de98528093f32efb6e246e34",
+  "hash": "5d7fd8f90dc8843949fcc395306eab173dbd45deda6aa67e9998c232f0a95ed3"
+ },
+ {
+  "seq": 636,
+  "t": 1700.275,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.112
+  },
+  "prev": "5d7fd8f90dc8843949fcc395306eab173dbd45deda6aa67e9998c232f0a95ed3",
+  "hash": "31ea559b3e1c8faaac1c3d48b1d1cf71ef2a3c687c537e1ca0f29591207c567d"
+ },
+ {
+  "seq": 637,
+  "t": 1702.95,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "31ea559b3e1c8faaac1c3d48b1d1cf71ef2a3c687c537e1ca0f29591207c567d",
+  "hash": "8210e5ca54ee297b694b9b7515c0852ded52e8484058a3dfe819e32253345e89"
+ },
+ {
+  "seq": 638,
+  "t": 1702.95,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "8210e5ca54ee297b694b9b7515c0852ded52e8484058a3dfe819e32253345e89",
+  "hash": "cb1be3e1ccec2b0a52b9ccea9a03b7b7e3dc28dd12980d6899a41d7960f5d9fb"
+ },
+ {
+  "seq": 639,
+  "t": 1703.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "recovery",
+   "v": -0.086
+  },
+  "prev": "cb1be3e1ccec2b0a52b9ccea9a03b7b7e3dc28dd12980d6899a41d7960f5d9fb",
+  "hash": "d6e61882a64c0c132186fbbac8d668cccc73f20ed38d91c6bc163f0acc5285d0"
+ },
+ {
+  "seq": 640,
+  "t": 1706.0,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "d6e61882a64c0c132186fbbac8d668cccc73f20ed38d91c6bc163f0acc5285d0",
+  "hash": "153f6b37989134cb283bd4e50ec6227d9cca4cdecd97e65c7016b9d9576d1833"
+ },
+ {
+  "seq": 641,
+  "t": 1706.0,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "153f6b37989134cb283bd4e50ec6227d9cca4cdecd97e65c7016b9d9576d1833",
+  "hash": "ac155070ce22c1660730f88d7f5e17f1295eafd06b2235d0b4eff70d24a59538"
+ },
+ {
+  "seq": 642,
+  "t": 1706.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "standstill",
+   "v": 0.003
+  },
+  "prev": "ac155070ce22c1660730f88d7f5e17f1295eafd06b2235d0b4eff70d24a59538",
+  "hash": "dd5ed8e82584beaf741d5d87340743a9160b49328820d8f5235e193de464881c"
+ },
+ {
+  "seq": 643,
+  "t": 1711.55,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "dd5ed8e82584beaf741d5d87340743a9160b49328820d8f5235e193de464881c",
+  "hash": "6c712b05ca15d87ea7c0c3dfb90b29a69877638a241e2bed5468157d7e1f97c0"
+ },
+ {
+  "seq": 644,
+  "t": 1714.6,
+  "kind": "recovery",
+  "data": {
+   "fields": "FIELD_REAR"
+  },
+  "prev": "6c712b05ca15d87ea7c0c3dfb90b29a69877638a241e2bed5468157d7e1f97c0",
+  "hash": "63478971985e4d8c629271e9020a0cf6b31591828802a07902931cf1a754e8b6"
+ },
+ {
+  "seq": 645,
+  "t": 1714.6,
+  "kind": "reset",
+  "data": {
+   "by": "supervisor",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "63478971985e4d8c629271e9020a0cf6b31591828802a07902931cf1a754e8b6",
+  "hash": "7dd66e835365f6bf2fa4d9c9213b5c143f4c4a8bd457ac3486a088b6c68c2f4a"
+ },
+ {
+  "seq": 646,
+  "t": 1728.9,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_REAR",
+   "field": "rev_2.5_R1",
+   "v": -2.067
+  },
+  "prev": "7dd66e835365f6bf2fa4d9c9213b5c143f4c4a8bd457ac3486a088b6c68c2f4a",
+  "hash": "ca412c5338166d3f29d8429785ed6a89a0f4c09e90cf96ee1a53975564ec4486"
+ },
+ {
+  "seq": 647,
+  "t": 1732.3,
+  "kind": "reset",
+  "data": {
+   "by": "auto",
+   "cleared": "FIELD_REAR"
+  },
+  "prev": "ca412c5338166d3f29d8429785ed6a89a0f4c09e90cf96ee1a53975564ec4486",
+  "hash": "a1de0caab35935e215e9bba0f684791e168aa45682f232754f1cdaca88d42a6b"
+ },
+ {
+  "seq": 648,
+  "t": 1737.05,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_SIDE",
+   "field": "front_side_reversing",
+   "v": -2.305
+  },
+  "prev": "a1de0caab35935e215e9bba0f684791e168aa45682f232754f1cdaca88d42a6b",
+  "hash": "eebdab96a41beaacfb8f04c077d3b260922356f9417fa9540c818453c3c5056c"
+ },
+ {
+  "seq": 649,
+  "t": 1738.3,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "FIELD_FRONT",
+   "field": "standstill",
+   "v": -0.022
+  },
+  "prev": "eebdab96a41beaacfb8f04c077d3b260922356f9417fa9540c818453c3c5056c",
+  "hash": "368d8f00322931db0cd6e46de460bf9bafaccc0473517480744d6e855ca49117"
+ },
+ {
+  "seq": 650,
+  "t": 2880.2,
+  "kind": "stop",
+  "data": {
+   "state": "PROTECTIVE_STOP",
+   "cause": "WATCHDOG",
+   "age": 0.2
+  },
+  "prev": "368d8f00322931db0cd6e46de460bf9bafaccc0473517480744d6e855ca49117",
+  "hash": "3aa51383f8c5d61de95a4dc606ca6da1fe58849e4f05c1694b67a3219f5be5de"
+ },
+ {
+  "seq": 651,
+  "t": 3240.0,
+  "kind": "stop",
+  "data": {
+   "state": "EMERGENCY_STOP",
+   "cause": "ESTOP_REMOTE"
+  },
+  "prev": "3aa51383f8c5d61de95a4dc606ca6da1fe58849e4f05c1694b67a3219f5be5de",
+  "hash": "af49f47c7dc9b3e11a988373f20fd2350e3d9e87ea8fdb11a5b8b28cd2dc3e19"
+ }
+]

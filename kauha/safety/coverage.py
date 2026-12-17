@@ -25,6 +25,20 @@ Three radars on each end (one straight, two turned 25 degrees outward) cover eve
 front and rear protective field of every field set; ``uncovered`` proves it by
 sampling. Without the radars the 4 m scanners alone allow about 0.3 m/s forward
 (``scanner_only_speed_cap``).
+
+Near field and low objects (planning values until the supplier states them):
+
+  * A radar is not credited closer than ``RADAR_MIN_RANGE`` to its antenna. A
+    radar on a haul truck had to be set to ignore the machine's own tyres, which
+    left people within about 3 m of the axle undetected (Ruff 2006,
+    doi:10.1016/j.aap.2005.07.006). Every stopping field inside that band must
+    therefore be covered by a scanner; ``uncovered`` checks it.
+  * The radar's 20 degree vertical beam starts at its mounting height. A person
+    lying on the ground (top about 0.3 m) is inside the beam only beyond
+    ``radar_lying_range``: 2.8 m at 0.8 m height, 0.6 m at 0.4 m. The rear
+    radars are therefore mounted at 0.4 m (see ``RADAR_HEIGHT``). The scanners' scan plane is above a lying person too,
+    so ``lying_person_coverage`` reports how much of each protective field can
+    see one at all. This quantifies residual risk 11; it is not a safety claim.
 """
 from __future__ import annotations
 
@@ -37,6 +51,12 @@ from kauha.safety.stopping import StopBudget, max_speed_for_field
 SCANNER_ZONES = ((4.0, math.radians(137.5)),)
 RADAR_ZONES = ((5.0, math.radians(50.0)), (9.0, math.radians(20.0)))
 RADAR_SIDE_YAW = math.radians(25.0)
+RADAR_MIN_RANGE = 0.5            # m, near-field band where a radar is not credited (planning value)
+# m, antenna height above ground (planning values). The rear radars sit low: reversing fields are
+# short, and at 0.8 m a lying person stays under the beam for every slow reversing field.
+RADAR_HEIGHT = {"front": 0.8, "rear": 0.4}
+RADAR_HALF_VFOV = math.radians(10.0)
+LYING_PERSON_TOP = 0.3           # m, top of a person lying on the ground
 
 
 @dataclass(frozen=True)
@@ -48,6 +68,7 @@ class RatedSensor:
     y: float
     heading: float
     zones: tuple          # ((range m, half field of view rad), ...): rated where any zone holds
+    min_range: float = 0.0  # no credit closer than this (radar near field)
 
     def rated(self, rng, bearing):
         """True where a return at range ``rng`` and bearing (relative to the sensor axis) is inside
@@ -55,7 +76,7 @@ class RatedSensor:
         ok = False
         for r, half in self.zones:
             ok = ok | ((rng <= r) & (abs(bearing) <= half))
-        return ok
+        return ok & (rng >= self.min_range)
 
     def covers(self, px: float, py: float) -> bool:
         d = math.hypot(px - self.x, py - self.y)
@@ -67,9 +88,11 @@ def _end(body: str, x: float, y_scan: float, y_radar: float, flip: int) -> tuple
     a = math.radians(45) * flip
     return (RatedSensor(f"{body}_left", "scanner", body, x, y_scan * flip, a, SCANNER_ZONES),
             RatedSensor(f"{body}_right", "scanner", body, x, -y_scan * flip, -a, SCANNER_ZONES),
-            RatedSensor(f"{body}_radar_centre", "radar", body, x, 0.0, 0.0, RADAR_ZONES),
-            RatedSensor(f"{body}_radar_left", "radar", body, x, y_radar, RADAR_SIDE_YAW, RADAR_ZONES),
-            RatedSensor(f"{body}_radar_right", "radar", body, x, -y_radar, -RADAR_SIDE_YAW, RADAR_ZONES))
+            RatedSensor(f"{body}_radar_centre", "radar", body, x, 0.0, 0.0, RADAR_ZONES, RADAR_MIN_RANGE),
+            RatedSensor(f"{body}_radar_left", "radar", body, x, y_radar, RADAR_SIDE_YAW, RADAR_ZONES,
+                        RADAR_MIN_RANGE),
+            RatedSensor(f"{body}_radar_right", "radar", body, x, -y_radar, -RADAR_SIDE_YAW, RADAR_ZONES,
+                        RADAR_MIN_RANGE))
 
 
 # Full-size layout. Scanner positions equal the twin's mounts (kauha.sim.sensors).
@@ -151,3 +174,27 @@ def scanner_only_speed_cap(b: StopBudget, front_contour_x: float = 5.1, half_wid
         else:
             hi = mid
     return max_speed_for_field(lo, b)
+
+
+def radar_lying_range(height: float = RADAR_HEIGHT["front"], half_vfov: float = RADAR_HALF_VFOV,
+                      top: float = LYING_PERSON_TOP) -> float:
+    """Range from which the lower edge of the radar beam has come down to the top of a lying person."""
+    return max(0.0, (height - top) / math.tan(half_vfov))
+
+
+def lying_person_coverage(sets: dict[int, FieldSet], layout: tuple = LAYOUT, step: float = 0.15,
+                          heights: dict[str, float] = RADAR_HEIGHT) -> dict[str, float]:
+    """Per field set: share of the sampled front or rear protective field where a radar could see a
+    person lying on the ground (inside its rated zone and beyond ``radar_lying_range``)."""
+    out = {}
+    for fs in sets.values():
+        for body, name, poly in protective_polygons(fs):
+            if name != "protective":
+                continue
+            d_min = radar_lying_range(heights[body])
+            pts = _samples(poly, step)
+            ss = sensors(body, layout, ("radar",))
+            seen = sum(1 for x, y in pts if any(s.covers(x, y) and math.hypot(x - s.x, y - s.y) >= d_min
+                                                for s in ss))
+            out[f"{fs.name}:{body}"] = seen / len(pts)
+    return out

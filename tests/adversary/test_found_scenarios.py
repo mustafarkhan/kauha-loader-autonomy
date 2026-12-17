@@ -30,3 +30,16 @@ def test_person_between_the_tyres_and_the_lowered_bucket_is_not_struck():
     r = episode((GAP_BEHIND_LOW_BUCKET, "rules-kept", "learned", 1, "carry"))
     assert r["violation"] == 0
     assert r["min_clearance_moving_m"] > 0.0, r
+
+
+def test_two_walkers_and_faults_decode_independently():
+    import numpy as np
+
+    from kauha.adversary.search import DIM, decode, decode_all, dim
+
+    x = np.linspace(0.05, 0.95, dim(2, True))
+    scs, fl = decode_all(x, walkers=2, faults=True)
+    assert dim(2, True) == 2 * DIM + 1 and len(scs) == 2
+    assert scs[0] == decode(x[:DIM]) and scs[1] == decode(x[DIM:2 * DIM])
+    assert 0.0 < fl.radar_p_miss <= 0.1 and 0 <= fl.radar_clutter <= 24
+    assert decode_all(x[:DIM]) == ([decode(x[:DIM])], None)

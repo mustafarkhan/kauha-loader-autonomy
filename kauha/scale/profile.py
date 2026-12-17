@@ -99,7 +99,7 @@ TESTBED_DECEL_M_S2 = 2.0           # dynamic braking through the 50.9:1 gearboxe
 def testbed_budget(scanner: str = "nanoscan3", f: Froude = F) -> StopBudget:
     response = {"nanoscan3": NANOSCAN3_RESPONSE_S, "evaluator": EVALUATOR_RESPONSE_S}[scanner]
     full = StopBudget()
-    return StopBudget(scanner_response_s=response, plc_cycle_s=0.025, plc_cycles=2,
+    return StopBudget(scanner_response_s=response, radar_response_s=0.0, plc_cycle_s=0.025, plc_cycles=2,
                       actuator_latency_s=RELAY_DROPOUT_S, brake_buildup_s=0.0,
                       decel_m_s2=TESTBED_DECEL_M_S2, margin_m=f.length(full.margin_m))
 

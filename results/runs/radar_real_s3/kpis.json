@@ -1,0 +1,60 @@
+{
+ "sim_minutes": 60.0,
+ "controller": "scripted",
+ "cycles": 0,
+ "tonnes": 0.0,
+ "trucks": 0,
+ "buckets_per_truck": 0.0,
+ "tonnes_per_hour": 0.0,
+ "cycles_per_hour": 0.0,
+ "cycle_time_median_s": 0.0,
+ "cycle_time_p90_s": 0.0,
+ "clean_cycle_time_median_s": 0.0,
+ "dig_time_mean_s": 0.0,
+ "fill_factor_mean": 0.958,
+ "fill_factor_by_pile": {
+  "A": 0.958
+ },
+ "truck_wait_s": 0.0,
+ "interventions": 100,
+ "interventions_per_hour": 100.0,
+ "interventions_by_reason": {
+  "blocked_path": 79,
+  "no_clear_path": 16,
+  "field_stop_not_clearing": 5
+ },
+ "protective_stops": 490,
+ "stops_by_cause": {
+  "FIELD_SIDE": 3,
+  "FIELD_FRONT": 17,
+  "FIELD_REAR": 469,
+  "REMOTE_LINK": 1
+ },
+ "false_stops": 472,
+ "false_stops_per_hour": 472.0,
+ "radar_clutter_objects": 12,
+ "radar_dropouts": 8650,
+ "radar_faults": 2,
+ "person_stop_response_s": [
+  0.05
+ ],
+ "min_person_distance_m": 0.68,
+ "min_person_distance_moving_m": 0.68,
+ "person_field_entries_while_moving": 1,
+ "person_under_raised_bucket_moving_s": 0.0,
+ "loc_rms_m": 0.006,
+ "loc_rms_gnss_outage_m": 0.006,
+ "loc_max_m": 0.039,
+ "loc_filter_resets": 0,
+ "teleop_latency_p50_ms": 101.4,
+ "teleop_latency_p95_ms": 128.6,
+ "teleop_budget_ms": 150.0,
+ "fuel_l": 4.44,
+ "fuel_l_per_t": 4440000.0,
+ "spill_t": 0.0,
+ "e2e_errors": 0,
+ "gateway_timeouts": 2,
+ "log_chain_ok": true,
+ "log_records": 1310,
+ "wall_time_s": 610.3
+}
