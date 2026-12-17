@@ -23,10 +23,14 @@ CONFIGS = {"learned": ["--controller", "learned"], "scripted": ["--controller", 
            "winter": ["--controller", "learned", "--winter"],
            "guard_on": ["--controller", "learned", "--guard"],
            "careless": ["--controller", "scripted", "--careless"],
-           "carry": ["--controller", "learned", "--task", "carry"]}
+           "carry": ["--controller", "learned", "--task", "carry"],
+           # Radar realism: low clutter only the radars see, and 2 % lost radar frames (sparse faults).
+           "radar_real": ["--controller", "scripted", "--radar-clutter", "12", "--radar-miss", "0.02"],
+           # Position latency on the autonomy's GNSS (not the PLC's safety positioner).
+           "gnss_delay": ["--controller", "scripted", "--gnss-delay", "1.0"]}
 NUMERIC = ("tonnes", "tonnes_per_hour", "cycles", "trucks", "cycle_time_median_s", "clean_cycle_time_median_s",
            "dig_time_mean_s", "fill_factor_mean", "truck_wait_s", "interventions_per_hour", "protective_stops",
-           "false_stops", "min_person_distance_moving_m", "person_field_entries_while_moving",
+           "false_stops", "radar_dropouts", "min_person_distance_moving_m", "person_field_entries_while_moving",
            "person_under_raised_bucket_moving_s", "loc_rms_m",
            "loc_rms_gnss_outage_m", "teleop_latency_p95_ms", "fuel_l_per_t", "e2e_errors")
 
@@ -57,7 +61,7 @@ def main() -> None:
         ks = [json.loads((args.out / f"{c}_s{s}" / "kpis.json").read_text()) for s in args.seeds]
         agg[c] = {"seeds": args.seeds, "runs": ks, "summary": {}}
         for key in NUMERIC:
-            v = np.array([k[key] for k in ks], dtype=float)
+            v = np.array([k.get(key, 0) for k in ks], dtype=float)   # older runs predate some KPIs
             agg[c]["summary"][key] = {"mean": float(v.mean()), "min": float(v.min()), "max": float(v.max())}
         reasons: dict[str, int] = {}
         causes: dict[str, int] = {}

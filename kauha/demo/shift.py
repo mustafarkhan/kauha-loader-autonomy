@@ -112,6 +112,9 @@ class Kpis:
     stops_by_cause: dict = field(default_factory=dict)
     false_stops: int = 0
     false_stops_per_hour: float = 0.0
+    radar_clutter_objects: int = 0
+    radar_dropouts: int = 0
+    radar_faults: int = 0
     person_stop_response_s: list = field(default_factory=list)
     min_person_distance_m: float = 99.0
     min_person_distance_moving_m: float = 99.0
@@ -134,10 +137,20 @@ class Kpis:
     wall_time_s: float = 0.0
 
 
+def _seg_dist(x: float, y: float, segs: np.ndarray) -> float:
+    """Distance from a point to the nearest of (M,4) segments."""
+    a, b = segs[:, :2], segs[:, 2:]
+    ab = b - a
+    t = np.clip(((x - a[:, 0]) * ab[:, 0] + (y - a[:, 1]) * ab[:, 1]) / np.maximum((ab ** 2).sum(1), 1e-12), 0, 1)
+    px, py = a[:, 0] + t * ab[:, 0], a[:, 1] + t * ab[:, 1]
+    return float(np.min(np.hypot(px - x, py - y)))
+
+
 class ShiftSim:
-    def __init__(self, controller: str = "learned", minutes: float = 60.0, seed: int = 1,
+    def __init__(self, controller: str = "scripted", minutes: float = 60.0, seed: int = 1,
                  winter: bool = False, policy_path: Path | None = None, guard: bool = False,
-                 careless: bool = False, task: str = "truck"):
+                 careless: bool = False, task: str = "truck", radar_clutter: int = 0,
+                 radar_p_miss: float = 0.0, gnss_delay_s: float = 0.0):
         self.rng = np.random.default_rng(seed)
         self.task = task                         # "truck" loading (phase 3) or load-and-"carry" to a hopper (phase 2)
         # Pedestrian clearance (m): (from a moving machine, from a stopped one). The
@@ -165,7 +178,8 @@ class ShiftSim:
         self.loader.state.bucket = 0.55
         budget = StopBudget().winter() if winter else StopBudget()
         self.plc = SafetyPLC(SafetyParams(), budget)
-        self.scanners = SafetyScanners(self.rng)
+        self.scanners = SafetyScanners(self.rng, radar_p_miss=radar_p_miss)
+        self.radar_clutter = self._place_radar_clutter(radar_clutter, seed)
         self.bus = VirtualBus()
         self.gw = MachineGateway()
         self.auto = AutonomyComputer(self.cfg, site_map, ctrl, schedule, budget=budget,
@@ -177,7 +191,8 @@ class ShiftSim:
         self.plc_rx_hb = self.plc_codec.receiver("RemoteHeartbeat", 0.5)
         self.plc_drive: dict = {}
         self.plc_hb: dict = {}
-        self.gnss = Gnss(self.rng)
+        self.gnss = Gnss(self.rng, delay_steps=int(round(gnss_delay_s / (4 * SIM_DT))),   # read every 4 steps
+                         read_period_s=4 * SIM_DT)
         self.safety_gnss = Gnss(self.rng, sigma_rtk=0.3)
         self.odo = Odometry(self.rng)
         self.lidar = Lidar3D(self.rng)
@@ -220,6 +235,26 @@ class ShiftSim:
         s = self.loader.state
         rx, ry, rth = self.loader.rear_axle()
         return {"front": (s.x, s.y, s.theta), "rear": (rx, ry, rth + math.pi)}
+
+    def _place_radar_clutter(self, n: int, seed: int) -> np.ndarray:
+        """Low objects (ruts, berms, rocks) the radars see and the scanners' plane passes over, placed
+        on the operating area away from piles, truck and walls. Own generator, so the rest of the
+        shift's random stream is unchanged."""
+        if n <= 0:
+            return np.zeros((0, 3))
+        r = np.random.default_rng(10_000 + seed)
+        xs = [p[0] for p in self.site.operating_area]
+        ys = [p[1] for p in self.site.operating_area]
+        segs = self.segments()
+        out = []
+        while len(out) < n:
+            x, y = r.uniform(min(xs) + 2, max(xs) - 2), r.uniform(min(ys) + 2, max(ys) - 2)
+            if len(segs):
+                d = _seg_dist(x, y, segs)
+                if d < 2.0:
+                    continue
+            out.append((x, y, 0.3))
+        return np.array(out, dtype=float)
 
     def active_obstacles(self):
         return [o for o in self.obstacles if self.t >= o["t0"] and o["name"] not in self._obstacle_removed]
@@ -383,7 +418,8 @@ class ShiftSim:
         # --- safety scanners (20 Hz)
         fs = self.plc.sets[self.plc.field_set]
         if k % 2 == 0:
-            self.scan = self.scanners.scan(self.body_poses(), fs, self.segments(), self.circles(), dust)
+            self.scan = self.scanners.scan(self.body_poses(), fs, self.segments(), self.circles(), dust,
+                                           radar_clutter=self.radar_clutter)
         sc = self.scan
 
         # --- safety PLC (40 Hz): reads its own CAN receivers
@@ -456,6 +492,13 @@ class ShiftSim:
             long_field = out.cause & FIELD_CAUSES and self._stop_age(t) > 30.0
             if needs or long_field:
                 self.remote.request(t, "reset", (out.cause.name or "").lower())
+        # A field stop that cannot clear asked nobody for help: after a radio-link stop in the dig face
+        # the standstill set's side field holds the pile flank, so the stop stays and the machine stood
+        # for 48 minutes (found when a 1 s GNSS delay shifted the link loss into the dig). The remote
+        # operator recovers it in teleop (SR-12 creep away from the occupied field).
+        elif (out.state >= State.PROTECTIVE_STOP and out.cause & FIELD_CAUSES and not self.remote.busy
+              and not self.remote.teleop_active and self._stop_age(t) > 60.0):
+            self.remote.request(t, "teleop", "field_stop_not_clearing")
 
         # --- gateway -> machine, with the PLC's hardwired outputs
         cmd = self.gw.command(t)
@@ -702,6 +745,9 @@ class ShiftSim:
             K.stops_by_cause[e["cause"]] = K.stops_by_cause.get(e["cause"], 0) + 1
         K.false_stops = sum(1 for e in self._stop_events if e.get("false"))
         K.false_stops_per_hour = round(K.false_stops / hours, 2)
+        K.radar_clutter_objects = len(self.radar_clutter)
+        K.radar_dropouts = self.scanners.radar_dropouts
+        K.radar_faults = self.scanners.radar_faults
         err = np.array([e for e, _ in self.loc_err])
         out_err = np.array([e for e, o in self.loc_err if o])
         K.loc_rms_m = round(float(np.sqrt(np.mean(err ** 2))), 3)
@@ -728,7 +774,9 @@ class ShiftSim:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--controller", choices=("learned", "scripted"), default="learned")
+    # The tuned rule set is the default: the learned policy's edge (+0.8 %) is far inside the ~10 %
+    # sim-to-real gap measured for wheel-loader digging (Aoshima & Servin 2024).
+    ap.add_argument("--controller", choices=("learned", "scripted"), default="scripted")
     ap.add_argument("--minutes", type=float, default=60.0)
     ap.add_argument("--seed", type=int, default=1)
     ap.add_argument("--winter", action="store_true")
@@ -736,10 +784,15 @@ def main() -> None:
     ap.add_argument("--careless", action="store_true", help="pedestrians come within 0.3 m (stress case)")
     ap.add_argument("--task", choices=("truck", "carry"), default="truck",
                     help="truck loading (phase 3) or load-and-carry to a hopper (phase 2)")
+    ap.add_argument("--radar-clutter", type=int, default=0,
+                    help="low objects only the radars see (ruts, berms, rocks), placed per seed")
+    ap.add_argument("--radar-miss", type=float, default=0.0, help="probability a radar frame is lost")
+    ap.add_argument("--gnss-delay", type=float, default=0.0, help="GNSS fix latency in seconds")
     ap.add_argument("--out", type=Path, default=Path("results/shift"))
     args = ap.parse_args()
     sim = ShiftSim(args.controller, args.minutes, args.seed, args.winter, guard=args.guard,
-                   careless=args.careless, task=args.task)
+                   careless=args.careless, task=args.task, radar_clutter=args.radar_clutter,
+                   radar_p_miss=args.radar_miss, gnss_delay_s=args.gnss_delay)
     k = sim.run()
     args.out.mkdir(parents=True, exist_ok=True)
     (args.out / "kpis.json").write_text(json.dumps(asdict(k), indent=1))
